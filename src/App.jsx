@@ -1,6 +1,6 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import { GROUPS, PAGES, CONTENT, TEXT } from './pages.js';
-import { LabelledItem, Tag, LABELS } from './components/Label.jsx';
+import { LabelledItem, CiteTag, Legend } from './components/Label.jsx';
 import actMap from './components/actMap.js';
 
 const routeFromHash = () => decodeURIComponent(location.hash.replace(/^#\/?/, '')) || 'home';
@@ -8,6 +8,7 @@ const routeFromHash = () => decodeURIComponent(location.hash.replace(/^#\/?/, ''
 // Components used for every Markdown page.
 const mdComponents = {
   li: LabelledItem,
+  cite: CiteTag,
   table: (props) => (
     <div className="scroll">
       <table {...props} />
@@ -107,7 +108,7 @@ function Home() {
             back in time. Recruit a party, cross a dangerous world against the clock, and gather nine memories to learn what
             happened to the others.
           </p>
-          <p><a className="button" href="#start-here">Start here</a></p>
+          <p><a className="button" href="#start-here">Overview</a></p>
         </div>
         <figure>
           <div dangerouslySetInnerHTML={{ __html: actMap }} />
@@ -127,12 +128,8 @@ function Home() {
           </div>
         </section>
       ))}
-      <h2>What the labels mean</h2>
-      <ul className="legend">
-        {Object.entries(LABELS).map(([k, v]) => (
-          <li key={k}><Tag kind={k} /> {v.meaning}</li>
-        ))}
-      </ul>
+      <h2>Who said it</h2>
+      <Legend />
     </>
   );
 }

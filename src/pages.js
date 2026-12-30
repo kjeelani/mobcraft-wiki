@@ -2,11 +2,11 @@
 // then add it to a group below. Pages not listed here still work by URL.
 export const GROUPS = [
   {
-    title: 'Start',
+    title: 'Home',
     pages: [
-      ['start-here', 'Start here', 'The game on one page, with a diagram'],
+      ['start-here', 'Overview', 'The game on one page, with a diagram'],
       ['questions', 'Open questions', 'What we still need to decide'],
-      ['process', 'How we tighten this', 'The labels, and small rounds'],
+      ['runbook', 'AI runbook', 'How Claude runs every MobCraft session. Shareable'],
     ],
   },
   {
@@ -39,6 +39,7 @@ export const GROUPS = [
   {
     title: 'Craft',
     pages: [
+      ['process', 'How we tighten this', 'Small rounds, and what comes next'],
       ['story-method', 'Story method', 'Questions first, plot last'],
       ['art-direction', 'Art direction', 'Look and naming'],
       ['story-references', 'Story references', 'Anime and games that share our ideas. Spoilers'],
@@ -48,8 +49,7 @@ export const GROUPS = [
   {
     title: 'Sources',
     pages: [
-      ['recording-1', 'Recording 1', 'The first voice note, unedited'],
-      ['message-2', 'Messages', 'Every typed message, unedited'],
+      ['sources', 'Source log', 'Every meeting and chat, word for word. Filter by person, type and date'],
     ],
   },
 ];

@@ -3,23 +3,19 @@
 One small loop, repeated. Each round should take you less than half an hour.
 
 1. **You talk.** A recording, a message, anything. Don't organise it.
-2. **I sort it** into the wiki. New ideas go in as raw.
+2. **Claude sorts it** into the wiki, marking who said each thing.
 3. **You answer a short list of questions.** Guessing is fine.
 4. **We research only what's stuck.** One game, one thing to look for.
-5. **You lock what feels right.** Then I pick the next few.
+5. **You lock what feels right.** Then Claude picks the next few.
+6. **Commit** at the end of every session.
 
-## The labels
-
-- [raw] You said it. I only tidied the wording.
-- [leaning] You sounded sure, or kept coming back to it. My reading, so tell me if I'm wrong.
-- [locked] You told me it's decided. Nothing is locked yet.
-- [idea] Mine, not yours. Ignore freely.
+The labels and the full routine are in the [AI runbook](#runbook).
 
 ## Where we are
 
-- [leaning] The focus is getting Act 1 right. Acts 2 and 3 wait.
-- [leaning] Built in Godot, for PC first and phone later.
-- [idea] Because of the phone, design every fight screen to be readable and tappable on a small display now. That argues for fewer bars, fewer units and big spaces.
+- [kaif] The focus is getting Act 1 right. Acts 2 and 3 wait.
+- [kaif] Built in Godot, for PC first and phone later.
+- [bot] Because of the phone, design every fight screen to be readable and tappable on a small display now. That argues for fewer bars, fewer units and big spaces.
 
 ## The order now
 

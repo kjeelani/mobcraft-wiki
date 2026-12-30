@@ -2,11 +2,12 @@ import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 import mdx from '@mdx-js/rollup';
 import remarkGfm from 'remark-gfm';
+import remarkCite from './src/remark-cite.js';
 
 // MDX compiles every .md/.mdx file into a React page. The search box also
 // imports each page as plain text (`?raw`), so MDX must skip those imports.
 function pagesAsMdx() {
-  const plugin = mdx({ remarkPlugins: [remarkGfm] });
+  const plugin = mdx({ remarkPlugins: [remarkGfm, remarkCite] });
   const transform = plugin.transform;
   return {
     ...plugin,

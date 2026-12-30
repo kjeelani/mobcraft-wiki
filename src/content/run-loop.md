@@ -4,26 +4,26 @@ What happens between starting a run and winning or losing it. Updated after mess
 
 ## The run in one pass
 
-1. You spawn in the central town of the boss's region, and you know who the boss is.
-2. Look at the map: what's near, what's far, what this town lacks.
-3. Spend time to travel, rest, fight, recruit and do quests.
-4. Share out XP to level your units, including yourself.
-5. Beat the act's boss. Go past 80 time and its [Dominion](#pathing) makes that harder.
-6. Repeat for Acts 2 and 3, then a final boss.
+1. [kaif] You spawn in the central town of the boss's region, and you know who the boss is.
+2. [kaif] Look at the map: what's near, what's far, what this town lacks.
+3. [kaif] Spend time to travel, rest, fight, recruit and do quests.
+4. [kaif] Share out XP to level your units, including yourself.
+5. [kaif] Beat the act's boss. Go past 80 time and its [Dominion](#pathing) makes that harder.
+6. [kaif] Repeat for Acts 2 and 3, then a final boss.
 
 ## Fights
 
 Fights have [their own page](#fights): turns, damage types, position and the Act 1 bosses.
 
-- [raw] About 8 common and 4 rare recruit types per act.
-- [leaning] Some recruits are hired and some come from quests. It depends on the recruit, so we need a list.
-- [leaning] **A recruit who falls is gone for good.**
+- [kaif] About 8 common and 4 rare recruit types per act.
+- [kaif] Some recruits are hired and some come from quests. It depends on the recruit, so we need a list.
+- [kaif] **A recruit who falls is gone for good.**
 
 ## Levels and skill trees
 
-- [leaning] XP is spent per unit. Each level gives a set number of skill points for that unit's own tree.
-- [leaning] Tree nodes give passive abilities (like relics for one unit), new moves, extra move slots or stats.
-- [leaning] Most recruits stop at level 5. You go to level 10.
+- [kaif] XP is spent per unit. Each level gives a set number of skill points for that unit's own tree.
+- [kaif] Tree nodes give passive abilities (like relics for one unit), new moves, extra move slots or stats.
+- [kaif] Most recruits stop at level 5. You go to level 10.
 
 | Level | XP for that level | Total so far |
 |---|---|---|
@@ -33,38 +33,38 @@ Fights have [their own page](#fights): turns, damage types, position and the Act
 | 5 | 3 | 9 (recruit maxed) |
 | 6 to 10 | 4 each | 29 (you, maxed) |
 
-I read "level 4 to 5 is 3 XP" as 3 for each level.
+[bot] Level 4 and level 5 each cost 3 XP.
 
 ## Classes
 
-- [leaning] **You start each run alone**, and winning with only your hero should be very hard, however high their level.
-- [leaning] Expect to want at least 2 recruits in Act 1, 4 in Act 2 and 6 in Act 3.
-- [leaning] Classes start with different advantages, not companions.
-- [leaning] **Brawler**, the first class. Puts most of its levels into yourself.
-- [leaning] **Alchemist.** Weaker, and stronger with units to buff. Might start with 150 gold, which pushes you to recruit straight away.
+- [kaif] **You start each run alone**, and winning with only your hero should be very hard, however high their level.
+- [kaif] Expect to want at least 2 recruits in Act 1, 4 in Act 2 and 6 in Act 3.
+- [kaif] Classes start with different advantages, not companions.
+- [kaif] **Brawler**, the first class. Puts most of its levels into yourself.
+- [kaif] **Alchemist.** Weaker, and stronger with units to buff. Might start with 150 gold, which pushes you to recruit straight away.
 
 ## The map
 
-- [leaning] It's spatial. You move freely between places, not up a fixed set of paths.
-- [leaning] The big areas are always there. What's inside them changes each run.
-- [leaning] **You always spawn in the central town of the boss's region.** King Strongarm means you start in the zombie capital.
-- [leaning] Every central town has at least one merchant found only there, a place to rest, and a quest board for that region.
-- [leaning] **Resting heals you and costs time.**
-- [leaning] Other towns usually hold the answer to your boss. Physical power comes from the zombies, magic from the desert, soul from the skeletons.
-- [leaning] Act 1 teaches physical, magic and soul.
-- [leaning] Food is something you plan for. You find it, buy it or earn it.
-- [raw] Regions also hold other places to visit, farming spots and quest areas.
-- [raw] Act 3 is the Nether about two times in three, and the ocean the rest.
+- [kaif] It's spatial. You move freely between places, not up a fixed set of paths.
+- [kaif] The big areas are always there. What's inside them changes each run.
+- [kaif] **You always spawn in the central town of the boss's region.** King Strongarm means you start in the zombie capital.
+- [kaif] Every central town has at least one merchant found only there, a place to rest, and a quest board for that region.
+- [kaif] **Resting heals you and costs time.**
+- [kaif] Other towns usually hold the answer to your boss. Physical power comes from the zombies, magic from the desert, soul from the skeletons.
+- [kaif] Act 1 teaches physical, magic and soul.
+- [kaif] Food is something you plan for. You find it, buy it or earn it.
+- [kaif] Regions also hold other places to visit, farming spots and quest areas.
+- [kaif] Act 3 is the Nether about two times in three, and the ocean the rest.
 
 ## Time
 
-- [leaning] Each act gives you a fixed amount of **time**, about 80. This replaces moves.
-- [leaning] **Almost everything costs time**: travelling, fighting, resting, quests. The question is always whether this is worth what it costs.
-- [leaning] **Farming is the steady choice.** Reliable XP and gold, but you may miss recruits and powerful relics.
-- [leaning] **Quests are the bigger bet.** They're where recruits and strong relics come from.
-- [raw] Example costs: 5 to reach a farming spot, 7 per encounter there.
+- [kaif] Each act gives you a fixed amount of **time**, about 80. This replaces moves.
+- [kaif] **Almost everything costs time**: travelling, fighting, resting, quests. The question is always whether this is worth what it costs.
+- [kaif] **Farming is the steady choice.** Reliable XP and gold, but you may miss recruits and powerful relics.
+- [kaif] **Quests are the bigger bet.** They're where recruits and strong relics come from.
+- [kaif] Example costs: 5 to reach a farming spot, 7 per encounter there.
 
-### Your example, worked through
+### [bot] Kaif's example, worked through
 
 One trip and four encounters costs 5 + 28 = **33 time**, or about 41% of the act. That leaves 47 for the trip to another region and back, a quest and a rest. Farming once is affordable. Farming twice nearly fills the act. That's a good squeeze.
 
@@ -84,39 +84,39 @@ The quester has 13 left: enough for one more quest, or one more fight.
 
 ## Quests, elites and bosses
 
-- [leaning] One of three bosses per act, known from the first move. Lose to it and the run is over.
-- [raw] Elites are slaying quests: go and kill a big creature.
-- [leaning] Each farming spot or quest has its own set enemy groups.
-- [leaning] Each nation has a pool of 9 quests. A board shows up to 3.
-- [leaning] Elites come from quests, with a few exceptions.
+- [kaif] One of three bosses per act, known from the first move. Lose to it and the run is over.
+- [kaif] Elites are slaying quests: go and kill a big creature.
+- [kaif] Each farming spot or quest has its own set enemy groups.
+- [kaif] Each nation has a pool of 9 quests. A board shows up to 3.
+- [kaif] Elites come from quests, with a few exceptions.
 
 ## Relics
 
-- [leaning] Relics are the only thing you equip. Each is given to one unit.
-- [leaning] It can affect that unit, every unit with a certain ability, or the whole party.
-- [leaning] Some relics work outside combat.
-- [leaning] If a unit dies, you keep its relics and can give them to someone else.
-- [leaning] Weapons and gear belong to a unit's skill tree, not a separate slot.
-- [idea] Relics and skill trees both give passives now. Keep them apart: trees make a unit better at its job, and relics bend a rule.
+- [kaif] Relics are the only thing you equip. Each is given to one unit.
+- [kaif] It can affect that unit, every unit with a certain ability, or the whole party.
+- [kaif] Some relics work outside combat.
+- [kaif] If a unit dies, you keep its relics and can give them to someone else.
+- [kaif] Weapons and gear belong to a unit's skill tree, not a separate slot.
+- [bot] Relics and skill trees both give passives now. Keep them apart: trees make a unit better at its job, and relics bend a rule.
 
 ## How long a run takes
 
-- [leaning] Health, soul and stamina refill between acts. Party, levels, relics and gold carry over.
-- [leaning] Act 1 in under an hour. A full run in 3 hours at most. 1.5 hours would be great.
+- [kaif] Health, soul and stamina refill between acts. Party, levels, relics and gold carry over.
+- [kaif] Act 1 in under an hour. A full run in 3 hours at most. 1.5 hours would be great.
 
-## What I noticed
+## [bot] What I noticed
 
-- [idea] **Your XP costs already make a real choice.** Maxing yourself costs 29 XP. Maxing three recruits costs 27.
-- [idea] **About 10 XP in Act 1 would fit those costs.** See the two builds below.
-- [idea] **The typical party leaves room on the grid.** You plus 6 fills 7 of 9 spaces, so a summon or one bigger unit still fits.
-- [idea] **The first recruit has to come early.** You start alone, so the first fight or two must be winnable alone, and a recruit should be reachable within the first two stops.
-- [idea] **150 gold sets your prices.** If it should buy an Alchemist one recruit straight away, a common recruit costs about 100 to 150.
-- [idea] **Time also controls how long people play.** At 7 per encounter, 80 time buys at most 11 fights before Dominion starts. If playtests run past an hour, raise the costs.
-- [idea] **Say time in the world's own terms.** Calling it hours makes 80 a little over three days. "The king marches in three days" is a story. "80 moves" is a counter.
-- [idea] **Show possible enemy groups before you pay.** Then farming is a choice you can judge.
-- [idea] **Permanent death makes levels a risk.** A level 5 recruit carries 9 XP that can vanish. That suits soul attacks well, since a recruit can spend their last soul to win a fight.
-- [idea] **More units means longer fights.** Act 1 looks safe at 3 units. Act 3 is where to watch the clock.
-- [idea] **Starting beside the boss makes each act a round trip.** You leave to get strong, then must save enough time to come home. That's good tension.
+- [bot] **Your XP costs already make a real choice.** Maxing yourself costs 29 XP. Maxing three recruits costs 27.
+- [bot] **About 10 XP in Act 1 would fit those costs.** See the two builds below.
+- [bot] **The typical party leaves room on the grid.** You plus 6 fills 7 of 9 spaces, so a summon or one bigger unit still fits.
+- [bot] **The first recruit has to come early.** You start alone, so the first fight or two must be winnable alone, and a recruit should be reachable within the first two stops.
+- [bot] **150 gold sets your prices.** If it should buy an Alchemist one recruit straight away, a common recruit costs about 100 to 150.
+- [bot] **Time also controls how long people play.** At 7 per encounter, 80 time buys at most 11 fights before Dominion starts. If playtests run past an hour, raise the costs.
+- [bot] **Say time in the world's own terms.** Calling it hours makes 80 a little over three days. "The king marches in three days" is a story. "80 moves" is a counter.
+- [bot] **Show possible enemy groups before you pay.** Then farming is a choice you can judge.
+- [bot] **Permanent death makes levels a risk.** A level 5 recruit carries 9 XP that can vanish. That suits soul attacks well, since a recruit can spend their last soul to win a fight.
+- [bot] **More units means longer fights.** Act 1 looks safe at 3 units. Act 3 is where to watch the clock.
+- [bot] **Starting beside the boss makes each act a round trip.** You leave to get strong, then must save enough time to come home. That's good tension.
 
 | 10 XP in Act 1 | Hero | Two recruits |
 |---|---|---|
@@ -134,12 +134,12 @@ This is a rough estimate: 5 seconds a decision and 5 turns a fight, with no enem
 
 ## Name ideas for the central towns
 
-- [idea] Zombie Kingdom: Gravemarket, the Muster, Oldwall Square.
-- [idea] Skeleton Republic: the Ossuary Forum, Marrowgate.
-- [idea] Desert: the Sunken Bazaar, Lastwell.
+- [bot] Zombie Kingdom: Gravemarket, the Muster, Oldwall Square.
+- [bot] Skeleton Republic: the Ossuary Forum, Marrowgate.
+- [bot] Desert: the Sunken Bazaar, Lastwell.
 
 ## Dropped
 
-- Moves. Time replaces them.
-- Playing cards from a deck. Recording 1 mentioned building a deck. Message 2 replaces that.
-- Spawning anywhere on the map. You now start in the boss's town.
+- [kaif] Moves. Time replaces them.
+- [kaif] Playing cards from a deck. Recording 1 mentioned building a deck. Message 2 replaces that.
+- [kaif] Spawning anywhere on the map. You now start in the boss's town.

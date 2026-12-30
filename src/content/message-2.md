@@ -1,6 +1,6 @@
-# Your messages, word for word
+# Chat 1: Mechanics, lore and the Act 1 bosses
 
-If a wiki page and this page disagree about what you said, this page wins.
+Kaif's typed messages, word for word. If a wiki page and this page disagree about what was said, this page wins.
 
 ## Message 2
 

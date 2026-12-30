@@ -64,7 +64,7 @@ The mechanics are clear enough. Now it's story and places.
 | If you start next to the boss, why leave? | Other towns hold the answer to this boss |
 | How does healing work? | Resting in a central town, for time. Healing during fights is still open |
 
-These are marked as leaning in the wiki. Say "lock it" for any you want settled.
+These carry [kaif] in the wiki: from Kaif, not final. Say "lock it" for any you want settled, and they become [locked].
 
 ## Parked until Act 1 works
 

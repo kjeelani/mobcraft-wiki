@@ -12,16 +12,17 @@ Every page is a Markdown file in `src/content/`. Edit it and push to `main`. Git
 2. Add it to a group in `src/pages.js`. That's what puts it in the sidebar.
 3. Link to it from other pages with `[text](#<id>)`.
 
-## Labels
+## Who said it
 
-Start a list item with one of these to tag it:
+Write one of these anywhere in a page (a list item, a sentence, a heading, a table cell) and it becomes an icon:
 
-| Write | Shows | Meaning |
-|---|---|---|
-| `[raw]` | Raw | Said once, only tidied |
-| `[leaning]` | Leaning | Sounded sure |
-| `[locked]` | Locked | Explicitly decided. Use only when the designer says so |
-| `[idea]` | Suggestion | Claude's idea, not the designer's |
+| Write | Meaning |
+|---|---|
+| `[kaif]`, `[aditya]`, `[samarth]` | That person's idea. Not final |
+| `[bot]` | Claude's suggestion. Not approved |
+| `[locked]` | Decided. Only when a person says so |
+
+People and their colours live in `src/people.js`. The full routine is the AI runbook, `src/content/runbook.md`.
 
 ## Diagrams and scripts
 
@@ -47,7 +48,7 @@ npm run dev
 
 ## Sources
 
-`recording-1.md` and `message-2.md` hold the designer's words exactly as given. Don't edit them, only add to the end.
+Meetings (`recording-N.md`) and chats (`message-2.md` is chat 1, then `chat-N.md`) hold people's words exactly as given. Don't edit them, only add to the end. Each one is listed in `src/sources.js`, which drives the Source log page.
 
 ## First-time GitHub Pages setup
 
