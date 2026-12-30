@@ -23,23 +23,56 @@ What good stories do with the same ideas you're using. **This page has major spo
 
 ## [bot] The Whiteward, in more detail
 
-For Sean and the frost region. Mostly from fan wikis and lore write-ups, so some of it is community interpretation.
+For Sean and the frost region. Researched 2026-12-30 from fan wikis, lore essays, and the enemy journal text that guide sites copy out of the game. Reddit couldn't be read: it blocks Claude's tools. So the "what fans think" part leans on long write-ups, not threads.
 
-- **What it was.** A hospital in the Citadel, meant to keep bugs from sickness and death. Surgeons put silk taken from Grand Mother Silk into patients to make them close to immortal.
-- **The secret room.** The Silk Flies that light and power the Citadel were made from the souls of sick and elderly bugs sent there. It was framed as an honour. It was painful, and a mass grave sits next door.
-- **Why.** To keep up the Citadel's flawless image.
-- **The pit.** Bugs who died in surgery were thrown into a pit under the operating theatre. Their souls kept a fragment of themselves, trying to remember who they were. That's the Unravelled boss.
-- **The survivors.** Husks held together by silk, kept alive long past death.
-- **The surgeons** may not have known what their silk was really doing.
+### What the game itself shows
+
+These come from in-game text and places, as guide sites quote them.
+
+- **A hospital under the Citadel.** It sits below the Choral Chambers, behind a locked door. Its Surgeons put silk inside patients to keep them alive far past their time.
+- **The Conductors were patients too.** A Psalm Cylinder holds a recording of one Conductor's *last surgery*, made in the operating theatre. He is in agony on it.
+- **The staff burn the dead and keep the silk.** The Mortician's journal entry calls it a Whiteward servant who cremates husks and recycles their silk. The hospital is also a salvage yard.
+- **What's left walks around.** Dreg Husks are the remains of Citadel bugs, possessed by leftover silk.
+- **The pit.** Under the ward is a sluice full of silk dregs. The Unravelled lives there: the journal calls it the tormented will of countless husks. Its body wears a Conductor's robe. The recording of the last surgery is found just below it, so the patient is in the pile.
+- **The key is in the rubbish.** The Surgeon's Key is hidden high up, near a trash chute. You find the secret by digging through what the hospital threw away.
+- **What it was really for.** Beating the Unravelled gives a Silk Heart. Its memory shows Grand Mother Silk's wish to bind all of Pharloom into one mind that worships her. The silk the Surgeons sewed in was her thread. Every patient they "saved" became easier for her to haunt.
+
+### What fans think it means
+
+- **The lights are people.** A secret room is read as the place where the Silk Flies were made: souls drawn out of old and sick bugs, to light the city and power its machines. It was framed as an honour. The Citadel's own commandment asks bugs to "become our light". Most write-ups agree with this.
+- **They believed they were doing good.** The 12 Grams of Carbon essay reads the Citadel as caught in a purity spiral. The Conductors arrogantly believed they'd solved the silk problem. Each cruelty protected the city's perfect image, so nobody stopped.
+- **Cruelty in service of the song.** Mossbag's video script frames the Whiteward as a city that refused to let anyone die, so that everyone could keep serving.
+- **The surgeons were used too.** Most readings say the Surgeons didn't know whose thread they were sewing in. They thought they were curing death. They were handing over minds.
+- **Fringe readings.** One essay argues runaway Weavers were turned into Silk Flies as punishment. Its own readers push back. One Steam post says the Weavers ran the ward to live forever. Treat both as guesses.
+
+### [bot] How the game tells it
+
+This is the part most worth copying. No one ever explains the Whiteward. The player puts it together from six small pieces, each harmless alone:
+
+1. An enemy that burns bodies (a journal line).
+2. A key in the rubbish.
+3. A hidden fight in a pit.
+4. A recording of a surgery, found under the pit.
+5. The boss wearing that patient's robe.
+6. A memory showing who benefited.
+
+The horror lives in the gap between pieces. The player makes the connection, so it feels like *their* discovery.
 
 ## What it gives MobCraft
 
 - [bot] **Sean's lab is the Whiteward, without the excuse.** The Citadel lied to itself that it was an honour. Sean never bothered.
 - [bot] **It's also a warning for the Templar.** "Willing souls of the dead, giving back to the community" is close to what the Citadel told itself. The frost region could show players where that road ends, after they've seen the desert.
 - [bot] **The pit is Soulmass in miniature.** Souls that lost themselves and merged. Stray Soul may have begun the same way.
+- [bot] **Horror in the paperwork.** The Mortician is scarier for being a job. Sean's lab could have staff mobs with dull, routine titles (a "soul clerk", a "renderer") whose bestiary lines describe the work flatly.
+- [bot] **Use the same six-piece chain for the frost true ending.** A bestiary line, a key on a body, a hidden room, a hidden fight, a recording, then the boss's **memory** as the last piece. The memory system already gives MobCraft the final beat. The quest line only needs to lay the trail.
+- [bot] **The leash was inside all along.** The Whiteward's patients were made easier to haunt by the cure itself. Sean's experiments could have left something in the souls he touched, which explains why the skeletons still fear the hero.
 - [bot] **Let players find it, don't tell them.** Locked rooms, a key on a body, a list. The Whiteward works because you work it out yourself.
 
-Sources: [Hollow Knight Wiki: Whiteward](https://hollowknight.wiki/w/Whiteward), [The Unravelled](https://hollowknight.wiki/w/The_Unravelled), [Surgeon](https://hollowknight.wiki/w/Surgeon), [TV Tropes: Silksong](https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/HollowKnightSilksong), [Fextralife: Whiteward](https://hollowknightsilksong.wiki.fextralife.com/Whiteward), [12 Grams of Carbon lore write-up](https://12gramsofcarbon.com/p/a-complete-dump-of-the-lore-of-silksong), [Steam lore discussion](https://steamcommunity.com/app/1030300/discussions/0/546746634645607420/).
+Sources for the Whiteward, all fan-written:
+- [Hollow Knight Wiki: Whiteward](https://hollowknight.wiki/w/Whiteward), [The Unravelled](https://hollowknight.wiki/w/The_Unravelled), [Surgeon](https://hollowknight.wiki/w/Surgeon), [Conductor Mizello](https://hollowknight.wiki/w/Conductor_Mizello), [Grand Mother Silk](https://hollowknight.wiki/w/Grand_Mother_Silk). Read as search extracts; the site refuses direct reads.
+- [Fextralife: Whiteward](https://hollowknightsilksong.wiki.fextralife.com/Whiteward) and [Silksong Wiki: The Unravelled](https://silksongwiki.com/bosses/the-unravelled/), for where things are.
+- [Hunter's Journal entries with lore](https://www.vietrpg.com/en/guides/hollow-knight-silksong/journal), [Steam journal guide](https://steamcommunity.com/sharedfiles/filedetails/?id=3565391154).
+- [Mossbag: The (Somewhat) Complete Lore of Silksong](https://mossbag.com/scripts/the-somewhat-complete-lore-of-silksong/), [12 Grams of Carbon lore dump](https://12gramsofcarbon.com/p/a-complete-dump-of-the-lore-of-silksong), [Aether Vivarium: Widow and the Weavers Who Fled](https://theaethervivarium.substack.com/p/widow-and-the-weavers-who-fled), [Steam lore discussion](https://steamcommunity.com/app/1030300/discussions/0/546746634645607420/), [TV Tropes: Silksong groups](https://tvtropes.org/pmwiki/pmwiki.php/Characters/HollowKnightSilksongGroups).
 
 ## Sources
 

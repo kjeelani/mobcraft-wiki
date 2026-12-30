@@ -13,6 +13,7 @@ The mechanics are clear enough. Now it's story and places.
 ## After that
 
 - The Act 2 and Act 3 regions. Frost first, with Sean.
+- [bot] Is the frost region's horror found or shown? Hidden rooms and optional fights, like the [Whiteward](#story-references), or on the main road?
 - Is replaying a finished quest line fun?
 - Real-world political crises caused by new technology, for the desert.
 

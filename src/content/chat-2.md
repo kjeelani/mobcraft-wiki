@@ -38,3 +38,8 @@ for Sources, I would treat it as a database that you can filter by time or perso
 ## Message 24
 
 I think we can have different logging types: one for meetings, and one for chats, chats are sessions that each have a list of messages, for now we can do it by session and the text content is just the message format you have, but we should name the session
+
+## Message 25
+
+Whiteward research
+Dig through Reddit and fan write-ups, then update Story references

@@ -30,8 +30,8 @@ export const SOURCES = [
     title: 'Chat 2: Labels, runbook and visuals',
     people: ['kaif'],
     date: '2026-12-30',
-    tags: ['wiki', 'labels', 'fights', 'pathing'],
-    summary: 'Who-said-it icons, an AI runbook, a Home section, interactive fight and pathing sketches, and this source log.',
+    tags: ['wiki', 'labels', 'fights', 'pathing', 'Whiteward'],
+    summary: 'Who-said-it icons, an AI runbook, a Home section, interactive fight and pathing sketches, this source log, and research into the Whiteward.',
   },
 ];
 
