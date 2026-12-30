@@ -1,0 +1,81 @@
+# Open questions
+
+The mechanics are clear enough. Now it's story and places.
+
+## Now
+
+**1. Who is the Husk Shaman?** Why can a desert husk calm skeleton spirits? Shaman or Diviner? You'll answer this later.
+
+**2. What kills you at the end of a winning run?**
+
+**3. Names** for the illager-like people, the Players, and the End.
+
+## After that
+
+- The Act 2 and Act 3 regions. Frost first, with Sean.
+- Is replaying a finished quest line fun?
+- Real-world political crises caused by new technology, for the desert.
+
+## Things we need to make
+
+- **The Act 1 recruit list.** About 12 units. For each: nation, damage type, moves, and whether you hire them or earn them.
+- **Prices, later.** Everything numeric waits in the [balancing scratchpad](#balancing).
+- **Enemy groups** for each farming spot, with habits and move patterns.
+- **About 10 Act 1 relics**, covering each kind: one unit, matching units, whole party, outside combat.
+
+## Answered
+
+| Question | Your answer |
+|---|---|
+| Which engine? | Godot |
+| Which platform? | PC first, phone later |
+| What do we design first? | Act 1 |
+| What do you do on your turn? | Pick from each unit's fixed moves. No cards |
+| What do enemy plans point at? | Spaces |
+| What happens past 80 time? | The boss's Dominion, in three steps, until the act ends |
+| What happens to a dead unit's relics and equipment? | You keep the relics |
+| Can you farm one spot forever? | No. Two easy encounters, then a hard one |
+| Can soul get past the Evoker's ritual? | Yes |
+| Why are zombies and skeletons at peace? | They aren't hostile now. The wall is an uneasy truce that suits both, to shut out their shame |
+| Is there a fight in the desert's neutral ending? | Yes. The Templar fights you as practice for his ritual |
+| How do you leave in the desert's true ending? | The other nations let you |
+| Does the crown control, or remind? | It controlled once. Now only the memory is left |
+| Does a quest line stay after its true ending? | No, it's done for good, for now |
+| What makes the story move forward? | A quest line per boss after about 3 wins. Its true ending gives a memory. Nine unlock the true Act 4 |
+| Is the hero one of the Players? | They're human, and can rewind time by dying |
+| What can you see on the map? | Every place, and how many quests each board has. Not the quests or the goods |
+| What makes fights harder? | The place, and your build. Each spot goes easy, easy, hard |
+| What refills between acts? | Health, soul and stamina |
+| Is equipment separate from relics? | No, relics are the only thing you equip |
+| How do enemies pick targets? | One fixed habit each |
+| What happens to a fallen recruit? | Gone for good |
+| How do you gain recruits? | Hired or through quests, depending on the recruit |
+| Do fights and quests cost moves? | Yes, and moves are now called time |
+| Can units move during a fight? | No. You place them beforehand, unless a move lets you |
+| What does a soul attack cost? | Some of your own soul. It can kill you |
+| Does an empty soul bar kill a unit? | Yes |
+| Is the Brawler a solo class? | No. Going alone should be very hard. Aim for 2 recruits in Act 1, 4 in Act 2, 6 in Act 3 |
+| If your hero dies, is the run over? | Yes |
+| How do you get soul back? | Resting, certain merchants, and a few other ways |
+| Do you start with a companion? | No. Classes start with other advantages, such as gold |
+| Do you see the enemies before placing? | Yes |
+| How many units act each turn? | All of them, one action each. Then the enemy goes |
+| Do you know the boss from move one? | Yes, and you start in its region's central town |
+| If you start next to the boss, why leave? | Other towns hold the answer to this boss |
+| How does healing work? | Resting in a central town, for time. Healing during fights is still open |
+
+These are marked as leaning in the wiki. Say "lock it" for any you want settled.
+
+## Parked until Act 1 works
+
+- Acts 2 and 3, and the final boss.
+- Story mode, quick runs and multiplayer. One mode for now, save at any point, and decide on multiplayer before the real game code starts.
+- Is the world a program?
+- What carries over between runs? Is there a home base?
+- Which creatures need new names and shapes?
+
+## Smaller details for later
+
+- Does resting refill stamina too?
+- How many moves does a unit start with, and how many slots can it reach?
+- Who is building it?

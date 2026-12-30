@@ -1,0 +1,64 @@
+// The sidebar. To add a page: put <id>.md (or .mdx) in src/content/,
+// then add it to a group below. Pages not listed here still work by URL.
+export const GROUPS = [
+  {
+    title: 'Start',
+    pages: [
+      ['start-here', 'Start here', 'The game on one page, with a diagram'],
+      ['questions', 'Open questions', 'What we still need to decide'],
+      ['process', 'How we tighten this', 'The labels, and small rounds'],
+    ],
+  },
+  {
+    title: 'Gameplay',
+    pages: [
+      ['run-loop', 'Loop per run', 'Map, time, quests, relics, levels and run length'],
+      ['pathing', 'Pathing', 'Where to go, what it costs, and Dominion'],
+      ['fights', 'Fights', 'Turns, damage types, position and the Act 1 bosses'],
+      ['outside-run', 'Loop outside a run', 'Unlocks, starts and what carries over'],
+      ['balancing', 'Balancing scratchpad', 'Raw numbers, parked for later'],
+    ],
+  },
+  {
+    title: 'Story',
+    pages: [
+      ['history', 'Players and Stray Soul', 'The history, and why your arrival is a problem'],
+      ['lore', 'Lore', 'The world, the nations and the places'],
+      ['nine-regions', 'The nine regions', 'One question each, across all acts'],
+      ['quest-lines', 'Quest lines and memories', 'How the story moves across runs'],
+    ],
+  },
+  {
+    title: 'Act 1',
+    pages: [
+      ['zombie-kingdom', 'Zombie Kingdom', 'King Strongarm, the wall, and the crown'],
+      ['skeleton-republic', 'Skeleton Republic', 'Soulmass, and why they fear you'],
+      ['desert', 'Desert', 'The Templar, geomancy and willing souls'],
+    ],
+  },
+  {
+    title: 'Craft',
+    pages: [
+      ['story-method', 'Story method', 'Questions first, plot last'],
+      ['art-direction', 'Art direction', 'Look and naming'],
+      ['story-references', 'Story references', 'Anime and games that share our ideas. Spoilers'],
+      ['research', 'Games to learn from', 'One thing to look for in each'],
+    ],
+  },
+  {
+    title: 'Sources',
+    pages: [
+      ['recording-1', 'Recording 1', 'The first voice note, unedited'],
+      ['message-2', 'Messages', 'Every typed message, unedited'],
+    ],
+  },
+];
+
+export const PAGES = GROUPS.flatMap((g) => g.pages.map(([id, title, desc]) => ({ id, title, desc, group: g.title })));
+
+const modules = import.meta.glob('./content/*.{md,mdx}', { eager: true });
+const raw = import.meta.glob('./content/*.{md,mdx}', { eager: true, query: '?raw', import: 'default' });
+
+const idOf = (path) => path.replace(/^.*\//, '').replace(/\.mdx?$/, '');
+export const CONTENT = Object.fromEntries(Object.entries(modules).map(([p, m]) => [idOf(p), m.default]));
+export const TEXT = Object.fromEntries(Object.entries(raw).map(([p, t]) => [idOf(p), t]));
