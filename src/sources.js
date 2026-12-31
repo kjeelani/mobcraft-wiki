@@ -33,6 +33,15 @@ export const SOURCES = [
     tags: ['wiki', 'labels', 'fights', 'pathing', 'Whiteward', 'theme', 'Act 1'],
     summary: 'Who-said-it icons, an AI runbook, a Home section, interactive fight and pathing sketches, this source log, research into the Whiteward, and Act 1 reframed around generational guilt.',
   },
+  {
+    id: 'chat-3',
+    type: 'Chat',
+    title: 'Chat 3: Mechanics framework',
+    people: ['kaif'],
+    date: '2026-12-31',
+    tags: ['fights', 'classes', 'enemies', 'Zombie Kingdom', 'testing'],
+    summary: 'What to decide, and in what order, to test the core mechanics: one nation, two starting classes, the boss, then recruits.',
+  },
 ];
 
 // Split a chat page into its messages.

@@ -35,7 +35,7 @@ To add a person, add a line to `src/people.js`.
 
 A message, a voice note, comments on a page: treat it the same way.
 
-1. **Log it word for word first.** Chats go in the current chat page as a new numbered message. Meetings get their own page. Then add or update the entry in `src/sources.js`. Never edit what someone said, only add to the end.
+1. **Answer first, then log.** [kaif] Reply with the answer or the next steps before doing the logging, so the person isn't kept waiting. Then log what they said word for word: chats go in the current chat page as a new numbered message, and meetings get their own page. Add or update the entry in `src/sources.js`. Never edit what someone said, only add to the end.
 2. **Sort every point into one of three buckets.**
    - **Settled.** They said it's decided, or said it firmly and more than once. Mark it with their name, and ask whether to lock it.
    - **Not sure yet.** Something they want to revisit. Mark it with their name.

@@ -8,7 +8,7 @@ What happens between starting a run and winning or losing it. Updated after mess
 2. [kaif] Look at the map: what's near, what's far, what this town lacks.
 3. [kaif] Spend time to travel, rest, fight, recruit and do quests.
 4. [kaif] Share out XP to level your units, including yourself.
-5. [kaif] Beat the act's boss. Go past 80 time and its [Dominion](#pathing) makes that harder.
+5. [kaif] Beat the act's boss. Go past 72 hours and its [Dominion](#pathing) makes that harder.
 6. [kaif] Repeat for Acts 2 and 3, then a final boss.
 
 ## Fights
@@ -58,11 +58,13 @@ Fights have [their own page](#fights): turns, damage types, position and the Act
 
 ## Time
 
-- [kaif] Each act gives you a fixed amount of **time**, about 80. This replaces moves.
+- [kaif] Each act gives you a fixed amount of **time**: 72 hours, plus 6 for Dominion I and 6 more for Dominion II. This replaces moves.
+- [kaif] The boss can be challenged from 48 hours on, from its plaza.
+- [kaif] Plaza to plaza is about 8 hours, so you can only really work one region, plus some places nearby. It doesn't have to be the one you start in.
 - [kaif] **Almost everything costs time**: travelling, fighting, resting, quests. The question is always whether this is worth what it costs.
 - [kaif] **Farming is the steady choice.** Reliable XP and gold, but you may miss recruits and powerful relics.
 - [kaif] **Quests are the bigger bet.** They're where recruits and strong relics come from.
-- [kaif] Example costs: 5 to reach a farming spot, 7 per encounter there.
+- [kaif] Example costs: 2 hours from the plaza to the Flower Fields, 3 per encounter, 3 for a rest. [Balancing scratchpad](#balancing)
 
 ### [bot] Kaif's example, worked through
 
@@ -111,8 +113,8 @@ The quester has 13 left: enough for one more quest, or one more fight.
 - [bot] **The typical party leaves room on the grid.** You plus 6 fills 7 of 9 spaces, so a summon or one bigger unit still fits.
 - [bot] **The first recruit has to come early.** You start alone, so the first fight or two must be winnable alone, and a recruit should be reachable within the first two stops.
 - [bot] **150 gold sets your prices.** If it should buy an Alchemist one recruit straight away, a common recruit costs about 100 to 150.
-- [bot] **Time also controls how long people play.** At 7 per encounter, 80 time buys at most 11 fights before Dominion starts. If playtests run past an hour, raise the costs.
-- [bot] **Say time in the world's own terms.** Calling it hours makes 80 a little over three days. "The king marches in three days" is a story. "80 moves" is a counter.
+- [bot] **Time also controls how long people play.** At 3 hours an encounter, 72 hours buys at most 24 fights, but farming spots close for a day, so far fewer in practice.
+- [kaif] **Time is now in hours.** 72 hours is three days. [bot] "The king marches in three days" is a story. "72 moves" is a counter.
 - [bot] **Show possible enemy groups before you pay.** Then farming is a choice you can judge.
 - [bot] **Permanent death makes levels a risk.** A level 5 recruit carries 9 XP that can vanish. That suits soul attacks well, since a recruit can spend their last soul to win a fight.
 - [bot] **More units means longer fights.** Act 1 looks safe at 3 units. Act 3 is where to watch the clock.

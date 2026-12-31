@@ -16,6 +16,8 @@ export const GROUPS = [
       ['pathing', 'Pathing', 'Where to go, what it costs, and Dominion'],
       ['fights', 'Fights', 'Turns, damage types, position and the Act 1 bosses'],
       ['outside-run', 'Loop outside a run', 'Unlocks, starts and what carries over'],
+      ['classes', 'Classes', 'The Brawler and the Alchemist'],
+      ['test-framework', 'Testing the mechanics', 'What to decide, in what order, before any numbers'],
       ['balancing', 'Balancing scratchpad', 'Raw numbers, parked for later'],
     ],
   },
@@ -32,6 +34,7 @@ export const GROUPS = [
     title: 'Act 1',
     pages: [
       ['zombie-kingdom', 'Zombie Kingdom', 'King Strongarm, the wall, and the crown'],
+      ['flower-fields', 'Flower Fields', 'The first farming spot, with three encounters'],
       ['skeleton-republic', 'Skeleton Republic', 'Soulmass, and why they fear you'],
       ['desert', 'Desert Tribes', 'The Templar, geomancy and willing souls'],
     ],

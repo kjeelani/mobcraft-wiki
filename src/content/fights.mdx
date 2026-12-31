@@ -10,11 +10,11 @@ How combat works, and what the Act 1 bosses test. Updated after message 22.
 
 1. You see the enemy group and what it plans to do first.
 2. You place your units. After that, you see each new plan at the start of every turn.
-3. Each of your units takes up to one action: attack, block, eat, recharge and so on.
+3. Your hero takes up to 3 actions, and each recruit takes 1: attack, block, eat, recharge and so on.
 4. You end your turn.
 5. The enemies do what they showed you.
 
-- [kaif] Turn-based. One action per unit, then the enemy side goes.
+- [kaif] Turn-based. The hero gets 3 actions a turn from the start of a run, and can repeat a move. Most recruits and enemies get 1, with exceptions. Then the enemy side goes. [Classes](#classes)
 - [kaif] No cards. Every unit has fixed moves, always available unless on cooldown or disabled.
 - [kaif] Attacks are certain. No chance rolls.
 - [kaif] **If your hero dies, the run is over**, even with recruits still standing.
@@ -69,10 +69,17 @@ How combat works, and what the Act 1 bosses test. Updated after message 22.
 ## Poison and hunger
 
 - [kaif] **Hunger** drains stamina. Eternal Starvation takes all of it every turn.
-- [kaif] **Poison** grows each turn, and physical resistance changes how much it hurts.
+- [kaif] **Poison** grows each turn. Resistance and block don't stop it. It ticks at the end of the applier's side's turn. The formula is in the [balancing scratchpad](#balancing).
 - [kaif] **The feel:** Poison II is a slow threat you can outrun. Poison V is a death sentence in about three turns.
-- [bot] The formula is parked in the [balancing scratchpad](#balancing).
 - [bot] A party built on magic barely feels hunger. That's fine against Strongarm, because poison still hits them.
+
+## Statuses and passives
+
+- [kaif] A status shows as an icon, with turns left as a superscript and its strength as a Roman numeral subscript.
+- [kaif] **Vulnerable I**: +33% damage taken. **Weak I**: −20% damage dealt. Physical and magic only. Soul ignores them.
+- [kaif] **Damage order:** raw first, then all percentages added together, then block. Always rounded down. Worked example in the [balancing scratchpad](#balancing).
+- [kaif] **Block** lasts until the end of the enemy's turn, unless a creature says otherwise. The Flesheater keeps its block.
+- [kaif] **Every species has passives.** Zombies have Starvation, plants have Chlorophyll. Stronger creatures can have their own, or carry relics you can loot. Examples on the [Flower Fields](#flower-fields).
 
 ## Position
 

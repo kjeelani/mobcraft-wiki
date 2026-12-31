@@ -18,11 +18,24 @@ The mechanics are clear enough. Now it's story and places.
 - Is replaying a finished quest line fun?
 - Real-world political crises caused by new technology, for the desert.
 
+## Mechanics, for the first fight test
+
+From [Chat 3](#sources). The plan is on [Testing the mechanics](#test-framework).
+
+- [bot] **How long should each kind of fight last?** Easy, hard, special, boss. This sets every enemy's HP. See the [first balance read](#balancing).
+- [bot] Does a rest refill stamina? Is Concentrate limited to once a turn?
+- [bot] Should a solo Brawler be stronger than a Brawler with one recruit, early in Act 1?
+- [bot] What does Starvation II do? Who do Tackle and Leech aim at? Who does Feed hit?
+- [bot] Are the vines' 25 stamina each part of the Flesheater's shared pool?
+- [bot] What does each encounter pay?
+- [bot] The Alchemist's bars, moves and passive.
+- [bot] Is Dominion III from 85 hours?
+
 ## Things we need to make
 
 - **The Act 1 recruit list.** About 12 units. For each: nation, damage type, moves, and whether you hire them or earn them.
 - **Prices, later.** Everything numeric waits in the [balancing scratchpad](#balancing).
-- **Enemy groups** for each farming spot, with habits and move patterns.
+- **Encounters** for each farming spot, with habits and move patterns. The [Flower Fields](#flower-fields) has 3 of its 6.
 - **About 10 Act 1 relics**, covering each kind: one unit, matching units, whole party, outside combat.
 
 ## Answered
@@ -34,9 +47,10 @@ The mechanics are clear enough. Now it's story and places.
 | What do we design first? | Act 1 |
 | What do you do on your turn? | Pick from each unit's fixed moves. No cards |
 | What do enemy plans point at? | Spaces |
-| What happens past 80 time? | The boss's Dominion, in three steps, until the act ends |
+| How long is an act? | 72 hours. Dominion I from 73 to 78, II from 79 to 84. The boss opens at 48 hours, from its plaza |
+| What happens past 72 hours? | The boss's Dominion, in three steps, until the act ends |
 | What happens to a dead unit's relics and equipment? | You keep the relics |
-| Can you farm one spot forever? | No. Two easy encounters, then a hard one |
+| Can you farm one spot forever? | No. Two easy encounters, then a hard one, then it's closed for 24 hours. Pool of 4 easy and 2 hard |
 | Can soul get past the Evoker's ritual? | Yes |
 | Why are zombies and skeletons at peace? | They aren't hostile now. The wall is an uneasy truce that suits both, to shut out their shame |
 | Is there a fight in the desert's neutral ending? | Yes. The Templar fights you as practice for his ritual |
@@ -55,7 +69,7 @@ The mechanics are clear enough. Now it's story and places.
 | What is the desert region called? | The Desert Tribes |
 | What happens to a fallen recruit? | Gone for good |
 | How do you gain recruits? | Hired or through quests, depending on the recruit |
-| Do fights and quests cost moves? | Yes, and moves are now called time |
+| Do fights and quests cost moves? | Yes, and moves are now called time, counted in hours. An encounter is 3 hours |
 | Can units move during a fight? | No. You place them beforehand, unless a move lets you |
 | What does a soul attack cost? | Some of your own soul. It can kill you |
 | Does an empty soul bar kill a unit? | Yes |
@@ -64,7 +78,7 @@ The mechanics are clear enough. Now it's story and places.
 | How do you get soul back? | Resting, certain merchants, and a few other ways |
 | Do you start with a companion? | No. Classes start with other advantages, such as gold |
 | Do you see the enemies before placing? | Yes |
-| How many units act each turn? | All of them, one action each. Then the enemy goes |
+| How many units act each turn? | All of them. The hero gets 3 actions, most recruits and enemies 1. Then the enemy goes |
 | Do you know the boss from move one? | Yes, and you start in its region's central town |
 | If you start next to the boss, why leave? | Other towns hold the answer to this boss |
 | How does healing work? | Resting in a central town, for time. Healing during fights is still open |

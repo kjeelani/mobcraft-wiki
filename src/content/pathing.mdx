@@ -11,7 +11,7 @@ import PathingDemo from '../components/PathingDemo.jsx'
 - [kaif] You know the boss from the start. You begin in its town, and the answer to it is usually somewhere else.
 - [kaif] Every stop has a cost in time: travel, encounters, quests, rest.
 - [kaif] Farming is steady. Quests risk more for recruits and powerful relics.
-- [kaif] Going past 80 triggers the boss's Dominion.
+- [kaif] Going past 72 hours triggers the boss's Dominion.
 
 ## Plan a route
 
@@ -49,20 +49,20 @@ import PathingDemo from '../components/PathingDemo.jsx'
 
 ## Dominion: borrowing time
 
-[kaif] Time doesn't stop at 80. You can keep going, but the boss's power starts to cover the land, and it lasts until the act ends.
+[kaif] Time doesn't stop at 72 hours. You can keep going, but the boss's power starts to cover the land, and it lasts until the act ends.
 
 | Time used | Dominion | King Strongarm's version |
 |---|---|---|
-| Up to 80 | None | A fair fight |
-| 81 to 85 | I | Your troops have Hunger I |
-| 86 to 90 | II | Poison II and Hunger III |
-| 91 or more | III | Poison V and Eternal Starvation: troops lose all their stamina every turn. Close to a death sentence |
+| Up to 72 | None | A fair fight |
+| 73 to 78 | I | Your troops have Hunger I |
+| 79 to 84 | II | Poison II and Hunger III |
+| [bot] 85 or more | III | Poison V and Eternal Starvation: troops lose all their stamina every turn. Close to a death sentence |
 
 - [kaif] It's a real option for a strong build that wants a little more setup for Act 2 or 3. You keep what you gained, and the curse ends with the act.
 
 [bot] **Example.** The farmer on the [run page](#run-loop) finishes at 75. Numbers are placeholders. One more quest costs 10 and lands on 85. They face Strongarm with one extra reward and Hunger I. That's the kind of choice you want.
 
-- [bot] **The steps are narrow for your costs.** At exactly 80, one 7-time encounter goes straight to Dominion II. One 12-time trip goes to III. Steps about as wide as a normal stop, 8 to 10, would let players feel each one.
+- [bot] **Each step is now 6 hours wide**, two encounters' worth. One 8-hour trip from 72 still skips Dominion I.
 - [bot] **Show the result before they commit.** "This will bring Dominion II" on the button. It's a gamble only if they can see it.
 
 ### [bot] Dominions for the other two bosses
