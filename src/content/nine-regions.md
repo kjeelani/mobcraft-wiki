@@ -1,37 +1,54 @@
 # The nine regions
 
-One question each, all circling the big one: [if you can change the world, does that give you the right to?](#history) Kaif's ideas are marked [kaif]. The questions are suggestions, marked [bot].
+[kaif] Each act asks one question, and its three regions are three reflections of it, answered differently. [How we write themes](#story-method)
 
 ## At a glance
 
-| Act | Region | [bot] Its question |
+| Act | Region | Question |
 |---|---|---|
-| 1 | Zombie Kingdom | Who pays for a country's safety, and who decides? |
-| 1 | Skeleton Republic | How long can an old wound justify new harm? |
-| 1 | Desert | Who decides when a new power is safe enough to use? |
-| 2 | Frost | Can a wrong this big ever be put right? |
-| 2 | Witch Society | Who should be allowed to know dangerous things? |
-| 2 | Spider Caves | What happens to the people history leaves out? |
-| 3 | Doomed Bastion | Is there a price too high for not losing? |
-| 3 | Nether Fortress | Can you stop being what you were? |
-| 3 | Ocean | If you saw it and did nothing, are you to blame? |
-| 4 | The End | If you can change the world, should you? |
+| 1 | Zombie Kingdom | [kaif] Generational guilt. [bot] *Can you guard against your past without becoming it?* |
+| 1 | Skeleton Republic | Same question |
+| 1 | Desert Tribes | Same question |
+| 2 | Frost | [bot] Old style, to redo: Can a wrong this big ever be put right? |
+| 2 | Witch Society | [bot] Old style, to redo: Who should be allowed to know dangerous things? |
+| 2 | Spider Caves | [bot] Old style, to redo: What happens to the people history leaves out? |
+| 3 | Doomed Bastion | [bot] Old style, to redo: Is there a price too high for not losing? |
+| 3 | Nether Fortress | [bot] Old style, to redo: Can you stop being what you were? |
+| 3 | Ocean | [bot] Old style, to redo: If you saw it and did nothing, are you to blame? |
+| 4 | The End | [bot] If you can change the world, should you? |
 
+- [bot] The Act 2 and Act 3 rows were written one per region, before Kaif's one-question-per-act framing. They're kept as raw material until each act gets its own question.
 - [bot] **Each act has a stage.** Act 1 is about people living with the aftermath. Act 2 is about what the Players did there. Act 3 is about those who know the truth.
 
-## Act 1
+## Act 1: one question, three answers
+
+- [kaif] **All of Act 1, inside the walls, is about generational guilt.** Because of past mistakes, people overcorrect and won't allow change. In the end they become the very thing they were trying to prevent.
+- [kaif] **The question is the same, answered differently.** King Strongarm and Soulmass have similar arcs, solved differently.
+
+| | [kaif] Zombie Kingdom | [kaif] Skeleton Republic | [kaif] Desert Tribes |
+|---|---|---|---|
+| **The past** | Bound by another's will: the Players' | The Players' soul experiments | Shut in by the wall, enforced by the king |
+| **Who carries it** | King Strongarm, both the enforcer and the past victim | Soulmass, made by the elders as a reminder and a protection | The Templar, who builds a power to break free |
+| **How the cycle ends** | Uprising and violence | Negotiation, peace and understanding | Breaking free to find their own destiny |
+| **[bot] How it became the thing it feared** | The bound king binds his own people | The protection became the oppressor the republic lives in fear of | [bot] The way out is golems: souls bound to serve. Breaking free by binding others |
 
 **Zombie Kingdom**
 
-- [bot] Worked for the Players and was blamed for it. [Full page](#zombie-kingdom).
+- [kaif] Worked for the Players, bound by their will through the crown. The king now enforces the wall. [Full page](#zombie-kingdom).
 
 **Skeleton Republic**
 
-- [kaif] Ruled in practice by Soulmass, the collected ancestors, which the living fear. [Full page](#skeleton-republic).
+- [kaif] Ruled in practice by Soulmass, which the living fear. [Full page](#skeleton-republic).
 
-**Desert**
+**Desert Tribes**
 
 - [kaif] The Templar's geomancers build golems from willing souls of the dead, against the king's wishes. [Full page](#desert).
+
+**[bot] Reading the three together**
+
+- [bot] **Force means something different in each.** In the Kingdom, violence is the true ending. In the Republic, breaking Soulmass apart by force is the *neutral* ending, and the true one is a ritual you survive. The same tool, judged differently by each nation's past.
+- [bot] **Order of play changes what you think.** Seeing the Kingdom's uprising first makes the Republic's patience feel slow. Seeing the Republic first makes the uprising feel like a failure. The player builds their own answer from the order they chose.
+- [bot] **The Desert Tribes are the hardest test of the question.** They're the ones breaking the cycle, and they may be starting a new one.
 
 ## Act 2
 

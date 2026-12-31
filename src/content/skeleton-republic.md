@@ -1,10 +1,16 @@
 # The Skeleton Republic
 
-Rewritten from Kaif's message 19. The earlier "dead still vote" suggestion is gone.
+Rewritten from Kaif's message 19, and reframed around Act 1's question from message 26.
 
 ## The question
 
-[bot] **How long can an old wound justify new harm?**
+[kaif] **Generational guilt**, Act 1's question. [bot] *Can you guard against your past without becoming it?* [All three answers](#nine-regions)
+
+- [kaif] **Soulmass was created by the past elders as a reminder and a protection.**
+- [kaif] Its arc is like King Strongarm's. The question is the same; the answer is different.
+- [kaif] **Here the cycle ends through negotiation, peace and understanding.**
+- [bot] **How it became the thing it feared:** a protection against people who used souls without consent became a mass of souls that rules the living by fear.
+- [bot] Commentary topic, if we want one: tradition that hardens into control, such as councils of elders and religious authorities that outlive their purpose.
 
 ## What Kaif has given it
 
@@ -16,6 +22,7 @@ Rewritten from Kaif's message 19. The earlier "dead still vote" suggestion is go
 
 - [kaif] The boss is now called **Soulmass**, not the Soul Tyrant.
 - [kaif] It's the collected ancestors, who followed in Stray Soul's footsteps to form one unified collective.
+- [kaif] The elders made it as a reminder of what was done to them, and a protection against it happening again.
 - [kaif] Over time it became rampant and overzealous about keeping the old order.
 - [kaif] The living republic is afraid of angering it.
 
@@ -32,6 +39,7 @@ Rewritten from Kaif's message 19. The earlier "dead still vote" suggestion is go
 - [kaif] It splits into 2, then 4. Each smaller mass hits 75% as hard.
 - [kaif] You need high physical burst and decent area soul damage.
 - [kaif] The republic thanks you, but doesn't trust you. You can do what the Players did. You're a necessary evil, and they want you gone.
+- [bot] **Why this is only the neutral ending.** You break their protection by force, exactly as a Player would have. The cycle isn't broken; you've just proved their fear right.
 
 **True**
 
@@ -39,6 +47,7 @@ Rewritten from Kaif's message 19. The earlier "dead still vote" suggestion is go
 - [kaif] The fight is a 15-turn ritual you have to survive.
 - [kaif] It needs a different build: debuffs and healing instead of burst.
 - [kaif] It shows you can bring good progress while keeping the collective identity the skeletons are proud of. You respect their culture, and they come to like you.
+- [bot] **The fight is the theme.** Fifteen turns where the goal is to survive, not to win: you prove you won't do what the Players did, by surviving instead of winning.
 - [kaif] You get this boss's memory.
 
 ## Still open

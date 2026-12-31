@@ -1,10 +1,14 @@
-# The Desert
+# The Desert Tribes
 
-Rewritten from Kaif's message 19. Most of this is now Kaif's.
+Rewritten from Kaif's message 19, and reframed around Act 1's question from message 26. [kaif] The region is now called the **Desert Tribes**.
 
 ## The question
 
-[bot] **Who decides when a new power is safe enough to use?** Drawn from Kaif's Tesla and Autopilot comparison.
+[kaif] **Generational guilt**, Act 1's question. [bot] *Can you guard against your past without becoming it?* [All three answers](#nine-regions)
+
+- [kaif] **Here someone creates a power to break free from the enforcement, and find their own destiny.** The Templar builds golems to get out from under King Strongarm.
+- [bot] **How it could become the thing it fears:** golems are souls bound to serve. To escape being bound by the king, the Templar binds the dead. Most are willing, but not all.
+- [bot] **Commentary, which is Kaif's Tesla and Autopilot comparison:** who decides when a new technology is safe enough to use? This is the commentary question, not the theme. It sits under the theme and gives the region its real-world angle.
 
 ## Who lives here
 
@@ -30,7 +34,7 @@ Rewritten from Kaif's message 19. Most of this is now Kaif's.
 - [kaif] Golems are powered by souls of people who have already died. Most are willing.
 - [kaif] It's meant to parallel Tesla, Autopilot and automation: real benefits, and sometimes it goes badly wrong.
 - [kaif] Inspired by Wynncraft's Iron Heart quests, where the golems turn out to be people with their souls trapped inside.
-- [bot] **The failure rate is the politics.** The Templar thinks the harm is rare and worth it. The king thinks one desecrated soul is too many. Neither has counted properly.
+- [bot] **The failure rate is the commentary.** The Templar thinks the harm is rare and worth it. The king thinks one desecrated soul is too many. Neither has counted properly.
 - [bot] It looks like the Players' soul experiments from the outside, which is why the king hates it.
 
 ## The archaeologist
@@ -58,6 +62,7 @@ Rewritten from Kaif's message 19. Most of this is now Kaif's.
 - [kaif] The zombies and skeletons agree to rebuild their walls to leave the Templar's nation outside. It becomes independent.
 - [kaif] The skeletons want to work with them on a safer, more ethical way to make golems.
 - [kaif] **The other nations let you leave.**
+- [bot] **Why it ends the cycle.** Nobody wins by force. The wall stays, but now it's agreed to by the people on both sides, and the Tribes choose their own way. That's the difference between a wall that binds and a border.
 - [kaif] You get this boss's memory. [How memories work](#quest-lines)
 
 ## Research to do

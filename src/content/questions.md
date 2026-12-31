@@ -14,6 +14,8 @@ The mechanics are clear enough. Now it's story and places.
 
 - The Act 2 and Act 3 regions. Frost first, with Sean.
 - [bot] Is the frost region's horror found or shown? Hidden rooms and optional fights, like the [Whiteward](#story-references), or on the main road?
+- [bot] Pick the wording for Act 1's question. Three drafts are on [How we build stories](#story-method).
+- [bot] One thematic question each for Act 2 and Act 3, with three regions as three reflections, like Act 1.
 - Is replaying a finished quest line fun?
 - Real-world political crises caused by new technology, for the desert.
 
@@ -49,6 +51,8 @@ The mechanics are clear enough. Now it's story and places.
 | What refills between acts? | Health, soul and stamina |
 | Is equipment separate from relics? | No, relics are the only thing you equip |
 | How do enemies pick targets? | One fixed habit each |
+| What is Act 1 about? | Generational guilt. One question, answered three ways: uprising (Zombie Kingdom), negotiation (Skeleton Republic), breaking free (Desert Tribes) |
+| What is the desert region called? | The Desert Tribes |
 | What happens to a fallen recruit? | Gone for good |
 | How do you gain recruits? | Hired or through quests, depending on the recruit |
 | Do fights and quests cost moves? | Yes, and moves are now called time |

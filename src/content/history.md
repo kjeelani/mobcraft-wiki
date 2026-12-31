@@ -7,6 +7,8 @@ The history underneath everything. Kaif's story from recording 1. Suggestions fo
 - [bot] **If you have the power to change the world, does that give you the right to?**
 - [bot] The Players said yes. Stray Soul said never again. You're the first person in a thousand years who has to answer.
 - [kaif] **Kaif's version: reckless progress against careful progress.** The neutral endings move forward at any cost, like AI companies today. The true endings take time to understand people first.
+- [kaif] **Act 1's question is generational guilt.** Each nation overcorrects for the Players' time, and risks becoming what it feared. [The three answers](#nine-regions)
+- [bot] The two fit together: the careful, true endings are the ones that break the cycle of guilt, not just the wall.
 
 ## What happened
 

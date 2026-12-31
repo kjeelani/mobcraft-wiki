@@ -31,7 +31,7 @@ Each one's question and tensions are on [the nine regions](#nine-regions).
 |---|---|---|
 | Zombie Kingdom | 1 | King Strongarm has walled off all of Act 1. A supercharging sword and shield is passed down between rulers. A prince wants to overthrow him and open up to others. Bad reputation from past events. Fairly friendly to humans |
 | Skeleton Republic | 1 | Magic, shamanism, souls. Hostile to the zombies. Absolutely hates humans. Boss: Soulmass, the collected ancestors. [Story](#skeleton-republic) |
-| Desert | 1 | Desert spirits, husks and an illager-like people. The Templar's geomancers make golems from souls of the dead. [Story](#desert) |
+| Desert Tribes | 1 | Desert spirits, husks and an illager-like people. The Templar's geomancers make golems from souls of the dead. [Story](#desert) |
 | Frost region | 2 | Strong soul attackers, ice dragons, a lich. Easiest place to level. Few relics, some good |
 | Witch Society | 2 | Different schools, each with quests. Very strong relics and magic, weakest for levelling. Friendly to humans |
 | Spider Caves | 2 | Dungeons with many niche or middling relics. Home of the Spider Queen |
@@ -42,7 +42,7 @@ Each one's question and tensions are on [the nine regions](#nine-regions).
 
 ## [bot] What I noticed
 
-- [bot] **The villain has a point.** Stray Soul is made of the Players' victims, and the hero belongs to the people who hurt them. That may be the theme: what do you owe for harm your own kind did?
+- [bot] **The villain has a point.** Stray Soul is made of the Players' victims, and the hero belongs to the people who hurt them. That may be the theme: what do you owe for harm your own kind did? It's the hero's side of Act 1's [generational guilt](#nine-regions): every nation inside the walls is living with the Players' past, and the hero inherits it.
 - [bot] **The soul stat and the soul story are the same thing.** Soul damage goes straight through armour, and Stray Soul is made of souls. Few games get that link for free.
 
 ## Loose threads

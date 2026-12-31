@@ -43,3 +43,23 @@ I think we can have different logging types: one for meetings, and one for chats
 
 Whiteward research
 Dig through Reddit and fan write-ups, then update Story references
+
+## Message 26
+
+Overview
+
+the questions is about generational guilt for the zombie kingdom. it is focused on how due to past mistakes, one tends to overcorrect and not allow for change, in essense becoming the very type of being they are trying to avoid from occuring. so your wordage is not a good thematic question (use genesis narrative web what defines a thematic question as an eample)
+
+For the soulmass, again that question doesn't make sense based off the lore I gave you. It is a similar question given different form. In fact all 3 share that same central question
+
+The Zombie King is both the enforcer and the past victim of the trauma of being bound by another's will, the Soulmass was cerated by the past elders as a reminder and protection, so they both have similar arcs, but solved fiferently (the question is the same answered differently). in the true ending of zombi eking, the cycle is ended through uprising and violence, in the skeleton republic, it is through negotiation, peace and understanding, simarly to the Desert Region we can call the Desert Tribes. however for the desert tribes it is someone creating a power to break free from the enforcement and find their own destiny.
+
+in my eyes all of act 1 within the walls is focused on this question, but each serve as different reflections, and i think we need to revisit a lot of your suggestions with this framing.
+
+once we do that, i also want to start a nother session where i can discuss with you a frameowrk iun which we can test the overall mechanics. i know you made something, but i want to give you a LOT more detail. i think it is best to start off with
+A) at least two different starting classes and their abilities and moves when starting (Brawler, Alchemist) + their skill tree (we dont have to worry about recruits JUST now, i think starting with the main character's moveset and evolution helps frame things)
+B) ideally we do this first actually, which is that we map out what can be done within ONE nation's entire set. so this includes for the Zombie Kingdom what does it's "plaza" entail, what quest pool does it have, how does the "farming" spot look like, and map out ALL possible enemies that can be fought. from their designing recruits to counterplay these enemies is the natural progression
+C) once we do this, design the boss
+D) FINALLY, we can now design recruits
+
+in that new session, see if that is good or if there are alternate approaches to get tight on the mechanics we want to test. i can even get you specific numbers but we need a framework for what we should decide first

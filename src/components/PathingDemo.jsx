@@ -19,14 +19,14 @@ const NODES = {
     ],
     shop: [{ id: 'charm', name: '🦴 Bone charm (relic)', gold: 80, relic: '🦴 Bone Charm' }] },
   orchard: { name: 'Bone Orchard', kind: 'haunt', nation: 'Skeleton Republic', x: 545, y: 225, icon: '🌳' },
-  bazaar: { name: 'Sunken Bazaar', kind: 'plaza', nation: 'Desert', x: 400, y: 320, icon: '⛺',
+  bazaar: { name: 'Sunken Bazaar', kind: 'plaza', nation: 'Desert Tribes', x: 400, y: 320, icon: '⛺',
     quests: [
       { id: 'golem', name: 'Salvage golem parts', cost: 10, hurt: 10, gives: { relic: '💎 Geode Heart' }, text: 'A magic relic.' },
       { id: 'wurm', name: 'Hunt the dune wurm', cost: 15, hurt: 25, elite: true, gives: { relic: '🐛 Wurm Fang', xp: 2 }, text: 'Elite. A relic and XP.' },
       { id: 'water', name: 'Guard the water caravan', cost: 8, hurt: 5, gives: { gold: 40, xp: 1 }, text: 'Gold and a little XP.' },
     ],
     shop: [{ id: 'prism', name: '🔮 Mana prism (relic)', gold: 90, relic: '🔮 Mana Prism' }, { id: 'dust', name: '🌪️ Hire a dust spirit', gold: 120, recruit: '🌪️ Dust Spirit' }] },
-  temple: { name: 'Sand Temple', kind: 'expedition', nation: 'Desert', x: 555, y: 370, icon: '🛕' },
+  temple: { name: 'Sand Temple', kind: 'expedition', nation: 'Desert Tribes', x: 555, y: 370, icon: '🛕' },
 };
 
 const ROADS = [['grave', 'cove', 5], ['grave', 'marrow', 12], ['grave', 'bazaar', 12], ['marrow', 'orchard', 5], ['bazaar', 'temple', 6], ['marrow', 'bazaar', 10], ['cove', 'bazaar', 14]];

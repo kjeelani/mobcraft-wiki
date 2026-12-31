@@ -1,10 +1,15 @@
 # The Zombie Kingdom
 
-Fourth version. Updated from Kaif's message 19. Built with [Kaif's own method](#story-method).
+Fifth version. Reframed around Act 1's question from Kaif's message 26. Built with [Kaif's own method](#story-method).
 
 ## The question
 
-[bot] **Who pays for a country's safety, and who decides the price?**
+[kaif] **Generational guilt**, Act 1's question. [bot] *Can you guard against your past without becoming it?* [All three answers](#nine-regions)
+
+- [kaif] **King Strongarm is both the enforcer and the past victim** of the trauma of being bound by another's will.
+- [kaif] **Here the cycle ends through uprising and violence.**
+- [bot] **How it became the thing it feared:** the Players bound the zombie kings. Strongarm now binds his own people behind a wall, for their own good, as the Players once said of theirs.
+- [bot] Commentary topic, if we want one: isolationism after a national shame. Countries that close up after a war they were complicit in.
 
 ## What Kaif has given it
 
@@ -28,10 +33,11 @@ Fourth version. Updated from Kaif's message 19. Built with [Kaif's own method](#
 - [kaif] People think King Strongarm's power comes from the crown. It really comes from the sword and shield.
 - [kaif] You need the crown to wield them. Its curse is **the curse of knowledge**: the shame of what the zombies did.
 - [kaif] **Both are true.** The Players made the crown to bind each king to obey. When they left, the binding went with them, and only the memory stayed. Every king since has put it on and learned what their family did.
-- [bot] It explains Strongarm. He's the one person who knows what the zombies did, and walling everyone out is how he makes sure it never happens again.
+- [bot] It explains Strongarm. He's the one person who knows what the zombies did, and walling everyone out is how he makes sure no one binds them again. He doesn't see that the wall is a binding too.
 
 ## The blight
 
+- [bot] **It's the price of the overcorrection.** Nobody chose it. It's what refusing all outside help costs.
 - [bot] It's an ordinary illness. It spreads in the crowded barracks towns along the wall, where the border guards' families live.
 - [bot] The witches have a treatment. They're also friends of humans, so inviting them in breaks the treaty.
 - [bot] The capital hardly knows. The king has kept the numbers quiet, so most people honestly think things are fine.
@@ -40,8 +46,8 @@ Fourth version. Updated from Kaif's message 19. Built with [Kaif's own method](#
 
 | Who | What they believe | What they aren't saying |
 |---|---|---|
-| **King Strongarm** | A few hundred sick is better than a war | He's counted them. He knows the number |
-| **The prince** | People should know, and choose for themselves | He doesn't know what the crown holds |
+| **King Strongarm** | Never again. No one binds us while I wear the crown | He's become the one doing the binding. He's counted the sick, and knows the number |
+| **The prince** | People should know, and choose for themselves | He doesn't know what the crown holds. Once he wears it, he may make the same choice |
 | **People in the capital** | The wall works. Look around | They've never asked who guards it |
 | **The wall towns** | We gave our children to this wall | Many still support the king |
 | **The pirate captain** | I bring in medicine nobody else will | An open border would ruin the business |
@@ -65,17 +71,19 @@ Fourth version. Updated from Kaif's message 19. Built with [Kaif's own method](#
 
 [bot] **3. The Number**
 
-- [bot] You help the prince prove how many have died, and he takes it to his father. The king already knows. He asks what number would be worth a war.
-- [bot] The prince has no answer. He reads the number out in the plaza anyway.
+- [bot] You help the prince prove how many have died, and he takes it to his father. The king already knows. He answers with the past: the last time the gates opened, the zombies became someone else's tools.
+- [bot] The prince can't answer, because he hasn't worn the crown. He reads the number out in the plaza anyway. That's the spark for the uprising.
 
 ## The two endings
 
 - [kaif] **Normal.** You knock him down. He admits you're strong, and banishes you. That's how you get out.
 - [kaif] **True.** A harder fight, and this time he dies.
-- [bot] **When he calls for soldiers, nobody comes.** The guards have heard the number. He fights alone, and harder than he ever has.
+- [bot] **When he calls for soldiers, nobody comes.** The guards have heard the number. This is the uprising in Kaif's framing: his own people refuse to be bound. He fights alone, and harder than he ever has.
 - [kaif] You pick up the crown to hand to the prince, and see its memory. Then you're outside the walls, entering Act 2.
 
 [kaif] Will the prince overcome the curse? The game doesn't say.
+
+[bot] That open ending *is* the thematic question, left unanswered: the cycle was broken by violence, and the next king inherits the same knowledge.
 
 ## How it shows up in play
 

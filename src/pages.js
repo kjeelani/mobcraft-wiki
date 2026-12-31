@@ -33,7 +33,7 @@ export const GROUPS = [
     pages: [
       ['zombie-kingdom', 'Zombie Kingdom', 'King Strongarm, the wall, and the crown'],
       ['skeleton-republic', 'Skeleton Republic', 'Soulmass, and why they fear you'],
-      ['desert', 'Desert', 'The Templar, geomancy and willing souls'],
+      ['desert', 'Desert Tribes', 'The Templar, geomancy and willing souls'],
     ],
   },
   {
