@@ -1,6 +1,8 @@
 # The Flower Fields
 
-A farming spot in the [Zombie Kingdom](#zombie-kingdom), and the first one designed in full. From [Chat 3](#sources), messages 31 and 32.
+A farming spot in the [Zombie Kingdom](#zombie-kingdom), and the first one designed in full. From [Chat 3](#sources), messages 31 to 40.
+
+[kaif] **All HP and block are 25% higher than first written** (message 35). [bot] Rounded down. The first numbers are in brackets.
 
 ## The place
 
@@ -39,7 +41,7 @@ A farming spot in the [Zombie Kingdom](#zombie-kingdom), and the first one desig
 
 | | Infested Zombie Brawler (×2, front) | Infested Zombie Lobber (back) |
 |---|---|---|
-| HP | [kaif] 30 | [kaif] 20 |
+| HP | [kaif] 37 (30) | [kaif] 25 (20) |
 | Stamina | [kaif] 40 | [kaif] 40 |
 | Cycle | [kaif] Tackle → Leech → Photosynthesize, starting at a random step | [kaif] Spore Lob → Photosynthesize |
 | Passives | [kaif] Starvation I, Chlorophyll | [kaif] Starvation I, Chlorophyll |
@@ -56,8 +58,8 @@ A farming spot in the [Zombie Kingdom](#zombie-kingdom), and the first one desig
 
 | | Flesheater | Vine (×4) |
 |---|---|---|
-| HP | [kaif] 20 | [kaif] 6 |
-| Block | [kaif] 25. Doesn't fade at the end of a turn | |
+| HP | [kaif] 25 (20) | [kaif] 7 (6) |
+| Block | [kaif] 31 (25). Doesn't fade at the end of a turn | |
 | Stamina | [kaif] 100, shared with the vines | [kaif] 25 max each |
 
 **Vines.** [kaif] What they do depends on where they stand. Front vines always act first. Every attack costs 10 stamina from the shared pool.
@@ -72,12 +74,14 @@ A farming spot in the [Zombie Kingdom](#zombie-kingdom), and the first one desig
 - **Sprout** [bot] name. Two new vines, on opposite sides of the grid if there's room, otherwise in 2 random spaces.
 - **Recycle.** Kills 2 of its vines. Gains 50 max stamina, and fills it.
 
-**Flesheater, unburrowed.** [kaif] When its 25 block is gone. It can't burrow again.
+**Flesheater, unburrowed.** [kaif] When its block is gone. It can't burrow again.
 
 - **Feed.** 50 stamina. 30 damage, and heals to full. If it can't afford Feed, it goes back to Sprout and Recycle until it can.
 - [kaif] Breaking the block when you can't finish it off can cost you a lot of damage.
 - [kaif] If it dies, the vines die too.
 - [kaif] If it's too easy, the stamina could be tuned so Feed comes after 3 turns.
+- [kaif] The vines stay on the corners. A vine's moves depend on whether it's at the front, so 3 front and 1 back would be a different fight from 2 and 2.
+- [bot] B1 is empty, so B2 is always in reach. A solo Brawler's best turn (15 + 24 + 24 = 63) still beats 31 block and 25 HP. With a party, the hero's best turn leaves it on about 4 HP and unburrowed: the trap works.
 
 ## Hard: Nectar Collectors
 
@@ -85,7 +89,7 @@ A farming spot in the [Zombie Kingdom](#zombie-kingdom), and the first one desig
 
 | | Zombie Brute | Beekeeper (×2) | Bee |
 |---|---|---|---|
-| HP | [kaif] 80 | [kaif] 15 | [kaif] 4 |
+| HP | [kaif] 100 (80) | [kaif] 25 (15) | [kaif] 5 (4) |
 | Stamina | [kaif] 100. 10 a move | [kaif] None | [kaif] 40. 10 a move |
 | Passives | [kaif] Starvation II | | [kaif] Flies: hits any space. Weak soul. Swarm |
 
@@ -108,6 +112,10 @@ A farming spot in the [Zombie Kingdom](#zombie-kingdom), and the first one desig
 - **Empowering Sting.** 3 damage twice *to the Brute*, and the Brute gains 4 strength. The bee dies.
 - [kaif] Bees aim at the front unit in their own row first, then the closest.
 
+- [kaif] Beekeepers raised to 25 in message 39, so a solo Brawler needs Bash and Thrust for each.
+
+[bot] **Solo, at full stamina:** turn 1 leaves the Brute on 13, turn 2 kills it and one Beekeeper, turn 3 the other. 3 bees spawn and Honeycomb never fires. About 10 to 15 HP over 4 turns. Lose a turn anywhere (a party, Weak, low stamina) and a Beekeeper reaches its Honeycomb.
+
 [kaif] **How to beat it.** Area damage, especially ranged. A soul-trapper recruit can make the bees harmless. If you can't kill the Beekeepers before the Brute scales, it gets hard.
 
 ## [bot] Still open
@@ -115,6 +123,6 @@ A farming spot in the [Zombie Kingdom](#zombie-kingdom), and the first one desig
 - [bot] Who do Tackle and Leech aim at? Straight ahead?
 - [bot] Are the vines' 25 stamina each part of the shared pool, or separate?
 - [bot] Who does Feed hit?
-- [bot] What does each encounter pay: XP, gold, food, plant parts?
+- [bot] Each encounter's drop table. [How drops work](#run-loop)
 - [bot] The other 2 easy and 1 hard encounters.
 - [bot] Soul for every enemy, so soul builds can be judged.

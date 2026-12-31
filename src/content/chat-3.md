@@ -4,6 +4,15 @@ Kaif's typed messages, word for word. If a wiki page and this page disagree abou
 
 This chat picks up Kaif's proposal at the end of [Chat 2](#sources), message 26: map out one nation, then two starting classes, then the boss, then recruits. The aim is to agree what to decide, and in what order, before deciding values.
 
+**What Claude did, messages 27 to 40**
+
+- Proposed an order for deciding the mechanics, with a template for each step: [Testing the mechanics](#test-framework).
+- Wrote up the Brawler ([Classes](#classes)) and the first three Flower Fields encounters ([Flower Fields](#flower-fields)).
+- Ran the numbers on a solo Brawler against those encounters, then again after the 25% pass: [Balancing scratchpad](#balancing).
+- Moved time to 72 hours, the hero to 3 actions a turn, and poison to the new formula, across the gameplay pages.
+- Added drop tables and food to [Loop per run](#run-loop).
+- Changed the runbook: answer first, then log; and log a session as all of the person's messages plus a summary like this one.
+
 ## Message 27
 
 wdym by test 1
@@ -75,3 +84,37 @@ Interjection, if orgot to consider one very important thing. enemies also have a
 ## Message 33
 
 in the future can u first give me n answer or next steps and thend o the logging
+
+## Message 34
+
+dont log anything yet, but step 1 would simply be scale all hp numbers of enemies by 25%. what would that look like, what owuld that solve, and what is still missing
+
+## Message 35
+
+yeah lets do this, survivor is 25%, vunerable I is 25% rather than 33%, and the block also scales by 25%. i dont wan tthe vines to be at b1 because any vine that is not frontlining will have a different move set, and so 3 frontline one bckline vs. 2./2 is differnt. does that fix interactions. also the idea is that you are SUPPOSED to eat after each fight, and that if you cant burst fast enough you become "slower"
+
+## Message 36
+
+wait you said thrust second hit. why would the second hit hit? if no enemy is behind it just does 15
+
+## Message 37
+
+for the brute, because one position behind is still the brute the secodn thing hits if that makes sense. and yes you can solo the brute that way, but then the bees get overwhelming right? or do they not. have you considered that part fo the fight.
+
+## Message 38
+
+what? the beekeeper spawns bees every round no?  we can buff the beekeper health by a bit too, but doesnt it be first rown two bees spanw, then second round two more bees, then third round when the brute is dead 2 more bees, then one more bee cause it takes one turn to kill one beekeper (the brawler doesnt have good AOE remmeber). on top of that have u considered the weak aspect
+
+## Message 39
+
+ahh the 3 turns i see. ok we can go with this. we can also make concentrate say end your turn. so i havent even talked about enemy drops which i can, and yes i envision rations being dropped by certain enemies as well as gold. the idea is in slower fights you lose tempo by having to always spend one turn on concentrate after turn 3 (correct me if im worng0
+
+## Message 40
+
+when loggign you can concatenate myu entire user message history and then summarize your actions i think that is more efficient per session. 
+
+1) each encounter has a drop table. the drop table always includes a range of gold, followed by a set level of overall XP you can distribute across your party, followed by rolling for consumable (25% chance to get one, which increases after every whiff, where each consumable (food, potions, etc.) roll is 50% common 35% uncommon, and 15% rare from that region) followed by rolling for specific relics found in that "farming zone" + the pool of relics if relevant SPECIFIC to the fight. "special" fights always guarentee relic drops of some kind. this is sorta similar to how slay the psire does it
+
+3) different food items give you different amounts of stamina + effects. you can buy food at the general merchant at every plaza where the food is slightly different per region
+
+ok i think this is enough for you to log and commit. From here lets design the last 3 encounters of flower fields + the special encounter from the quest, + what the merchant in Gravemarket contains, + how quests work

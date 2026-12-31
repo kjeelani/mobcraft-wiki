@@ -92,6 +92,21 @@ The quester has 13 left: enough for one more quest, or one more fight.
 - [kaif] Each nation has a pool of 9 quests. A board shows up to 3.
 - [kaif] Elites come from quests, with a few exceptions.
 
+## Drops and food
+
+[kaif] Every encounter has a drop table, a bit like Slay the Spire's. It rolls in this order:
+
+1. [kaif] **Gold**, from a range.
+2. [kaif] **XP**, a set amount, shared out across your party as you choose.
+3. [kaif] **A consumable**: food, potions and so on. A 25% chance, rising after every miss. If you get one, it's common 50% of the time, uncommon 35% and rare 15%, from that region's pool.
+4. [kaif] **Relics**: from the farming spot's pool, plus a pool for that particular fight if it has one.
+
+- [kaif] **Special fights always drop a relic** of some kind.
+- [kaif] Some enemies drop rations, as well as gold.
+- [kaif] **Food items differ**: each gives its own amount of stamina, plus its own effects.
+- [kaif] The general merchant at every plaza sells food, a little different in each region.
+- [bot] The consumable chance works like Slay the Spire's potion chance. We still need how much it rises after a miss, and whether it resets after a hit.
+
 ## Relics
 
 - [kaif] Relics are the only thing you equip. Each is given to one unit.
@@ -136,7 +151,7 @@ This is a rough estimate: 5 seconds a decision and 5 turns a fight, with no enem
 
 ## Name ideas for the central towns
 
-- [bot] Zombie Kingdom: Gravemarket, the Muster, Oldwall Square.
+- [kaif] Zombie Kingdom: **Gravemarket**. [bot] Other ideas were the Muster and Oldwall Square.
 - [bot] Skeleton Republic: the Ossuary Forum, Marrowgate.
 - [bot] Desert: the Sunken Bazaar, Lastwell.
 

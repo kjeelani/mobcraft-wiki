@@ -5,9 +5,10 @@ What to decide, and in what order, so we can test the core mechanics. From [Chat
 ## Where we are
 
 - [kaif] **The Brawler's starting kit is done.** [Classes](#classes)
-- [kaif] **3 of the Flower Fields' 6 encounters are done.** [Flower Fields](#flower-fields)
+- [kaif] **3 of the Flower Fields' 6 encounters are done,** after a 25% pass on HP. [Flower Fields](#flower-fields)
+- [kaif] **Drops work the same way everywhere.** [Drops and food](#run-loop)
 - [kaif] **Design encounters, not single enemies.** Enemies are written inside the encounter they appear in.
-- [bot] **Next:** fight lengths, then a second look at enemy HP. See the [first balance read](#balancing).
+- [kaif] **Next:** the last 3 Flower Fields encounters, the quest's special fight, the Gravemarket merchant, and how quests work.
 
 ## Kaif's proposed order
 

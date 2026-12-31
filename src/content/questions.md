@@ -22,12 +22,14 @@ The mechanics are clear enough. Now it's story and places.
 
 From [Chat 3](#sources). The plan is on [Testing the mechanics](#test-framework).
 
-- [bot] **How long should each kind of fight last?** Easy, hard, special, boss. This sets every enemy's HP. See the [first balance read](#balancing).
-- [bot] Does a rest refill stamina? Is Concentrate limited to once a turn?
+- [bot] **How long should each kind of fight last?** Easy, hard, special, boss. This sets every enemy's HP. See the [balance reads](#balancing).
+- [bot] Should a solo Brawler kill the Flesheater on turn 1? Should the Brute ever land a Smash against him?
+- [bot] How much stamina does each food give, and what does it cost?
+- [bot] How much does the consumable chance rise after a miss?
 - [bot] Should a solo Brawler be stronger than a Brawler with one recruit, early in Act 1?
 - [bot] What does Starvation II do? Who do Tackle and Leech aim at? Who does Feed hit?
 - [bot] Are the vines' 25 stamina each part of the Flesheater's shared pool?
-- [bot] What does each encounter pay?
+- [bot] Each encounter's drop table: gold range, XP, relic pool.
 - [bot] The Alchemist's bars, moves and passive.
 - [bot] Is Dominion III from 85 hours?
 
@@ -78,6 +80,8 @@ From [Chat 3](#sources). The plan is on [Testing the mechanics](#test-framework)
 | How do you get soul back? | Resting, certain merchants, and a few other ways |
 | Do you start with a companion? | No. Classes start with other advantages, such as gold |
 | Do you see the enemies before placing? | Yes |
+| Is a rest the only way to get stamina back? | No. Food refills stamina, and you're meant to eat after every fight. Concentrate ends your turn |
+| What does an encounter drop? | Gold, XP for the party, a chance at a consumable, and relic rolls. Special fights always drop a relic |
 | How many units act each turn? | All of them. The hero gets 3 actions, most recruits and enemies 1. Then the enemy goes |
 | Do you know the boss from move one? | Yes, and you start in its region's central town |
 | If you start next to the boss, why leave? | Other towns hold the answer to this boss |

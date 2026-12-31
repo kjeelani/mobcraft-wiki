@@ -16,7 +16,7 @@ Raw numbers, parked for a balancing session later. Nothing here is a decision. T
 
 - [kaif] **Raw first, then percentages, then block.** Percentages of one damage class all add together. Example: (10 + 4 strength) × (1 + 0.25 relic − 0.2 Weak + 0.33 Vulnerable − 0.25 resistance) − 5 block.
 - [kaif] Damage always rounds down.
-- [kaif] Vulnerable I: +33% damage taken. Weak I: −20% damage dealt. Physical and magic only, never soul.
+- [kaif] Vulnerable I: +25% damage taken (it was 33% in the example above). Weak I: −20% damage dealt. Physical and magic only, never soul.
 - [kaif] Balanced around about 90 HP, a bit more than Slay the Spire. Resistances and damage types mean it won't match exactly.
 
 ## Levels and party
@@ -84,6 +84,19 @@ Raw numbers, parked for a balancing session later. Nothing here is a decision. T
 4. [bot] **Check every fight twice: solo, and with 2 recruits.** Survivor makes a solo Brawler stronger than a Brawler with one recruit. Decide which you want early in Act 1.
 5. [bot] **Settle stamina.** Does a rest refill it? Is Concentrate limited to once a turn? Then aim for one fight to cost about what one Concentrate a turn covers.
 6. [bot] **Make the puzzle fight a puzzle.** The Flesheater shouldn't be in reach on turn 1. Put a vine on B1, or give it more block than a full 3-action burst.
+
+**[bot] Second read, after the 25% pass**
+
+[kaif] Survivor at +25%, Vulnerable I at +25%, enemy HP and block up 25%, Beekeepers at 25, and Concentrate ends your turn.
+
+| Encounter | Solo Brawler, full stamina | With a party |
+|---|---|---|
+| Infested Zombies | [bot] 2 turns, or 3 if Photosynthesize lands. A front zombie dies to Bash and Thrust by only 2 HP | [bot] About 3 turns |
+| Burrowed Flesheater | [bot] Still dies on turn 1: 63 against 31 block and 25 HP | [bot] Left on about 4 HP and unburrowed. The trap works |
+| Nectar Collectors | [bot] 4 turns, about 10 to 15 HP. 3 bees, no Honeycomb | [bot] Lose a turn and a Beekeeper reaches Honeycomb |
+
+- [bot] Still open: the solo Flesheater, which needs block plus HP above 63. The Brute still never lands a Smash. It would need about 130 HP to survive two solo turns.
+- [kaif] **Slower fights cost stamina tempo.** You're meant to eat after every fight. [bot] From turn 3 a solo Brawler can afford two attacks and a Concentrate each turn.
 
 **[bot] The time budget is full**
 
