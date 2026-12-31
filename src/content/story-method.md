@@ -26,16 +26,19 @@ From the GENESIS definition of a theme.
 
 **Commentary is different.** [kaif] It looks at real systems (class, power, politics) and *does* take a stance, based on how things actually work. Kaif's Tesla and Autopilot comparison for the Desert Tribes is commentary.
 
-[bot] **A quick test.** A thematic question still makes sense with the setting removed. "Who decides when a new power is safe enough to use?" needs golems and regulators. It's commentary. "Can you guard against your past without becoming it?" works for a family, a nation or a person. It's a theme.
+[bot] **A quick test.** A thematic question still makes sense with the setting removed. "Who decides when a new power is safe enough to use?" needs golems and regulators. It's commentary. "Does holding on to a past wrong protect us from it, or make us repeat it?" works for a family, a nation or a person. It's a theme.
 
 ## MobCraft's questions
 
 - [kaif] **The whole game:** reckless progress against careful progress. [Where it comes from](#history)
 - [kaif] **Act 1, inside the walls: generational guilt.** Past mistakes make people overcorrect and refuse all change, until they become the very thing they were trying to prevent. All three Act 1 nations reflect this one question, each answered differently. [The three answers](#nine-regions)
-- [bot] **Act 1's question, worded as a thematic question:** *Can you guard against your past without becoming it?*
-- [bot] Other wordings to choose from:
-  - *Should we bind ourselves to stop the past repeating, or risk change to be free of it?* (Keeps the idea of binding, which is what was done to every Act 1 nation.)
-  - *When does protecting people from the past start to harm them?*
+- [kaif] **Act 1's question, worded as a thematic question:** *Does holding on to a past wrong protect us from it, or make us repeat it?*
+- [bot] **Why this wording.**
+  - It names the cycle Kaif described: holding on to a wrong is what makes a nation repeat it.
+  - Both sides can be argued. Strongarm can say "holding on protects us" and be partly right.
+  - It covers all three nations. The Kingdom and the Republic hold on. The Desert Tribes refuse to be held by someone else's wrong, and risk repeating it in a new form.
+  - It touches the game itself. The hero collects memories, so the player literally holds on to the past.
+- [bot] **Rejected:** *Can you guard against your past without becoming it?* "Guard against your past" was vague, the question gave away its own answer, and "your past" meant different things in each nation.
 - [bot] **Acts 2 and 3 should get one question each in the same way**, with three regions as three reflections. Their current per-region questions are the old style and need redoing. [Open question](#questions)
 
 ## Checks before a story goes in

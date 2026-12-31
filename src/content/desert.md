@@ -4,7 +4,7 @@ Rewritten from Kaif's message 19, and reframed around Act 1's question from mess
 
 ## The question
 
-[kaif] **Generational guilt**, Act 1's question. [bot] *Can you guard against your past without becoming it?* [All three answers](#nine-regions)
+[kaif] **Generational guilt**, Act 1's question. *Does holding on to a past wrong protect us from it, or make us repeat it?* [All three answers](#nine-regions)
 
 - [kaif] **Here someone creates a power to break free from the enforcement, and find their own destiny.** The Templar builds golems to get out from under King Strongarm.
 - [bot] **How it could become the thing it fears:** golems are souls bound to serve. To escape being bound by the king, the Templar binds the dead. Most are willing, but not all.

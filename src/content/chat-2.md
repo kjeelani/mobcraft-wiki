@@ -63,3 +63,14 @@ C) once we do this, design the boss
 D) FINALLY, we can now design recruits
 
 in that new session, see if that is good or if there are alternate approaches to get tight on the mechanics we want to test. i can even get you specific numbers but we need a framework for what we should decide first
+
+## Message 29
+
+Worded as a question: can you guard against your past without becoming it?
+
+is this the proper wording, is this really a strong thematic quesiton. what does guarding against your past mea
+
+## Message 30
+
+Holding on to a wrong
+Use "protect us from it, or make us repeat it?" on the Overview, regions and method pages

@@ -6,7 +6,7 @@
 
 | Act | Region | Question |
 |---|---|---|
-| 1 | Zombie Kingdom | [kaif] Generational guilt. [bot] *Can you guard against your past without becoming it?* |
+| 1 | Zombie Kingdom | [kaif] Generational guilt. *Does holding on to a past wrong protect us from it, or make us repeat it?* |
 | 1 | Skeleton Republic | Same question |
 | 1 | Desert Tribes | Same question |
 | 2 | Frost | [bot] Old style, to redo: Can a wrong this big ever be put right? |
@@ -49,6 +49,7 @@
 - [bot] **Force means something different in each.** In the Kingdom, violence is the true ending. In the Republic, breaking Soulmass apart by force is the *neutral* ending, and the true one is a ritual you survive. The same tool, judged differently by each nation's past.
 - [bot] **Order of play changes what you think.** Seeing the Kingdom's uprising first makes the Republic's patience feel slow. Seeing the Republic first makes the uprising feel like a failure. The player builds their own answer from the order they chose.
 - [bot] **The Desert Tribes are the hardest test of the question.** They're the ones breaking the cycle, and they may be starting a new one.
+- [bot] **The hero holds on too.** Each true ending gives a memory, and nine of them open the true Act 4. Collecting the past is how you win. Whether that protects the hero or makes them repeat the Players' story could carry into Act 4.
 
 ## Act 2
 

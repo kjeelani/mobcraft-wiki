@@ -4,7 +4,7 @@ Fifth version. Reframed around Act 1's question from Kaif's message 26. Built wi
 
 ## The question
 
-[kaif] **Generational guilt**, Act 1's question. [bot] *Can you guard against your past without becoming it?* [All three answers](#nine-regions)
+[kaif] **Generational guilt**, Act 1's question. *Does holding on to a past wrong protect us from it, or make us repeat it?* [All three answers](#nine-regions)
 
 - [kaif] **King Strongarm is both the enforcer and the past victim** of the trauma of being bound by another's will.
 - [kaif] **Here the cycle ends through uprising and violence.**
