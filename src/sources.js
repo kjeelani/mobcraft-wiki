@@ -38,9 +38,9 @@ export const SOURCES = [
     type: 'Chat',
     title: 'Chat 3: Mechanics framework',
     people: ['kaif'],
-    date: '2026-12-31',
-    tags: ['fights', 'classes', 'enemies', 'Zombie Kingdom', 'testing'],
-    summary: 'What to decide, and in what order, to test the core mechanics: one nation, two starting classes, the boss, then recruits.',
+    date: '2027-01-01',
+    tags: ['fights', 'classes', 'enemies', 'Zombie Kingdom', 'testing', 'feats', 'merchants'],
+    summary: 'What to decide, and in what order, to test the core mechanics. Then the Brawler, all six Flower Fields encounters with balance tests, feats and levels, gear, and the Gravemarket merchants.',
   },
 ];
 

@@ -22,7 +22,6 @@ The mechanics are clear enough. Now it's story and places.
 
 From [Chat 3](#sources). The plan is on [Testing the mechanics](#test-framework).
 
-- [bot] **How long should each kind of fight last?** Easy, hard, special, boss. This sets every enemy's HP. See the [balance reads](#balancing).
 - [bot] Should a solo Brawler kill the Flesheater on turn 1? Should the Brute ever land a Smash against him?
 - [bot] How much stamina does each food give, and what does it cost?
 - [bot] How much does the consumable chance rise after a miss?
@@ -32,12 +31,21 @@ From [Chat 3](#sources). The plan is on [Testing the mechanics](#test-framework)
 - [bot] Each encounter's drop table: gold range, XP, relic pool.
 - [bot] The Alchemist's bars, moves and passive.
 - [bot] Is Dominion III from 85 hours?
+- [bot] Gold per act: raise income to about 800–1,000, or lower prices? [Merchants](#merchants)
+- [bot] Does the damage-over-time merge rule apply any time, or only to stacks landing on the same turn?
+- [bot] Does armour still count after a Bash? Vulnerable I exactly cancels copper-plated armour.
+- [bot] Does damage fully absorbed by block trigger Buckle Brace?
+- [bot] Which plant enemy got +20% HP instead of armour (message 42)?
+- [bot] Armada numbers: Rampart HP and the Priestess's Chlorophyll. Cow HP, and whether the Minotaur should be 90.
+- [bot] What do weapons do? What slots does each recruit have?
 
 ## Things we need to make
 
 - **The Act 1 recruit list.** About 12 units. For each: nation, damage type, moves, and whether you hire them or earn them.
 - **Prices, later.** Everything numeric waits in the [balancing scratchpad](#balancing).
-- **Encounters** for each farming spot, with habits and move patterns. The [Flower Fields](#flower-fields) has 3 of its 6.
+- **Encounters** for each farming spot, with habits and move patterns. The [Flower Fields](#flower-fields) has all 6. Next: the quest's special encounter.
+- **Feats** for the Swashbuckler and the Tactician, and the rest of the Berserker. [Feats and gear](#feats)
+- **Quests and recruits.** Kaif's next topics.
 - **About 10 Act 1 relics**, covering each kind: one unit, matching units, whole party, outside combat.
 
 ## Answered
@@ -48,6 +56,10 @@ From [Chat 3](#sources). The plan is on [Testing the mechanics](#test-framework)
 | Which platform? | PC first, phone later |
 | What do we design first? | Act 1 |
 | What do you do on your turn? | Pick from each unit's fixed moves. No cards |
+| How long should each kind of fight last? | Easy 3–4 turns, hard 4–6, special 5–10, boss 8–15 |
+| How do levels work? | Fibonacci XP. Each level gives feat draws. [Feats and gear](#feats) |
+| Does block stay? | No, it resets each enemy turn. Only Barricade keeps it |
+| How do poison and burn stack? | Same level merges damage and keeps the longer duration; different levels stay separate |
 | What do enemy plans point at? | Spaces |
 | How long is an act? | 72 hours. Dominion I from 73 to 78, II from 79 to 84. The boss opens at 48 hours, from its plaza |
 | What happens past 72 hours? | The boss's Dominion, in three steps, until the act ends |

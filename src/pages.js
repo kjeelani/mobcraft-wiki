@@ -17,6 +17,8 @@ export const GROUPS = [
       ['fights', 'Fights', 'Turns, damage types, position and the Act 1 bosses'],
       ['outside-run', 'Loop outside a run', 'Unlocks, starts and what carries over'],
       ['classes', 'Classes', 'The Brawler and the Alchemist'],
+      ['feats', 'Feats and gear', 'Levels, feat draws, Brawler cards and gear slots'],
+      ['merchants', 'Merchants', 'Prices, Jockey and the blacksmith in Gravemarket'],
       ['test-framework', 'Testing the mechanics', 'What to decide, in what order, before any numbers'],
       ['balancing', 'Balancing scratchpad', 'Raw numbers, parked for later'],
     ],
@@ -34,7 +36,7 @@ export const GROUPS = [
     title: 'Act 1',
     pages: [
       ['zombie-kingdom', 'Zombie Kingdom', 'King Strongarm, the wall, and the crown'],
-      ['flower-fields', 'Flower Fields', 'The first farming spot, with three encounters'],
+      ['flower-fields', 'Flower Fields', 'The first farming spot, with all six encounters'],
       ['skeleton-republic', 'Skeleton Republic', 'Soulmass, and why they fear you'],
       ['desert', 'Desert Tribes', 'The Templar, geomancy and willing souls'],
     ],

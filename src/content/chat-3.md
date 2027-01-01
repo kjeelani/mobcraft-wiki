@@ -13,6 +13,14 @@ This chat picks up Kaif's proposal at the end of [Chat 2](#sources), message 26:
 - Added drop tables and food to [Loop per run](#run-loop).
 - Changed the runbook: answer first, then log; and log a session as all of the person's messages plus a summary like this one.
 
+**What Claude did, messages 41 to 59**
+
+- Tested every Flower Fields fight against a solo base Brawler with a rough simulator, several times over, and reported the fastest and most careful lines. Found that Concentrate's +20 stamina was what made stalling free; Kaif cut it to +10 and +1.
+- Read Kaif's Slay the Spire 2 artifacts (Overgrowth enemy pools, events and the Ironclad's deck) and compared fight length and enemy HP. Not put on the wiki, as asked.
+- Tested the Flora Armada and the Wood Golem until the Golem's scaling thorns worked; Kaif set it at 150 HP.
+- Checked the feat draw maths: 16 picks by level 6 and 32 by level 10, half of each pool.
+- Logged messages 41 to 59. Wrote [Feats and gear](#feats) and [Merchants](#merchants), and updated [Flower Fields](#flower-fields), [Classes](#classes), the [Balancing scratchpad](#balancing) and [Open questions](#questions).
+
 ## Message 27
 
 wdym by test 1
@@ -118,3 +126,271 @@ when loggign you can concatenate myu entire user message history and then summar
 3) different food items give you different amounts of stamina + effects. you can buy food at the general merchant at every plaza where the food is slightly different per region
 
 ok i think this is enough for you to log and commit. From here lets design the last 3 encounters of flower fields + the special encounter from the quest, + what the merchant in Gravemarket contains, + how quests work
+
+## Message 41
+
+ok ive slept on it and i have some ideas. First, i've realized that i want the zombie region to be a good provider for physical based attackers to get bfufs, but also make the enemies easier if you do choose to invest in magic. Soul plays almost no contribution to this region. this is where the relic concept than enemies have come into play. Focus on conversing with me rather than logging.
+
+How about these buffs:
+1) Infested Zombies have leather armour except for the spore lobber  (10% physical resistance)
+2) Zombie Brute has copper-plated armour relic (25% physical resistance) while the beekeepers have chainmail armour (20% physical resistance)
+3) Vines on top of having their class abaility (remind me what we came up with for plants) also get thorns 2 (meaning for every physical hit applied to them they deal 2 damage back to the attacker)
+
+## Message 42
+
+naw i want this plant enemy to be normal. but we can buff its HP by 20%. no sorry i meant in general that just like how recruits can equip relics, so can enemies. we can figure out reward system dont woryr about drops rn im focused on having each fight be relatively interesting
+
+lets give it 3 thorns for each vine. also we havent even talked about recruits yet. remember that we can make it optimal to spend a bit of your gold at the merchant or do a quest to pick up a recruit that can do magic, OR you travel to a different naiton and pick up a magic based attacker, then spend the latter half prepared for the flower fields. How I want it to feel like is that going to the flower fields just using the brawler alone can be doable for one fight maybe taking a bit of damage, two fights will net you a bit more damage as well, but the hard fight will definitely make you lose a good bit of hp if you go alone. cause of this, I am fine with buffing the brute as well. sorry keep the bee's weak soul, that was a broad balnket statement and there might be more, im just not as focused on it cause i want to get physical and magic interplay correct first. yes thorns triggers one very hit.
+
+Ok for the other three enemies in the flower field region:
+1) Easy. Cow Herd. Set of 3 cows in the frontline. All passive mobs are a class of its own with the ability Serenity (the cows here have serenity III) this makes it so that on their turn if they do not deal damage they restoer 5 + 5 * <serenity_level> amount. They each have 40 HP (or help me properly balance the HP). Cows also have Leathery Toughness which gives them 10% physical resistance. They cycle between gaining 10 max HP + 2 strength (healing them by 10 and also giving them 10 HP, keep in mind their serendipity, so a cow you leave at 1 HP can basically heal to full health here) and headbutt, which deal 10 damge to the frontliner in front of them, or the nearet frontliner (each cow starts t a random point in the cycle). When you kill one cow, there will be a warning indicator on the lane of the cow you killed. at the end of the enemy's turn right before the next round, a Minotaur with 50 HP, Serenity I, with chainmail armour (20% physical resistnace) will do an attack that goes horizontally across the row of the cow that was killed, dealing 20 damage to anyone in that row. the minatour will cycle between Anger which gives him 5 strength and CHARGE! (the minatour will always do anger into CHARGE!) charge is the move he used at the beginning. The cow also has another ability, need to come up with a name for it i will call it Feast II, which gives the player who killed the cow (not the minatour) 5 * <Feast level> HP and 25 * <Feast Level> Stamina. Killing the minotaur sends the cows fleeing. The minotaur also has an ability Bovine Rage that says whenever a cow dies gain 5 strength. The goal of this fight is to approach it from either trying to kill all the cows in one AOE finisher blow before they start scaling their health out of control, which also deosnt buff the minotaur. Another approach because they all have physical resistance is to go into it with some magic capabilities. When the minotaur arrives, you can probably focus your entire turn to kill it, but this also gives time for the cows to scale.
+
+2) Wood Golem. Easy. 2x2 area. Golems as a class will have some level of Toughness (physical resistance). This one has Toughness II (toughness is 10*<level> physical resistance). golems also typically have weaker soul (we cna revisit later but this is one of two fights where som type of soul can help, but it is not a necessary solution).  It has 140 HP. It also has an ability (maybe we shouldnt call these things abilities but attributes because they can both be positive and negative) that makes it take triple damage against burn. but it is immune to poison (golems typically will have immunity to one type of status at the expense of a storng weakness to another). This golem also has Splinter I, a unique ability to this golem that on every physical attack this golem takes, gain 3*<splinter level> thorns. The golem switches between these moves:
+A) Sweep -> 8 damage to all frontliners
+B) Splinter -> Raise splinter level by 1
+C) Wood Sygil -> a magic based attack (so ignores physical resistances) that reduces the max HP of all your troops by 3 and summons a Totem randomly (will skip this if there is no space to spawn). This totem will heal the golem for the totem's full HP every turn until broken. When broken, the Max HP ALL goes to the attacker that broke it (so a cheeky itneraction can be if you can stall the fight to use this to reallocate a TON of max Hp to one person. 10 mana
+D) Sunlight Beam -> a magic based attack that deals 20 damage in a 2x3 area in front of the golem and heals the golem for 20. 30 mana
+It also has 500 stamina (basically it will never run out) but it does have 120 mana. At any point it goes from B to C and it doesnt have mana, it will do Recharge instead which gives it 40 mana.
+
+3) Hard encounter, before i make this, first lets iterate on these easy encounters, and then talk about based off our philosophy and the questions each one of these 5 fights ask (cause the idea is we want them for the hard fight to be ready for 1 of 2 at least. what type of question is missing
+
+## Message 43
+
+this just seems like we can solve it with a 25% buff to all enemy HP across the board. didn't we do that? if we already did lmk. easy fights should last 3-4 turns, hard fights 4-6 turns, special fights 5-10 turns, boss 8-15 turns
+
+for both your cirtuqe of flesh eater brute, and cow herd
+
+for the solo player dodging CHARGE that's fine. remember you can always positiona t the start of each fight. the rgiht positioning is to leave one row empty. also i want to make the minotaur more threatning so lets buff the charge base damage to 30. And yes the mintaur comes with 15 strength. later charges choose the frontliner closest to it's row.. yes dead cow's place at front. Graze sounds good
+
+the problems you mentioned leave them as open questions because those are solves you can find from other places. the wood golem is intentionally mean tto be the "oh no" thought of easy fightswhenever a brawler goes to flower fields. most of the other enemies are doable, but the wood golem really does punish physical attackers. Also you know about block right. i feel like with all of this you havent been considering how block plays into this
+
+yes lost max hp is gone if you dont break it by the end of the fight. yes its that unit's for good. the totem has hp equal to what was stolen. sure, but then now you have both a sunlight beam and an insnaley high splinter. we can also make the sunlight beam gain 25% permanent magic boost power if that helps.
+
+## Message 44
+
+yes bash applies vunerbale even when its damaged. have we mde vunerable I 25% rather than 33% yet? additionally that table is helpful, can you show for a solo player how much damage and stamina they would be left at at the end of each fight for both scenarios (scenario 1, kill as fast as possible, scenario II optimize for the least health lost as possible).
+
+## Message 45
+
+4) wait the massive smash targets the 2x2 of the nearest frontliner, the brute isnt dumb. wait thorns doesnt go through block, it removes block just like slay the spire. yeah concentrate seems pretty strong, is it the dexterity or the stamina gain or both? I do want to reward if players are smart about it the ability to get more stamina then they started off with if they can properly stall, but most fights are designed to scale. slay the spire is a good example in which there are VERY few ways to scale yourself in a way that affects thing soutside of the fight, but the few times you are able to get a card like genetic algorithm with exhaust removed or necrobinder dusty tomb those moments feel really good. however it should be quite rare, and honestly we havent event alked about skill tree when leveling up or relics or recruiits at all, so most fights even played at your ebst you should be losing a bit of HP here and there. For me its as if we were comparing the starting deck of the ironclad in slay the psire to an easy or hard encounter. the infested zombies if designed proprly can be won stamina positive if played properly, but you might take chip, otherwise you can win without taking damage with brawler (with other classes u might take damage). Flesheater you should always come out with some amount of chip even if its small, but you can also come out stamina positive if you can play around with bursting the block. cow herd for brawler is intended in a way given your base kit as brawler to never come out positive stamina wise
+
+## Message 46
+
+wait briefly explain how stamina only stall works. is it defend stall bash?
+
+## Message 47
+
+no need to bput this on the website, but can you acccess all the content of this https://claude.ai/artifact/JNnMxxJcswMbZEoeKY8Gaf
+
+https://claude.ai/artifact/AsJkrv975xHnxPRuZao7Ek
+
+alongside this, see if you can pull up EVERY possible event, easy enemy pool, hard enemy pool, elite pool, and boss pool FOR JUST THE OVERGROWTH. and then look at the ironclad's starting deck. understand how this progression naturally works through these artifacts and if you need to do more research
+
+## Message 48
+
+WAIT did you assume block stays? ohhhh i think that swhere we went wrong. it only stayed for the Flesheater since he had barricade which keeps block.
+
+## Message 49
+
+so what happens if we say 10 stamina gain + 1 Dex everytime used. and should we tune enemies attack / defense or the brawler's starting kit differently. the hard fights should almost definitely hurt the starting kit, and the easy ones should be very hard to leave without at least some chip
+
+## Message 50
+
+small note the burrowing flesheater is 2x weak to burn just make sure to add it, you pick up burn mostly through the desert
+as for the last hard encounter, Flora Armada
+
+3 rosy ramparts at the front, 3 peony priestess at the back, 2 sunflower sorcerors and one allium aegis in the middle. these guys have photosynthesize ability at different levels (Photosynthesize or PS is <level> * 2 heal every turn)
+
+Rosy Rampart has 60 HP, PSV, 2 Thorns. it can run out of stamina, in which it can only gain thorns or gain 2 strength and 2 dex whic require 0 stamina until a peony priestess helps it out. the other two moves takes 10 stamina and he has 40 stamina. It cycles between gaining 2 thorns, dealing 3x3 damage, dealing 6 damage and gaining 6 block, and gaining 2 strength and 2 dex. It has no resistances unlike most other enemies so physical attacks are more so deterred by the thorns but you do want to rush it down before it becomes problematic. The Sunflower Sorceror has 25 HP, has 50 mana. recharge gets back 50 mana and is only done when it cant perform any of its attacks. One attack is find the enemy with the most HP and afflicts 3 Burn II. SO burn unlike poison is a percentage based magic (just like poison) DoT where the formula is more simple: lets take 3B(2,4). This deals 3% damage across 4 turns, but what scales with the level is the mana loss. bleeding affects stamina but works the same (will be more relevant iwth the other farming zone in the zombie area).  the lostt for the burn is 5 * <level> per turn. i want your help based on how we decidd poison to think about how this stacks if applied multiple times. The other attack in it's two attack cycle is to find the enemy that dealt the most and apply 1 stack of blind I for 1 turn which basically is 25% less physical, magic, and soul damage (its a power all encompassing type of weakness). where each stack extends the duration. 
+
+The Aelium Aegis is super simple. 40 HP, with 25% magic resistance, and an ability that says every magic casted attack is redirected to this enemy. This includes AOE. lets say you did 7 AOE to all 9 enemies, you would redirect 5 of those ticks (the resolution order for this and others is always resolve in sorted (column,row) so A1 A2 A3, B1 .... The 6th tick of 7 damage also kills the aegis, and the 7/8/9ths tick on C1 C2 C3 resolve. It simply has one move, Gain Insight, which increases it's magic resistence attribute by 10%.
+
+Aelium Aegis ha PSII and updated Infested Zombies to have PSIII
+actually jus tupdated PS to be 4 * <level> give the IZ PSI, the rampart PSIII, Aegis and Sorcerors PSI, and Priestess PSV
+
+The Peony Priestess has 15 HP. it cycles between 3 moves and starts the cycle at random like mos tothers. it has no other special abilities, but it is quite scary, as the moves are:
+A) Give ALL troops 5 max HP 
+B) Give ALL troops 1 strength and 10 mana
+C) Give ALL troops 1 Dexterity and 10 stamina
+
+with all of this, we can now do one final balancing with the base brawler. TO me, the base brawler should even in the worst case chip a bit for all fights. we want to take the central question of each fight and tune it so we still answer that question, so buffs shouldnt feel like they go in the wrong direction fro the enemy. i like the conetnrate at 10 stamina and 1 dex we can keep it there. remember that another action can be to consume food for a big stamina bonus, concentrate is usually worst case option if we have no food.
+
+How do yuou feel if we make the nectar collectors an easy fight and the wood golem the hard fight alognside this armada so we get one swarm and one big enemy
+
+## Message 51
+
+ok i want to get to everything you said let me focus on the burn first. wait its more of a flat applicaiton. let's say i do 3 burn for 4 turns its 12% overall not 3 6 9 12. the 3 number might be too low we may want the sunflower to do 5 idk. but this was my quesiton. for poison did that elongate or eset? how do other games like monster legends or other turn based rpgs handle this type of hting
+
+## Message 52
+
+Sorry Cholorphyll was what i meant that wa smy mispeak for the ability. The sorceror only applies burn for 1 turn when applied if you think 5 is too much we can keep it at 3 im fine with that.
+
+I think a fully base kit Brawler on a hard fight should be close to death even if played optimally. the brawler scales the best physically but also has enemies optimized for physical attackers, and it fits with the lore that the Enchanted Flower Fields was an area affected by one of the players that the witches consider a patron, and is one of King Strongarm's biggest nuisances but also a source of rare goods, which attract many an adventurer. i think how our poison stacks works.for poison and burn i actually like the idea of on every application of AX(C,D) where A is the damage modifier of the DoT, C is the intensity, and D is number of turns, then A1X(C1,D1) and A2X(C1,D2) applied on the same turn turn into (A1+A2)X(C1,max(D1,D2)) and instead if it were C1 and C2, it would show as separate applications.
+
+And yes the sorcerrors and the priests are scary but to compensate they have less HP. curious, based on what you are seeing, what is the avg pooled health of an easy encounter and a hard encounter, what do you think it should be (just for my sake) in Act 1. we havent even gotten to special encounters (i.e elites in sts2) yet, so i dont think hard encounters should kill you. so we should tune accordingly to where a full ehalth full stamina base kit brawler should lose at least more than half their HP but can still relatively survive the encounter. what knobs can we tune
+
+## Message 53
+
+give me the suggested 
+A) clorphyl levels for all 4 enemies in this fight
+B) tweaks to attacks and HP for each character
+
+out of the two fights, i intend the armada to be the harder of the two. the brawler is good against singular enemies, not so much against multiple. if we brougth an AOE to this fight, you can quite easily trivilaize it especially physical AOE. i do want to still make the golem possible to beat, but i want to make it such that you cannot beat the armada but JUST barely. i think tweaking cholrophyl and health gets us there, but not too much. i think its getting hard for you cause i havetn given you all the tools yet of upgrading. lets do one more pass you dont have to get everything perfect, then i will talk about in this order
+
+1) Brawler Skill Tree
+2) Flower Field Drops
+3) Merchant
+4) Quests
+5) Recruits
+
+## Message 54
+
+wait i want to make sure i am understanding htorns the same as you are. walk me through how you think the thorns is the biggest issue in this fight. remember that the cycle starts off at a random part
+
+Sent again after an interruption:
+
+wait i want to make sure i am understanding htorns the same as you are. walk me through how you think the thorns is the biggest issue in this fight. (i wa sthinking we can make the cycle start at a random point like some of the smaller enemies, but for a big enemy like this the cycle should actually start consistent. how about flipping wood sygil and splinter as a move. does that change anything
+
+## Message 55
+
+OHHH ok yes i forgot that was my intended mechanic, scaling thorns. Would just making it 2 thorns and splinter adding 2 additional to the splinter ability help
+
+## Message 56
+
+i think 150 with 2 splinter is good.
+
+now onto the WAY that skill trees and leveling work, then with my framework lets ideate with the brawler.
+
+first, we had some old info on the exact numebrs for leveling. i might give different numbers here. we cna balance later its more of the gneral feel.
+
+Recruits cap at level 6, Heros at Level 10. XP to level follows the fibonacchi sequence. 2->2 3->3 5->4 8->5 13->6 and 7,8,9,10 are all 13 as well. Each level up gives you draws (so maybe not skill tree we can think of something thematic it is more deck based but its more like BOONS if you look into wynncraft raids or wynncraft lootrunning. Each draw gives you one of two cards to choose. Each hero typically has 3 main themes each card leans into. For the Brawler i have decided them to be Berserker Swashbuckler and Tactician. The general theme for each is berserker is focused on high burst at the cost of health, and does better when no recruits are near him. His weakness if you lean heavy into him is foes that have lots of HP, block, or healing or swarms. His strength is taking care of late scalers quickly and single target enemies. He is also the only tree in which you can also gain magic resistance. Swashbuckler has abilities that more so help him gather resources more effectively, do multihits and utilize cannon summons to deal decent AOE. His weakness is the same as all the others (no magic resistance) but just that he doesn't have as many cards that are as good in combat. his strength is when he plays a supporting role in enabling your run with strong recruits. The tactician is even better at pure support in the battlefield at the cost of having to play a supporting role (wheras the mercanary still gets good offensive moves and can summon) and requires the proper set of recruits. But if he does, then he is a mastermind, being able to take more turns, reposition troops, give troops bonuses, and play tactics (which is a form of ritual in which if a condition is met on the board then a huge bonus occurs). His weakness is that in a one on one combat, if you lean into him, you will probably not even have a single damaging move.
+
+cards like STS have rarity of common, rare, and epic, and for each archetype there is one defining legendary card that has certain requirements 
+
+i will use 1->2 as just level 2 from now on
+2 -> 2 common draws
+3 -> 2 common draws 1 rare draw
+4 -> 1 common draw, 1 rare draw, 1 epic draw
+5 -> 2 common draw, 2 rare draw
+6 -> 1 common draw, 2 rare draws, 1 epic draw
+7,8,9,10 -> 2 rare draws, 2 epic draws
+
+common draws give you 1 of 2 cards, with 70% chance common, 20% chance rare, and 10% epic (think of epics as the rares of slay the spire) for both options shown. we can play around with optimization like if you have more berserker cards and you roll a epic or legendary you have a higher likelihood of being recommended that, etc., but fo rnow keep it simple.
+
+rare draws give you 1 of 3 cards, with 50% chance common, 30% chance rare, 15% epic, and 5% legendary for each draw
+
+epic draws give you 1 of 5 cards, with 30% chance common, 30% chance rare, 30% chance epic, and 10% chance legendary. 
+
+again we can play around with things later but now what the cards can give you. It can be:
+A) Player HP, Stamina, Mana, Soul buffs
+B) Starting Attribute Replacements
+C) Additional Attributes (Start of Combat, Passive, Start of Turn, Conditional, etc.)
+D) Obtain a Relic (difference is you can actually move it around to other recruits wheras attribute is on the player only)
+E) Obtain resources (for now we just have gold)
+F) Obtain a Unique Quest at X Plaza 
+G) Gain a Recruit
+H) Add a new Move (you can only have up to 4 moves per troop so you have to replace one typically)
+
+certain cards especially higher rarity ones like Epic or Legendary have specific requirementsto recieve the reward on top of selecting the card (it will be inactive or unclaimed). For example the swashbuckler legenedary card may require you to have held at least 1000 gold at one point in the run. you can still claim it from the draw but to recieve the reward you have to hit that requirement. more usually it will be a card archetype limit or even a restriction (i.e this card cannot be activated if you have any card archetype other than the barbarian or more usually you need at least 3 barbarian cards picked up to activate this card). The game should favor in the draws giving you cards that you have met the requiremetns for, although there should be certain times where you receive them even thou u dont have it as its a great scaling card to build futrure level ups for (similar ot in slay the psire taking a late game sclaing Rare card even though its bad early on to define and build your deck towards for Act 3)
+
+There should be enough cards in the pool for each troop's "deck pool" to where if you reach level 10 with your hero or level 6 with your recruit including class agnostic cards you have obtained roughly half the pool. in this manner every recruit's deck pool will be on average between 28-36 cards and a player class' deck pool will be 56-72. once you activate the card, there's no way to un-activate it. the game will try to not offe ryou a dead draw. 
+
+this means if we assume brawler has 64 cards, and 10 are archetype-less (4C,3R,2E,1L) we have 18 for each archetype (7C,6R,5E,1L)
+
+lets give some examples
+
+Berseker: 
+1) [Common] Heavy Lifting -> Gain 25 Max HP, and the Heavy Lifting ability which gives you 5% physical resistance and starts the combat with 2 permanent strength
+2) [Common] Rage -> Gain 50 Max Stamina, and a move called Rage which gives you two turns of Rage. This gives you Vunerable II for 2 turns (take 50% more damage) but also gives you 66% more attack damage. 10 stamina to activate, has a cooldown of 10 turns.
+3) [Common] Buckle Brace -> Recieve a relic (i think we should just call these equipment or items lmk what u think) called Buckle Brace which gives 1 Dexterity for each time they took damage that turn, which lasts until the end of your next turn
+4) [Rare] Mania -> Prerequisite to activate, have Rage as a move. Gain 50 stamina Gain the ability mania -> Rage gives you a 75% damage buff. Gain 6 strength at the start of combat for the rest of combat. Everytime you perform a hit lose 3 HP. 
+5) [Rare] Battle Cry -> Obtain the move Battle Cry, which applies 2 turns of Weak II (40% physical damage iirc) and Vunerable I (so another thing for you to note, unlike DoT, if i apply 3 turns of vunerable I and the 1 turn of vunerable III, what should happen that is soemthing to think about) to all enemies. 20 stamina, 10 action cooldown
+6) [Epic] Blood Gem -> Gain 25 Max HP. Obtain Blood Gem item. Everytime the wearer loses HP, capture it in this stone. When it reaches 40 HP, deal 30 damage to all enemies and reset to 0. (need to think about how to balance here). probably the only AoE option in the barbarian kit and comes at a decent cost
+7) [Epic] Mutilate -> Gain 20 Max Stamina. Gain Mutilate, an attack that deals 15x2 damage at 40 stamina to one target and causes Bleed II for 2 turns. 3 action cooldown (so youc an use it once per turn)
+
+corresponding archetype-less card that is very good with Barbarian
+[Common] Bulwark -> Gain the move Bulwark, which is 25 stamina with a cooldown of 3 actionss that applies 10 block at the start of every turn (so not this turn but starting next turn) (basically half of defend i forgot our numbers of how much defend blocks for). The idea is you can bulwark and set up abilities to help you sustain on turn 1 and 2, then rage and go crazy on turns 3 onwards, occasionaly scaling your sustain. its a fine dance. 
+
+i can go over the othert wo in a bit but digest this for now.
+
+levels can be gotten in a variety of ways, but i will focus on fights for now. in the flower field fight, each ecounter offers you stuff i alr told you, but the LEVELS it offers is the same each time, and it is up 2 u to choose how to distribute the levels.
+
+IZ -> 3 XP
+Cow herd -> 4 XP
+Flesheater -> 3 XP
+Nectar -> 4 XP
+Golem -> 5 XP
+Armada -> 6 XP
+
+Lets also talk about the merchants. For a given player, there will always be the one general merchant but also a specific merchant for the player's profession. In this case, a blacksmith for the brawler. 
+
+The general merchant differs in its wares per region solets focus on gravemarket.
+
+The gravemarket general merchant is called Jockey and is in a chicken suit. He has eccentric dialogue and is a bit kooky but has been alive for quite a long time. He will offer 6 equipabbles and 6 consumables + if there are any quests that require purchasing something he will offer that as well. those offerings are set for the entirety of the run. These functions similarly to relics in slay the spire. he will offer 2 common relics, 2 rare relics, and 2 epic relics (one of which is one of three UNIQUE relics only obtainable through this merchant). The consumables will typically be similar 2 commons, 2 rares, 2 epics (one epic is 1 of 3 UNIQUE consumables for this merchant). Every merchant will vary. some offer more relics and less consumables, some are vice versa. Each has their own unique small pool of epic relics and consumables, and each has their own gimic. Some ask for blood rather than gold. Jockey's unique gimmic is that you can once a run loan a recruit to earn cash. You have to loan tehm (only once) out for at least 6 hours, and can loan them up to 24 hours when they complete their service. During this time the recruit cannot earn levels or fight with you. However the recruit will earn 12*(1 if rare else 1.5) -> (recruits come in rare and epic rarity ONLY) gold each hour you leave them there. This can be an incredible amount of gold but also greatly hampers your run as you typically can only get up to 2 recruits per act. It is great with the berserker, not so good with the alchemist since you will already be starting with some extra gold anyways and you need more recruits to be effective. 
+
+For some insight into an epic consumable and relic
+1) consumable -> Chicken Jockey Summoning Horn. Summon a chicken jockey (potentially funny story is that Jockey actually has a cult following), which has a barricade 20 block 20 HP and can gain more block that stays or multi-hit for 3x6 or gain 2 strength (only one move per turn). the summon wears off at the end of combat
+2) relic -> Golden Egg, your party gains 75% more gold after each fight (+ an interaction in Act 2 with the Spider Merchant or Act 3 with a special quest in the underwater region)
+
+one relic and one consumable is ALWAYS discounted at each merchant by 33% roudned down
+
+common consumable -> avg price 40 gold
+rare consumable -> avg price 80 gold
+epic consumable -> avg price 120 gold
+
+common relic -> 120 gold
+rare relic -> 200 gold
+epic relic -> 280 gold
+
+Every consumabel you purchase restocks in 6 hours. Relics never restock.
+
+on average per run without any gold generating buffs just by doing fights and quests you will end up gaining 450-600 gold.
+
+Blacksmith:
+1) These are more generic don't have as much dialogue. Each blacksmith at a "plaza" offers 2 different armour pieces, one from a plain vanilla set that each blacksmith has a pool for, and then a special armour set unqiue to that nation. So this includes for the Act 1 Pool things like Chainmail that the brute wears for 200 up to Iron armour for 30% physical resistance for 300. you can also equip it on other recruits, but each recruit can only have one set of armour at a time (so the equip system we need ot think about. do we have a "weight" per character and each item has a weight? what about armour or weapons? for now just spitballing).
+
+The blacksmith in the zombie village can choose one of two armours, the tough minatour pelt for 150 and the Thorned Parka for 250. Minatoru pelt gives 15% physical resistance and Serenity II (good for Tactician builds). Thorned Parka gives 15% physical resistance and 6 thorns (good for barbarian).
+
+i will get to quests and recruits later, first digest this information. feel free to log the conversation now if you want as well and give me your thoughts and read on my ideas
+
+## Message 57
+
+3) sorry you are right we should aim to allow the player to obtain between 5-8 relics per act. 2-4 will be through quests. additionally we expect each run for the player to visit at least two plazas (optimally usually) to diversify finding a relic they like. so they should be purchasing between 3-4 relics each act, not including consumables whcih we also exzpect at least a couple of purchaes. remember that equpabbles can be foudn through hard fights for certain encounters as well although they wont be as good
+
+for2 ) thats fine keep it that way
+
+1) the latter
+
+for rule gaps
+1) for this specifc interaction you deal damage to yourself and block protects ths, and its also an intended interaction or synergy i want
+2) cool
+3) yes action rage is 10 actions sorry
+4) the idea is that you don' t need to pick up that card if you dont want that move. you would already recieve the mania affect, the rage part of it just wouldnt apply here only the strength and damage taken.
+5) yes it breaks solo 
+6) i want it to be a classless archetype because its important for both the barbarian and tactician kits. however it is pretty good. i would simply start by tuning the block to lets say 7
+7) sorry berserker and swashbuckler are the ones i want to go with
+
+card readings
+1) Why do you think heavy lifting is stronger. Rage literally sets up to be a huge enabler with synergestic effects with many other things. Heavy Lifting is a good upgrade for it, but also pairs well with swashbuckler. The idea about commons is that they are typically more generic and can mesh well with other archetypes. As yous tart going up the rarity, you get abilities that aer more coupled with what the archetype ist rying to do. For archetype-less epic/legendary cards, these are alternate powerhouse effects that still allow you to mesh multiple archetypes well that is the intent
+2) nice
+3) no extra HP loss for that tick fills up gem, then it goes ot 0. if a multi-hit occur son you, for 3x4, blood gem is at 39, first 3 damage is done, then blood gem activates. lets say if the attacker dies, the other 3 hits dont happen. its magic
+
+
+I like feats.
+I like the slot system. Different recruits can have different types of slots. There are 3 categories of what we can call gear: armour, weapon, trinket. The player has 1 armour, 1 weapon, and 3 trinket options. One of the swashbuckler's rare cards can be to add 3 additional trinket slots to the player and 1 extra trinket slot to every recruit for example, while also giving a decent trinket for some immediate value (have to think about exactly what)
+
+wait i think you are confused. each run is 72 in-game hours
+
+## Message 58
+
+for point 2, i said this alr, but each hit of the aoe of blood gem gets processed in A1 A2 A3 order. so 2 enemies would be safe and the aegis dies, then the other 6 dont take damage. the aegis doesnt git hit by the 30 first
+
+armour is just anothe roptionality. i would equate it as being another relic shop.
+
+do you not have the github rep that explains this. each act is 72 hours and there is a dominion
+
+## Message 59
+
+no it gets cut off at the boss (as in you need to come pick him up if the boss is at a different nation's plaza, otherwise yu lose him forever to Jockey.. wait no the blood gem hits the other 6 did you misunderstand me.
+
+other than that is this a good time to document everything and make a commit

@@ -21,6 +21,8 @@ Fights have [their own page](#fights): turns, damage types, position and the Act
 
 ## Levels and skill trees
 
+[kaif] **Replaced in chat 3, message 56:** levels now give feat draws, with Fibonacci XP. Recruits stop at 6. [Feats and gear](#feats). The earlier version is kept below.
+
 - [kaif] XP is spent per unit. Each level gives a set number of skill points for that unit's own tree.
 - [kaif] Tree nodes give passive abilities (like relics for one unit), new moves, extra move slots or stats.
 - [kaif] Most recruits stop at level 5. You go to level 10.
@@ -108,6 +110,8 @@ The quester has 13 left: enough for one more quest, or one more fight.
 - [bot] The consumable chance works like Slay the Spire's potion chance. We still need how much it rises after a miss, and whether it resets after a hit.
 
 ## Relics
+
+[kaif] **Updated in chat 3, message 57:** relics are now called gear, in three kinds (armour, weapon, trinket), with slots. The hero has 1, 1 and 3. [Feats and gear](#feats). The earlier version is kept below.
 
 - [kaif] Relics are the only thing you equip. Each is given to one unit.
 - [kaif] It can affect that unit, every unit with a certain ability, or the whole party.

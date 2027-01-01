@@ -17,19 +17,37 @@ Raw numbers, parked for a balancing session later. Nothing here is a decision. T
 - [kaif] **Raw first, then percentages, then block.** Percentages of one damage class all add together. Example: (10 + 4 strength) × (1 + 0.25 relic − 0.2 Weak + 0.33 Vulnerable − 0.25 resistance) − 5 block.
 - [kaif] Damage always rounds down.
 - [kaif] Vulnerable I: +25% damage taken (it was 33% in the example above). Weak I: −20% damage dealt. Physical and magic only, never soul.
+- [kaif] Bash applies Vulnerable even when its damage is fully blocked.
+- [kaif] **Block resets at the end of the enemy turn.** Only units with Barricade, like the Flesheater, keep it.
+- [kaif] **Thorns** deal their damage back on every physical hit. Block absorbs it, like Slay the Spire.
+- [kaif] **Blind I:** −25% physical, magic and soul damage. Each new stack adds to its duration.
+- [kaif] **Area hits resolve in order** A1, A2, A3, B1 and so on. Redirects (the Allium Aegis) follow the same order.
+- [kaif] Debuff stacking (Vulnerable, Weak): [Feats and gear](#feats)
 - [kaif] Balanced around about 90 HP, a bit more than Slay the Spire. Resistances and damage types mean it won't match exactly.
 
 ## Levels and party
 
-- [kaif] XP per level: 1, 2, 3, 3, then 4 each for 6 to 10. Recruits stop at 5, the hero at 10.
+- [kaif] **Now Fibonacci:** 2, 3, 5, 8, 13, then 13 each for levels 7 to 10. Recruits stop at 6, the hero at 10. [Feats and gear](#feats)
+- [kaif] Earlier: 1, 2, 3, 3, then 4 each for 6 to 10, with recruits stopping at 5. Replaced (message 56).
 - [kaif] Recruits wanted: 2 in Act 1, 4 in Act 2, 6 in Act 3.
 - [kaif] Alchemist might start with 150 gold.
 - [bot] Hero health around 100, stamina 100. Placeholders.
 
+## Damage over time
+
+- [kaif] **One stacking rule for poison and burn** (message 52). Write an application as AX(C,D): A is its damage, C its level, D its turns.
+  - Same level: A1X(C,D1) and A2X(C,D2) merge into (A1+A2)X(C, max(D1,D2)).
+  - Different levels stay as separate stacks, shown separately.
+  - [bot] Assumed to apply whenever they land, not only on the same turn.
+  - This replaces poison's "add the turns" rule below.
+- [kaif] **Burn** is flat: A% of max HP every turn, for D turns. 3 burn for 4 turns is 12% in all. Each turn it also drains 5 × level mana.
+- [kaif] **Bleed** works like burn but drains stamina.
+- [kaif] Burn mostly comes from the Desert Tribes. The Flesheater takes 2× burn damage, the Wood Golem 3×.
+
 ## Poison and hunger
 
 - [kaif] **New formula** (chat 3): each turn it hits for base × (1 + (turn − 1) × level × 0.5), rounded down. Turn counts from when it was applied.
-- [kaif] Each tier is its own stack. A new application of the same tier adds its damage and its turns to that tier's stack.
+- [kaif] Each tier is its own stack. A new application of the same tier adds its damage and its turns to that tier's stack. [kaif] Replaced by the damage-over-time rule above: turns now take the longer of the two.
 - [kaif] Ticks at the end of the applier's side's turn. Resistance and block don't touch it.
 - [kaif] Example: 3 Poison II for 3 turns shows 3P(3,II), then 6P(2,II). Add 3 Poison I for 3 turns: 3P(3,I). Add 3 Poison II again on turn 3: 12P(4,II) and 4.5P(2,I).
 - [bot] With base 3, Poison V hits 3, 10, 18, 25: 56 in four turns. To keep "Poison V kills in about 3 turns", Dominion III's poison needs a base near 10.
@@ -111,3 +129,33 @@ Raw numbers, parked for a balancing session later. Nothing here is a decision. T
 | **Total** | **72** |
 
 [bot] Special and quest costs are guesses. If they're right, the average run uses every hour, and anything extra spills into Dominion. That may be exactly the squeeze you want. If not, encounters at 2 hours free up 6.
+
+## [bot] Third read: a solo base Brawler, with the new encounters
+
+From messages 41 to 56. [bot] A search over the Brawler's turns against each fight's fixed enemy moves. Assumes the player sees enemy intents. Starting at 100 HP and 100 stamina. All numbers are from a rough simulator and good to about ±10 HP.
+
+**[kaif] What Kaif wants from a base Brawler**
+
+- [kaif] Every fight costs at least a little HP, even played perfectly.
+- [kaif] Infested Zombies can be won gaining stamina if played well. The Flesheater always costs some chip, but can gain stamina if you burst the block well. The Cow Herd should never leave him with more stamina than he started with.
+- [kaif] A hard fight takes more than half his HP, but he survives. He beats the Golem and loses to the Armada, only just.
+
+**[bot] Concentrate was the engine of every stall.** At +20 stamina and +2 Dexterity, leaving one enemy alive and Concentrating every turn cost 0 HP in every fight but the Cow Herd, and gained stamina. Dexterity alone doesn't allow it; the stamina does. At [kaif] +10 and +1, the same stall costs 37–96 stamina, and careful play still costs only 0–3 HP, or about 8 in the Cow Herd.
+
+**[bot] Effective HP is low compared with Slay the Spire.** In Slay the Spire's first act, easy fights have about 50 HP and take the starter deck about 3.5 turns; hard fights about 80 and 5.5 turns. Scaled to the Brawler's damage, easy fights here sit at about 130–160 effective HP. Suggested targets: easy about 140–170, hard about 230–280.
+
+**[bot] Knobs, strongest first:** damage that ignores block; damage per turn, and spikes above 20; effective HP; enemy scaling; healing; resistance and thorns.
+
+**[bot] Chip fixes to consider:** Spore Lob poisons even when blocked. The Flesheater gains 10 block on every Recycle. Massive Smash base 18 (45 after two Wind Ups). Honeycomb also gives the Brute strength.
+
+| Fight | Fastest line | Careful line |
+|---|---|---|
+| Cow Herd, Minotaur 90 HP | [bot] 3 turns, −19 HP | [bot] −8 HP |
+| Nectar Collectors, Brute 150 | [bot] 4 turns, −35 HP | [bot] Within 6 turns, −5 HP |
+| Wood Golem, 140 HP | [bot] 2 turns, −97 HP | [bot] 4 turns, −51 HP |
+| Wood Golem, 160 HP | [bot] 3 turns, −97 HP | [bot] 4 turns, about −88 HP |
+| Flora Armada, as written | [bot] Lost. 90–140 enemy HP left | |
+| Flora Armada, Ramparts 50, Priestesses Chlorophyll III | [bot] Won 1 seed in 3 for −86 HP. Lost the rest narrowly | |
+
+- [bot] Wood Golem at 150 HP should cost about 65–70 on a careful line. [kaif] Set at 150 (message 56).
+- [bot] Against the Golem, the careful line Defends first each turn so block eats the thorns.
