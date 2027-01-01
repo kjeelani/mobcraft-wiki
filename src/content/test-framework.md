@@ -21,7 +21,7 @@ From chat 2, message 26.
 
 ## [bot] Recommended order
 
-[bot] Keep Kaif's idea at the centre: **problems before answers.** Enemies and the boss are the questions. Classes, recruits, trees and relics are the answers. What I would change is in the table and the list under it.
+[bot] Keep Kaif's idea at the centre: **problems before answers.** Enemies and the boss are the questions. Classes, recruits, trees and gear are the answers. What I would change is in the table and the list under it.
 
 | Step | Decide | Values? | Then you can test |
 |---|---|---|---|
@@ -31,7 +31,7 @@ From chat 2, message 26.
 | **3** | [bot] Enemy numbers, measured against the two starting kits | Yes | **Test 1:** one fight. **Test 2:** one farming spot |
 | **4** | [bot] King Strongarm | Yes | |
 | **5** | [bot] Recruits, plus a thin desert stub for magic | Yes | |
-| **6** | [bot] Fill the trees, a few relics, prices and rewards | Yes | **Test 3:** the whole act |
+| **6** | [bot] Fill the trees, a little gear, prices and rewards | Yes | **Test 3:** the whole act |
 
 ### [bot] Why change it
 
@@ -48,7 +48,7 @@ From chat 2, message 26.
 - [bot] Starting kits (2) need the roster (1), so each class has something to be good and bad against.
 - [bot] The boss (4) needs the zombie enemies (1 and 3): it summons zombies, so they come first.
 - [bot] Recruits (5) need the enemies and the boss: each recruit answers something.
-- [bot] Tree contents, relics and prices (6) need recruits (5).
+- [bot] Tree contents, gear and prices (6) need recruits (5).
 - [bot] Rewards and time costs for the farming spot can wait until Test 3. Tests 1 and 2 don't need them.
 
 ## [bot] Step 0: test goals and fight rules
@@ -100,14 +100,14 @@ From chat 2, message 26.
 - Time to get there, and per encounter [kaif].
 - Easy, easy, then hard [kaif]: how many encounters in each pool.
 - Its own rule, if any. Pirate Cove: up to 3 quick fights [kaif].
-- Rewards: kinds only (XP, gold, food, a relic chance).
+- Rewards: kinds only (XP, gold, food, a chance at gear).
 
 **[bot] Quest**
 
 - Name, and what kind: slay, elite, deliver, escort, story.
 - Where it happens, and its time cost.
 - Its fights, if any.
-- Reward kind: recruit, relic, gold, XP, food.
+- Reward kind: recruit, gear, gold, XP, food.
 - When it can appear: always, or after something.
 - One line of story: how it ties to [generational guilt](#nine-regions).
 
@@ -178,10 +178,10 @@ From chat 2, message 26.
 - [bot] Which enemy or boss move it answers.
 - [bot] Its tree. [kaif] Most recruits stop at level 5.
 
-## [bot] Step 6: trees, relics, prices
+## [bot] Step 6: trees, gear, prices
 
 - [bot] Tree nodes for both classes and every recruit.
-- [bot] A few relics, one of each kind. [kaif] One unit, matching units, the whole party, outside fights.
+- [bot] A few pieces of gear, one of each kind. [kaif] One unit, matching units, the whole party, outside fights.
 - [bot] Prices, rewards and time costs. These go in the [balancing scratchpad](#balancing).
 
 ## [bot] What we need from Kaif

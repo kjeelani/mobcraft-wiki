@@ -56,9 +56,10 @@ A farming spot in the [Zombie Kingdom](#zombie-kingdom), and the first one desig
 | **Swarm** [bot] name | [kaif] Bees | When a bee dies, every other bee gains 1 strength |
 | **Minion** | [kaif] Vines | Dies when its master dies |
 
-- [kaif] Every species has passives like these. Stronger creatures can have their own, or carry relics you can loot.
+- [kaif] Every species has passives like these. Stronger creatures can have their own, or carry gear you can loot.
 - [kaif] Infested zombies have both Starvation I and Chlorophyll.
 - [kaif] **Enemies can wear gear,** the same way recruits can. In this region that's mostly armour, so magic gets around it.
+- [kaif] Resistance and Vulnerable can cancel each other out. That's intended: Bash opens up armour (message 60).
 
 ## Easy: Infested Zombies
 
@@ -248,7 +249,6 @@ A farming spot in the [Zombie Kingdom](#zombie-kingdom), and the first one desig
 ## [bot] Still open
 
 - [kaif] One plant enemy stays without armour and gets +20% HP instead (message 42). [bot] Which one? Probably the Flesheater.
-- [bot] Does armour still count after you Bash? Percentages of one damage type add together, so Vulnerable I (+25%) exactly cancels copper-plated armour.
 - [bot] Cow HP. Should the Minotaur be 90? In testing, 50 dies too fast to matter.
 - [bot] Does Sunlight Beam's +25% magic stay in?
 - [bot] Armada numbers: Rampart HP and the Priestess's Chlorophyll.

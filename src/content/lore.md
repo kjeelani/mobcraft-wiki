@@ -32,9 +32,9 @@ Each one's question and tensions are on [the nine regions](#nine-regions).
 | Zombie Kingdom | 1 | King Strongarm has walled off all of Act 1. A supercharging sword and shield is passed down between rulers. A prince wants to overthrow him and open up to others. Bad reputation from past events. Fairly friendly to humans |
 | Skeleton Republic | 1 | Magic, shamanism, souls. Hostile to the zombies. Absolutely hates humans. Boss: Soulmass, the collected ancestors. [Story](#skeleton-republic) |
 | Desert Tribes | 1 | Desert spirits, husks and an illager-like people. The Templar's geomancers make golems from souls of the dead. [Story](#desert) |
-| Frost region | 2 | Strong soul attackers, ice dragons, a lich. Easiest place to level. Few relics, some good |
-| Witch Society | 2 | Different schools, each with quests. Very strong relics and magic, weakest for levelling. Friendly to humans |
-| Spider Caves | 2 | Dungeons with many niche or middling relics. Home of the Spider Queen |
+| Frost region | 2 | Strong soul attackers, ice dragons, a lich. Easiest place to level. Little gear, some good |
+| Witch Society | 2 | Different schools, each with quests. Very strong gear and magic, weakest for levelling. Friendly to humans |
+| Spider Caves | 2 | Dungeons with lots of niche or middling gear. Home of the Spider Queen |
 | Doomed Bastion (Nether) | 3 | The Wither plays a big part |
 | Nether Fortress | 3 | The Blaze King carries a Player's spirit, loves his people, and doesn't want humans back |
 | Ocean | 3 | Needs more thinking. Holds a gate to the End, as the Nether does |

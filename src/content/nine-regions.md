@@ -55,20 +55,20 @@
 
 **Frost**
 
-- [kaif] Strong soul attackers. Easiest place to level. Few relics, some good.
+- [kaif] Strong soul attackers. Easiest place to level. Little gear, some good.
 - [kaif] Stray Soul was formed in a soul cave here.
 - [bot] This is where the experiments happened. It's the easiest place to level because it's full of souls, so **you grow strong on what your kind left behind.** The game never has to say it out loud.
 
 **Witch Society**
 
-- [kaif] Different schools with their own quests. Strong relics and magic, weakest for levelling. Among the friendliest to humans.
+- [kaif] Different schools with their own quests. Strong gear and magic, weakest for levelling. Among the friendliest to humans.
 - [bot] The Players taught them. The schools split over what to do with it: teach everyone, lock it away, or carry on the work. They all want you, for different reasons.
 - [bot] Friendly doesn't mean innocent. Some of them helped with the experiments.
 
 **Spider Caves**
 
-- [kaif] Dungeons full of niche or middling relics. Home of the Spider Queen.
-- [bot] The Players never came to help or to harm. They threw things away here. That's why there are so many relics and why they're odd.
+- [kaif] Dungeons full of niche or middling gear. Home of the Spider Queen.
+- [bot] The Players never came to help or to harm. They threw things away here. That's why there's so much gear and why it's odd.
 - [bot] The Spider Queen built a home for everyone the other nations pushed out. She doesn't care about your war.
 
 ## Act 3

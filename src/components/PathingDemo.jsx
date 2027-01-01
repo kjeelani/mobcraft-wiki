@@ -7,7 +7,7 @@ const NODES = {
   grave: { name: 'Gravemarket', kind: 'plaza', nation: 'Zombie Kingdom', x: 140, y: 120, icon: '🏰', boss: 'King Strongarm',
     quests: [
       { id: 'blight', name: 'Blight in the lower wards', cost: 10, hurt: 10, gives: { recruit: '🧟 Mossjaw' }, text: 'A recruit joins.' },
-      { id: 'captain', name: 'Slay the pirate captain', cost: 15, hurt: 25, elite: true, gives: { relic: '🦜 Captain\'s Hook', gold: 50, xp: 2 }, text: 'Elite. A relic, gold and XP.' },
+      { id: 'captain', name: 'Slay the pirate captain', cost: 15, hurt: 25, elite: true, gives: { relic: '🦜 Captain\'s Hook', gold: 50, xp: 2 }, text: 'Elite. Gear, gold and XP.' },
       { id: 'grain', name: 'Escort the grain cart', cost: 8, hurt: 5, gives: { gold: 40, xp: 1 }, text: 'Gold and a little XP.' },
     ],
     shop: [{ id: 'stew', name: '🍖 Rot stew (food)', gold: 10 }, { id: 'militia', name: '🧟 Hire a militia zombie', gold: 100, recruit: '🧟 Militia' }] },
@@ -15,17 +15,17 @@ const NODES = {
   marrow: { name: 'Marrowgate', kind: 'plaza', nation: 'Skeleton Republic', x: 470, y: 95, icon: '💀',
     quests: [
       { id: 'ossuary', name: 'Quiet the ossuary', cost: 10, hurt: 10, gives: { recruit: '💀 Rattle' }, text: 'A soul-shooting recruit joins.' },
-      { id: 'lantern', name: 'Recover the soul lantern', cost: 12, hurt: 15, gives: { relic: '🏮 Soul Lantern' }, text: 'A soul relic.' },
+      { id: 'lantern', name: 'Recover the soul lantern', cost: 12, hurt: 15, gives: { relic: '🏮 Soul Lantern' }, text: 'Soul gear.' },
     ],
-    shop: [{ id: 'charm', name: '🦴 Bone charm (relic)', gold: 80, relic: '🦴 Bone Charm' }] },
+    shop: [{ id: 'charm', name: '🦴 Bone charm (gear)', gold: 80, relic: '🦴 Bone Charm' }] },
   orchard: { name: 'Bone Orchard', kind: 'haunt', nation: 'Skeleton Republic', x: 545, y: 225, icon: '🌳' },
   bazaar: { name: 'Sunken Bazaar', kind: 'plaza', nation: 'Desert Tribes', x: 400, y: 320, icon: '⛺',
     quests: [
-      { id: 'golem', name: 'Salvage golem parts', cost: 10, hurt: 10, gives: { relic: '💎 Geode Heart' }, text: 'A magic relic.' },
-      { id: 'wurm', name: 'Hunt the dune wurm', cost: 15, hurt: 25, elite: true, gives: { relic: '🐛 Wurm Fang', xp: 2 }, text: 'Elite. A relic and XP.' },
+      { id: 'golem', name: 'Salvage golem parts', cost: 10, hurt: 10, gives: { relic: '💎 Geode Heart' }, text: 'Magic gear.' },
+      { id: 'wurm', name: 'Hunt the dune wurm', cost: 15, hurt: 25, elite: true, gives: { relic: '🐛 Wurm Fang', xp: 2 }, text: 'Elite. Gear and XP.' },
       { id: 'water', name: 'Guard the water caravan', cost: 8, hurt: 5, gives: { gold: 40, xp: 1 }, text: 'Gold and a little XP.' },
     ],
-    shop: [{ id: 'prism', name: '🔮 Mana prism (relic)', gold: 90, relic: '🔮 Mana Prism' }, { id: 'dust', name: '🌪️ Hire a dust spirit', gold: 120, recruit: '🌪️ Dust Spirit' }] },
+    shop: [{ id: 'prism', name: '🔮 Mana prism (gear)', gold: 90, relic: '🔮 Mana Prism' }, { id: 'dust', name: '🌪️ Hire a dust spirit', gold: 120, recruit: '🌪️ Dust Spirit' }] },
   temple: { name: 'Sand Temple', kind: 'expedition', nation: 'Desert Tribes', x: 555, y: 370, icon: '🛕' },
 };
 
@@ -134,7 +134,7 @@ export default function PathingDemo() {
         <span title="Health">❤️ {s.hp}</span>
         <span title="Gold">🪙 {s.gold}</span>
         <span title="XP to spend">⭐ {s.xp} XP</span>
-        <span title="Relics">🎒 {s.relics.length ? s.relics.join(' ') : 'no relics'}</span>
+        <span title="Gear">🎒 {s.relics.length ? s.relics.join(' ') : 'no gear'}</span>
         <span title="Party">🧑 You{s.recruits.length ? ` + ${s.recruits.join(', ')}` : ', alone'}</span>
       </div>
 
@@ -143,7 +143,7 @@ export default function PathingDemo() {
           {s.over === 'dead' ? <h4>You fell on the road.</h4> : <h4>You face King Strongarm</h4>}
           {s.over === 'boss' && (
             <p>
-              At {s.time} time, with {s.recruits.length} recruit{s.recruits.length === 1 ? '' : 's'}, {s.relics.length} relic{s.relics.length === 1 ? '' : 's'} and {s.xp} XP.{' '}
+              At {s.time} time, with {s.recruits.length} recruit{s.recruits.length === 1 ? '' : 's'}, {s.relics.length} piece{s.relics.length === 1 ? '' : 's'} of gear and {s.xp} XP.{' '}
               {dominion(s.time) ? <b>{DOM[dominion(s.time)]} lasts until the act ends.</b> : 'A fair fight. No Dominion.'}
             </p>
           )}
@@ -204,11 +204,11 @@ export default function PathingDemo() {
 
           {here.kind === 'expedition' && (
             <div>
-              <p>An expedition locks you in for a whole day: fight, fight, elite, fight, rest. It costs less than doing those one by one, and pays three relics.</p>
+              <p>An expedition locks you in for a whole day: fight, fight, elite, fight, rest. It costs less than doing those one by one, and pays three pieces of gear.</p>
               <button className="pact elite" disabled={s.done.temple} {...hov(EXPEDITION.cost)}
-                onClick={() => act(EXPEDITION.cost, () => ({ gold: s.gold + EXPEDITION.gold, xp: s.xp + EXPEDITION.xp, relics: [...s.relics, ...EXPEDITION.relics], hp: s.hp - EXPEDITION.hurt, done: { ...s.done, temple: true } }), `Expedition into the Sand Temple (24). Three relics.`)}>
+                onClick={() => act(EXPEDITION.cost, () => ({ gold: s.gold + EXPEDITION.gold, xp: s.xp + EXPEDITION.xp, relics: [...s.relics, ...EXPEDITION.relics], hp: s.hp - EXPEDITION.hurt, done: { ...s.done, temple: true } }), `Expedition into the Sand Temple (24). Three pieces of gear.`)}>
                 <b>Embark</b> <em>24⏳</em>
-                <small>{s.done.temple ? 'Done.' : `+3 relics, +${EXPEDITION.gold}🪙, +${EXPEDITION.xp} XP, −${EXPEDITION.hurt}❤️`}</small>
+                <small>{s.done.temple ? 'Done.' : `+3 gear, +${EXPEDITION.gold}🪙, +${EXPEDITION.xp} XP, −${EXPEDITION.hurt}❤️`}</small>
                 {!s.done.temple && warn(EXPEDITION.cost)}
               </button>
             </div>

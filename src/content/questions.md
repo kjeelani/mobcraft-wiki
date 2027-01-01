@@ -28,13 +28,10 @@ From [Chat 3](#sources). The plan is on [Testing the mechanics](#test-framework)
 - [bot] Should a solo Brawler be stronger than a Brawler with one recruit, early in Act 1?
 - [bot] What does Starvation II do? Who do Tackle and Leech aim at? Who does Feed hit?
 - [bot] Are the vines' 25 stamina each part of the Flesheater's shared pool?
-- [bot] Each encounter's drop table: gold range, XP, relic pool.
+- [bot] Each encounter's drop table: gold range, XP, gear pool.
 - [bot] The Alchemist's bars, moves and passive.
 - [bot] Is Dominion III from 85 hours?
-- [bot] Gold per act: raise income to about 800–1,000, or lower prices? [Merchants](#merchants)
 - [bot] Does the damage-over-time merge rule apply any time, or only to stacks landing on the same turn?
-- [bot] Does armour still count after a Bash? Vulnerable I exactly cancels copper-plated armour.
-- [bot] Does damage fully absorbed by block trigger Buckle Brace?
 - [bot] Which plant enemy got +20% HP instead of armour (message 42)?
 - [bot] Armada numbers: Rampart HP and the Priestess's Chlorophyll. Cow HP, and whether the Minotaur should be 90.
 - [bot] What do weapons do? What slots does each recruit have?
@@ -46,7 +43,7 @@ From [Chat 3](#sources). The plan is on [Testing the mechanics](#test-framework)
 - **Encounters** for each farming spot, with habits and move patterns. The [Flower Fields](#flower-fields) has all 6. Next: the quest's special encounter.
 - **Feats** for the Swashbuckler and the Tactician, and the rest of the Berserker. [Feats and gear](#feats)
 - **Quests and recruits.** Kaif's next topics.
-- **About 10 Act 1 relics**, covering each kind: one unit, matching units, whole party, outside combat.
+- **About 10 pieces of Act 1 gear**, covering each kind: one unit, matching units, whole party, outside combat.
 
 ## Answered
 
@@ -59,11 +56,13 @@ From [Chat 3](#sources). The plan is on [Testing the mechanics](#test-framework)
 | How long should each kind of fight last? | Easy 3–4 turns, hard 4–6, special 5–10, boss 8–15 |
 | How do levels work? | Fibonacci XP. Each level gives feat draws. [Feats and gear](#feats) |
 | Does block stay? | No, it resets each enemy turn. Only Barricade keeps it |
+| Can resistance and Vulnerable cancel out? | Yes, on purpose |
+| Gold per act? | About 800 on average, up to about 1,200 if you choose gear over XP |
 | How do poison and burn stack? | Same level merges damage and keeps the longer duration; different levels stay separate |
 | What do enemy plans point at? | Spaces |
 | How long is an act? | 72 hours. Dominion I from 73 to 78, II from 79 to 84. The boss opens at 48 hours, from its plaza |
 | What happens past 72 hours? | The boss's Dominion, in three steps, until the act ends |
-| What happens to a dead unit's relics and equipment? | You keep the relics |
+| What happens to a dead unit's gear? | You keep it |
 | Can you farm one spot forever? | No. Two easy encounters, then a hard one, then it's closed for 24 hours. Pool of 4 easy and 2 hard |
 | Can soul get past the Evoker's ritual? | Yes |
 | Why are zombies and skeletons at peace? | They aren't hostile now. The wall is an uneasy truce that suits both, to shut out their shame |
@@ -76,7 +75,7 @@ From [Chat 3](#sources). The plan is on [Testing the mechanics](#test-framework)
 | What can you see on the map? | Every place, and how many quests each board has. Not the quests or the goods |
 | What makes fights harder? | The place, and your build. Each spot goes easy, easy, hard |
 | What refills between acts? | Health, soul and stamina |
-| Is equipment separate from relics? | No, relics are the only thing you equip |
+| Is there more than one kind of equipment? | Yes, it's all called gear: armour, weapon, trinket, each with slots |
 | How do enemies pick targets? | One fixed habit each |
 | What is Act 1 about? | Generational guilt. One question, answered three ways: uprising (Zombie Kingdom), negotiation (Skeleton Republic), breaking free (Desert Tribes) |
 | How is Act 1's question worded? | Does holding on to a past wrong protect us from it, or make us repeat it? |
@@ -93,7 +92,7 @@ From [Chat 3](#sources). The plan is on [Testing the mechanics](#test-framework)
 | Do you start with a companion? | No. Classes start with other advantages, such as gold |
 | Do you see the enemies before placing? | Yes |
 | Is a rest the only way to get stamina back? | No. Food refills stamina, and you're meant to eat after every fight. Concentrate ends your turn |
-| What does an encounter drop? | Gold, XP for the party, a chance at a consumable, and relic rolls. Special fights always drop a relic |
+| What does an encounter drop? | Gold, XP for the party, a chance at a consumable, and gear rolls. Special fights always drop gear |
 | How many units act each turn? | All of them. The hero gets 3 actions, most recruits and enemies 1. Then the enemy goes |
 | Do you know the boss from move one? | Yes, and you start in its region's central town |
 | If you start next to the boss, why leave? | Other towns hold the answer to this boss |

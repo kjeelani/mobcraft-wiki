@@ -14,7 +14,7 @@ Raw numbers, parked for a balancing session later. Nothing here is a decision. T
 
 ## Damage
 
-- [kaif] **Raw first, then percentages, then block.** Percentages of one damage class all add together. Example: (10 + 4 strength) × (1 + 0.25 relic − 0.2 Weak + 0.33 Vulnerable − 0.25 resistance) − 5 block.
+- [kaif] **Raw first, then percentages, then block.** Percentages of one damage class all add together. Example: (10 + 4 strength) × (1 + 0.25 gear − 0.2 Weak + 0.33 Vulnerable − 0.25 resistance) − 5 block.
 - [kaif] Damage always rounds down.
 - [kaif] Vulnerable I: +25% damage taken (it was 33% in the example above). Weak I: −20% damage dealt. Physical and magic only, never soul.
 - [kaif] Bash applies Vulnerable even when its damage is fully blocked.
@@ -58,7 +58,7 @@ Raw numbers, parked for a balancing session later. Nothing here is a decision. T
 
 - [kaif] Two easy encounters first, then a hard one. Pool of 4 easy and 2 hard. Closed for 24 hours after you beat the hard one.
 - [kaif] Pirate Cove: up to 3 encounters from a pool of 6.
-- [kaif] Desert temple: fight, fight, fight, elite, fight, rest. Pays 3 relics and a lot of gold.
+- [kaif] Desert temple: fight, fight, fight, elite, fight, rest. Pays 3 pieces of gear and a lot of gold.
 
 ## Quests
 

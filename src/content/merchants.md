@@ -22,7 +22,7 @@ Who sells what, starting with Gravemarket in the [Zombie Kingdom](#zombie-kingdo
 - [kaif] A good run visits at least two plazas, to widen the choice.
 - [kaif] Blacksmith armour counts as one more gear shop.
 - [kaif] Earlier figure: 450–600 gold per run from fights and quests, without gold boosts (message 56).
-- [bot] **That figure no longer fits.** 3–4 pieces at about 200, plus a couple of consumables, is about 750–1,200 gold per act. Either income rises to about 800–1,000 per act, or prices come down.
+- [kaif] **Now about 800 gold per act on average** (message 60). Up to about 1,200 if you go out of your way, choosing gear over XP.
 - [bot] Holding 1000 gold at once (a Swashbuckler legendary requirement) then means saving most of an act's income.
 
 ## Gravemarket: Jockey
@@ -64,6 +64,5 @@ Who sells what, starting with Gravemarket in the [Zombie Kingdom](#zombie-kingdo
 
 ## [bot] Still open
 
-- [bot] Gold income per act, or prices.
 - [bot] Jockey's other unique pieces.
 - [bot] What the other nations' merchants sell, and their gimmicks.

@@ -2,7 +2,7 @@
 
 What stays with you after a run ends. This is the thinnest section so far, which is normal: it depends on what a run gives you.
 
-- [kaif] Finishing a run unlocks new types of relics.
+- [kaif] Finishing a run unlocks new types of gear.
 - [kaif] You start as a class. The Brawler comes first, and the Alchemist is another.
 - [kaif] You can unlock different starting equipment, such as a spear.
 - [kaif] **Memories carry over.** One from each true ending. This is the main story progress. [How it works](#quest-lines).

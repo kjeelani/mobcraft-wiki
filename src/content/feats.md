@@ -79,6 +79,7 @@ How troops level up, and what they can carry. From [Chat 3](#sources), messages 
 
 - [kaif] **Rage is the enabler,** with synergies across the archetype. Heavy Lifting is a generic upgrade that also suits the Swashbuckler.
 - [kaif] **Mania's self-damage is blocked by block,** and it triggers Buckle Brace. That synergy is intended.
+- [kaif] Damage fully absorbed by block doesn't trigger Buckle Brace (message 60).
 - [kaif] **Blood Gem.** Extra HP lost on the tick that fills it is wasted; it goes back to 0. It can fire in the middle of a multi-hit: at 39 against a 3×4 attack, the first hit fills it and it fires, and if that kills the attacker the other hits never land.
 - [kaif] Blood Gem is about the Berserker's only area damage, and it comes at a real cost.
 - [kaif] Against the Allium Aegis, Blood Gem's hits resolve in order A1, A2, A3 and so on. The first two are redirected and kill the Aegis, then the other six enemies are hit normally. [Flower Fields](#flower-fields)
@@ -116,6 +117,5 @@ How troops level up, and what they can carry. From [Chat 3](#sources), messages 
 
 ## [bot] Still open
 
-- [bot] Does damage fully absorbed by block trigger Buckle Brace?
 - [bot] What do weapons do?
 - [bot] Recruit slot layouts.

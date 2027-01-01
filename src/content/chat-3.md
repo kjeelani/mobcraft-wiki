@@ -13,13 +13,13 @@ This chat picks up Kaif's proposal at the end of [Chat 2](#sources), message 26:
 - Added drop tables and food to [Loop per run](#run-loop).
 - Changed the runbook: answer first, then log; and log a session as all of the person's messages plus a summary like this one.
 
-**What Claude did, messages 41 to 59**
+**What Claude did, messages 41 to 60**
 
 - Tested every Flower Fields fight against a solo base Brawler with a rough simulator, several times over, and reported the fastest and most careful lines. Found that Concentrate's +20 stamina was what made stalling free; Kaif cut it to +10 and +1.
 - Read Kaif's Slay the Spire 2 artifacts (Overgrowth enemy pools, events and the Ironclad's deck) and compared fight length and enemy HP. Not put on the wiki, as asked.
 - Tested the Flora Armada and the Wood Golem until the Golem's scaling thorns worked; Kaif set it at 150 HP.
 - Checked the feat draw maths: 16 picks by level 6 and 32 by level 10, half of each pool.
-- Logged messages 41 to 59. Wrote [Feats and gear](#feats) and [Merchants](#merchants), and updated [Flower Fields](#flower-fields), [Classes](#classes), the [Balancing scratchpad](#balancing) and [Open questions](#questions).
+- Renamed relics to gear across the gameplay pages (message 60). Logged messages 41 to 60. Wrote [Feats and gear](#feats) and [Merchants](#merchants), and updated [Flower Fields](#flower-fields), [Classes](#classes), the [Balancing scratchpad](#balancing) and [Open questions](#questions).
 
 ## Message 27
 
@@ -394,3 +394,11 @@ do you not have the github rep that explains this. each act is 72 hours and ther
 no it gets cut off at the boss (as in you need to come pick him up if the boss is at a different nation's plaza, otherwise yu lose him forever to Jockey.. wait no the blood gem hits the other 6 did you misunderstand me.
 
 other than that is this a good time to document everything and make a commit
+
+## Message 60
+
+yes thats the point the resistances and vunerabilities can someone counteract eachother. we can raise gold income to be around 800 an act on average, but you can go out of your way to get 1200 if you are optimizing for gear over XP (and lets be concisttnt with the terminology gear).
+
+no it doesnt for buckle brace.
+
+Ok given these cards, these enemies, and the player's kit, what do you think we should flesh out next, or do you still have questions]

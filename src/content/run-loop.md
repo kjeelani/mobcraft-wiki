@@ -24,7 +24,7 @@ Fights have [their own page](#fights): turns, damage types, position and the Act
 [kaif] **Replaced in chat 3, message 56:** levels now give feat draws, with Fibonacci XP. Recruits stop at 6. [Feats and gear](#feats). The earlier version is kept below.
 
 - [kaif] XP is spent per unit. Each level gives a set number of skill points for that unit's own tree.
-- [kaif] Tree nodes give passive abilities (like relics for one unit), new moves, extra move slots or stats.
+- [kaif] Tree nodes give passive abilities (like gear for one unit), new moves, extra move slots or stats.
 - [kaif] Most recruits stop at level 5. You go to level 10.
 
 | Level | XP for that level | Total so far |
@@ -64,8 +64,8 @@ Fights have [their own page](#fights): turns, damage types, position and the Act
 - [kaif] The boss can be challenged from 48 hours on, from its plaza.
 - [kaif] Plaza to plaza is about 8 hours, so you can only really work one region, plus some places nearby. It doesn't have to be the one you start in.
 - [kaif] **Almost everything costs time**: travelling, fighting, resting, quests. The question is always whether this is worth what it costs.
-- [kaif] **Farming is the steady choice.** Reliable XP and gold, but you may miss recruits and powerful relics.
-- [kaif] **Quests are the bigger bet.** They're where recruits and strong relics come from.
+- [kaif] **Farming is the steady choice.** Reliable XP and gold, but you may miss recruits and powerful gear.
+- [kaif] **Quests are the bigger bet.** They're where recruits and strong gear come from.
 - [kaif] Example costs: 2 hours from the plaza to the Flower Fields, 3 per encounter, 3 for a rest. [Balancing scratchpad](#balancing)
 
 ### [bot] Kaif's example, worked through
@@ -101,28 +101,28 @@ The quester has 13 left: enough for one more quest, or one more fight.
 1. [kaif] **Gold**, from a range.
 2. [kaif] **XP**, a set amount, shared out across your party as you choose.
 3. [kaif] **A consumable**: food, potions and so on. A 25% chance, rising after every miss. If you get one, it's common 50% of the time, uncommon 35% and rare 15%, from that region's pool.
-4. [kaif] **Relics**: from the farming spot's pool, plus a pool for that particular fight if it has one.
+4. [kaif] **Gear**: from the farming spot's pool, plus a pool for that particular fight if it has one.
 
-- [kaif] **Special fights always drop a relic** of some kind.
+- [kaif] **Special fights always drop gear** of some kind.
 - [kaif] Some enemies drop rations, as well as gold.
 - [kaif] **Food items differ**: each gives its own amount of stamina, plus its own effects.
 - [kaif] The general merchant at every plaza sells food, a little different in each region.
 - [bot] The consumable chance works like Slay the Spire's potion chance. We still need how much it rises after a miss, and whether it resets after a hit.
 
-## Relics
+## Gear
 
-[kaif] **Updated in chat 3, message 57:** relics are now called gear, in three kinds (armour, weapon, trinket), with slots. The hero has 1, 1 and 3. [Feats and gear](#feats). The earlier version is kept below.
+[kaif] **Updated in chat 3, message 57:** this is now called gear, in three kinds (armour, weapon, trinket), with slots. The hero has 1, 1 and 3. [Feats and gear](#feats). The earlier version is kept below.
 
-- [kaif] Relics are the only thing you equip. Each is given to one unit.
+- [kaif] Gear is the only thing you equip. Each piece is given to one unit.
 - [kaif] It can affect that unit, every unit with a certain ability, or the whole party.
-- [kaif] Some relics work outside combat.
-- [kaif] If a unit dies, you keep its relics and can give them to someone else.
+- [kaif] Some gear works outside combat.
+- [kaif] If a unit dies, you keep its gear and can give it to someone else.
 - [kaif] Weapons and gear belong to a unit's skill tree, not a separate slot.
-- [bot] Relics and skill trees both give passives now. Keep them apart: trees make a unit better at its job, and relics bend a rule.
+- [bot] Gear and feats both give passives now. Keep them apart: feats make a unit better at its job, and gear bends a rule.
 
 ## How long a run takes
 
-- [kaif] Health, soul and stamina refill between acts. Party, levels, relics and gold carry over.
+- [kaif] Health, soul and stamina refill between acts. Party, levels, gear and gold carry over.
 - [kaif] Act 1 in under an hour. A full run in 3 hours at most. 1.5 hours would be great.
 
 ## [bot] What I noticed

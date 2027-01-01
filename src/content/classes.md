@@ -25,7 +25,7 @@ The hero you start a run as. From [Chat 3](#sources), messages 31 and 32, update
 | Resistance | [kaif] 10% physical, from Leather Armour. No magic resistance |
 | Gold | [kaif] 100 |
 
-**[kaif] Leather Armour** (starting relic). 10% physical resistance. Only the Brawler can trade it in: each plaza has a blacksmith who sells armour to replace it. [Merchants](#merchants)
+**[kaif] Leather Armour** (starting gear). 10% physical resistance. Only the Brawler can trade it in: each plaza has a blacksmith who sells armour to replace it. [Merchants](#merchants)
 
 **[kaif] Survivor** (passive). +25% physical damage while no recruits are on the field. It switches on partway through a fight if your last recruit falls. Summons count as recruits. Cut from +50% in message 35.
 
@@ -58,7 +58,7 @@ The hero you start a run as. From [Chat 3](#sources), messages 31 and 32, update
 ## The Alchemist
 
 - [kaif] Weaker alone, stronger with units to buff.
-- [kaif] **Midas' Compass** (starting relic). Start with 150 extra gold, so 250 in all, and earn 25% more gold from every encounter.
+- [kaif] **Midas' Compass** (starting gear). Start with 150 extra gold, so 250 in all, and earn 25% more gold from every encounter.
 - [kaif] Starting gold makes it a good class for going shopping in another region early.
 - [bot] Still needed: its bars, its moves and its passive.
 
