@@ -9,7 +9,7 @@ Who sells what, starting with Gravemarket in the [Zombie Kingdom](#zombie-kingdo
 - [kaif] **What's on offer is fixed for the whole run.**
 - [kaif] Bought consumables restock after 6 hours. Gear never restocks.
 - [kaif] **One piece of gear and one consumable are always 33% off,** rounded down.
-- [kaif] A merchant also sells anything a quest needs you to buy.
+- [kaif] A merchant also sells anything an event needs you to buy.
 
 | | Common | Rare | Epic |
 |---|---|---|---|
@@ -18,7 +18,8 @@ Who sells what, starting with Gravemarket in the [Zombie Kingdom](#zombie-kingdo
 
 ## Gold across an act
 
-- [kaif] **5 to 8 pieces of gear per act:** 2–4 from quests, 3–4 bought. Plus at least a couple of consumables.
+- [kaif] **5 to 8 pieces of gear per act:** 2–4 from [events](#events), 3–4 bought. Plus at least a couple of consumables.
+- [kaif] 8 is the normal top, not a hard cap. Taking every slay event can go past it (message 62).
 - [kaif] A good run visits at least two plazas, to widen the choice.
 - [kaif] Blacksmith armour counts as one more gear shop.
 - [kaif] Earlier figure: 450–600 gold per run from fights and quests, without gold boosts (message 56).
@@ -44,6 +45,7 @@ Who sells what, starting with Gravemarket in the [Zombie Kingdom](#zombie-kingdo
 - [kaif] Pays 12 gold an hour for a rare recruit, 18 for an epic. Recruits are only ever rare or epic.
 - [kaif] The loan ends at the boss. If the boss is in another nation's plaza, you have to come back for your recruit first, or Jockey keeps them for good.
 - [kaif] Great for the Berserker, who wants to be alone. Poor for the Alchemist, who starts with extra gold and needs more recruits.
+- [kaif] Easter egg: loan [Scourer Randy](#events) and he takes 20% of his own loan money.
 - [bot] A full 24-hour loan pays 288 or 432 gold. It costs a third of the act's 72 hours, about 8 encounters, or one Flower Fields cycle plus its lockout.
 
 ## Gravemarket: the blacksmith
@@ -61,6 +63,11 @@ Who sells what, starting with Gravemarket in the [Zombie Kingdom](#zombie-kingdo
 | **Thorned Parka** | [kaif] 250 | 15% physical resistance, Thorns 6 | [kaif] Berserker |
 
 - [bot] Serenity II heals 15 on any turn you deal no damage. That's a lot for a Tactician who never attacks.
+
+## Events at the plaza
+
+- [kaif] **Zombie Horse Horn:** a misc event. 200 gold for gear that halves travel time to and from plazas. [Events](#events)
+- [kaif] **The trade deal:** get the other two merchants to sign, then come back to Jockey for 300 gold.
 
 ## [bot] Still open
 

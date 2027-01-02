@@ -24,11 +24,10 @@ From [Chat 3](#sources). The plan is on [Testing the mechanics](#test-framework)
 
 - [bot] Should a solo Brawler kill the Flesheater on turn 1? Should the Brute ever land a Smash against him?
 - [bot] How much stamina does each food give, and what does it cost?
-- [bot] How much does the consumable chance rise after a miss?
 - [bot] Should a solo Brawler be stronger than a Brawler with one recruit, early in Act 1?
 - [bot] What does Starvation II do? Who do Tackle and Leech aim at? Who does Feed hit?
 - [bot] Are the vines' 25 stamina each part of the Flesheater's shared pool?
-- [bot] Each encounter's drop table: gold range, XP, gear pool.
+- [bot] Which encounters always drop gear, and which piece? Does each special fight have its own unique epic?
 - [bot] The Alchemist's bars, moves and passive.
 - [bot] Is Dominion III from 85 hours?
 - [bot] Does the damage-over-time merge rule apply any time, or only to stacks landing on the same turn?
@@ -36,13 +35,28 @@ From [Chat 3](#sources). The plan is on [Testing the mechanics](#test-framework)
 - [bot] Armada numbers: Rampart HP and the Priestess's Chlorophyll. Cow HP, and whether the Minotaur should be 90.
 - [bot] What do weapons do? What slots does each recruit have?
 
+## Events and recruits
+
+From [Chat 3](#sources), messages 61 and 62. [Events](#events)
+
+- [bot] A name for events. Not "quests", not "notices".
+- [bot] Exoskeleton: is X a cap on each physical hit? Does it scale with level for enemies too?
+- [bot] Nacreon's curse: does block absorb a hit before the floor of 8 applies, or does a fully blocked hit still deal 8?
+- [bot] Where do you end up after a slay event: at the fight's place, or back at a plaza? And does the trip to a nearby spot cost its usual travel time?
+- [bot] How many recruits can be in your party at once?
+- [bot] What level does a recruit join at? Does every recruit have two archetypes, like Randy?
+- [bot] Can the Zombie Guards distraction be done more than once an act?
+- [bot] Which two merchants sign the trade deal?
+- [bot] The Bovemist, Captain Cyanrot and the Cove of Chaos encounters.
+- [bot] How do you hold more than 4 consumables?
+
 ## Things we need to make
 
 - **The Act 1 recruit list.** About 12 units. For each: nation, damage type, moves, and whether you hire them or earn them.
 - **Prices, later.** Everything numeric waits in the [balancing scratchpad](#balancing).
 - **Encounters** for each farming spot, with habits and move patterns. The [Flower Fields](#flower-fields) has all 6. Next: the quest's special encounter.
 - **Feats** for the Swashbuckler and the Tactician, and the rest of the Berserker. [Feats and gear](#feats)
-- **Quests and recruits.** Kaif's next topics.
+- **Recruits.** The Zombie Kingdom's three rare recruits are on [Events](#events). Still needed: their moves, each region's epic recruit, and the other nations' recruits.
 - **About 10 pieces of Act 1 gear**, covering each kind: one unit, matching units, whole party, outside combat.
 
 ## Answered
@@ -53,6 +67,12 @@ From [Chat 3](#sources). The plan is on [Testing the mechanics](#test-framework)
 | Which platform? | PC first, phone later |
 | What do we design first? | Act 1 |
 | What do you do on your turn? | Pick from each unit's fixed moves. No cards |
+| How do drops work? | Gold always, times 1, 1.5 or 2 by difficulty. Consumable 50%, +10% per miss, resets on a drop. Specials drop a unique epic plus a roll. [Loop per run](#run-loop) |
+| How many consumables can you hold? | 4 at the start |
+| Is 8 gear an act a hard cap? | No, it's the normal top. Risky players can go past it |
+| What are quests called now? | Events, for now. A board per nation in each plaza: slay, recruit, misc |
+| Does each nation have a damage type? | Yes. Zombies physical, skeletons soul, desert magic. No Zombie Kingdom event sends you to the desert |
+| How long is a fight? | Always 3 hours, however hard |
 | How long should each kind of fight last? | Easy 3–4 turns, hard 4–6, special 5–10, boss 8–15 |
 | How do levels work? | Fibonacci XP. Each level gives feat draws. [Feats and gear](#feats) |
 | Does block stay? | No, it resets each enemy turn. Only Barricade keeps it |

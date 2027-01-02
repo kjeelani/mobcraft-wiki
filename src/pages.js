@@ -12,13 +12,14 @@ export const GROUPS = [
   {
     title: 'Gameplay',
     pages: [
-      ['run-loop', 'Loop per run', 'Map, time, quests, relics, levels and run length'],
+      ['run-loop', 'Loop per run', 'Map, time, events, drops, gear and run length'],
       ['pathing', 'Pathing', 'Where to go, what it costs, and Dominion'],
       ['fights', 'Fights', 'Turns, damage types, position and the Act 1 bosses'],
       ['outside-run', 'Loop outside a run', 'Unlocks, starts and what carries over'],
       ['classes', 'Classes', 'The Brawler and the Alchemist'],
       ['feats', 'Feats and gear', 'Levels, feat draws, Brawler cards and gear slots'],
       ['merchants', 'Merchants', 'Prices, Jockey and the blacksmith in Gravemarket'],
+      ['events', 'Events', 'The plaza board, and the Zombie Kingdom\'s nine events and recruits'],
       ['test-framework', 'Testing the mechanics', 'What to decide, in what order, before any numbers'],
       ['balancing', 'Balancing scratchpad', 'Raw numbers, parked for later'],
     ],

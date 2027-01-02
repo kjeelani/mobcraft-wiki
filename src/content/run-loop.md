@@ -88,6 +88,8 @@ The quester has 13 left: enough for one more quest, or one more fight.
 
 ## Quests, elites and bosses
 
+[kaif] **Updated in chat 3, messages 61 and 62:** quests are now called events, for now, and each board has a slay, a recruit and a misc slot. [Events](#events)
+
 - [kaif] One of three bosses per act, known from the first move. Lose to it and the run is over.
 - [kaif] Elites are slaying quests: go and kill a big creature.
 - [kaif] Each farming spot or quest has its own set enemy groups.
@@ -95,6 +97,19 @@ The quester has 13 left: enough for one more quest, or one more fight.
 - [kaif] Elites come from quests, with a few exceptions.
 
 ## Drops and food
+
+[kaif] **Updated in chat 3, message 61.** This replaces the rolls below for gold, consumables and gear.
+
+- [kaif] **Gold is guaranteed:** a roll between the area's low and high, times 1 for an easy fight, 1.5 for hard and 2 for special.
+- [kaif] **An act is balanced around 2–6 easy fights, 1–3 hard and 1–3 special.** Specials are about 1.5 times as hard as hard fights. Travelling and doing more events means fewer, more varied fights, probably near the low end.
+- [kaif] **Consumables:** a 50% chance per encounter, rising 10% after every miss. If one drops, it's common 45%, rare 35%, epic 20%.
+- [kaif] You can hold up to 4 consumables at the start, one more than Slay the Spire. You're expected to lean on them more, to get through early fights without recruits and to take on special fights (message 62).
+- [kaif] **Some encounters always drop gear.** It's either a set piece, or a roll from the general gear pool by tier, depending on the encounter.
+- [kaif] **Special fights always drop a unique epic piece,** plus a gear roll like the consumable roll, 45/35/20.
+- [kaif] How gold splits between fights and events will come from experimenting (message 62).
+- [bot] For scale: a middling act of 4 easy, 2 hard and 2 special fights is worth 11 easy fights. If fights gave about 500 of the 800, an easy fight would pay about 45.
+
+**The earlier version:**
 
 [kaif] Every encounter has a drop table, a bit like Slay the Spire's. It rolls in this order:
 
@@ -107,7 +122,8 @@ The quester has 13 left: enough for one more quest, or one more fight.
 - [kaif] Some enemies drop rations, as well as gold.
 - [kaif] **Food items differ**: each gives its own amount of stamina, plus its own effects.
 - [kaif] The general merchant at every plaza sells food, a little different in each region.
-- [bot] The consumable chance works like Slay the Spire's potion chance. We still need how much it rises after a miss, and whether it resets after a hit.
+- [bot] The consumable chance works like Slay the Spire's potion chance.
+- [kaif] It resets to 50% after a drop (message 62).
 
 ## Gear
 
