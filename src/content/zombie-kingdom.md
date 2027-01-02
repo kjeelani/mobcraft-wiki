@@ -1,6 +1,6 @@
 # The Zombie Kingdom
 
-Fifth version. Reframed around Act 1's question from Kaif's message 26. Built with [Kaif's own method](#story-method).
+Fifth version. Reframed around Act 1's question from Kaif's message 26. Built with [Kaif's own method](#story-method). The boss fight is on [King Strongarm](#strongarm).
 
 ## The question
 

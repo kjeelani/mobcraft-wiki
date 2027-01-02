@@ -38,6 +38,7 @@ export const GROUPS = [
     title: 'Act 1',
     pages: [
       ['zombie-kingdom', 'Zombie Kingdom', 'King Strongarm, the wall, and the crown'],
+      ['strongarm', 'King Strongarm', 'The boss fight: kit, guards, cycle and Dominion'],
       ['flower-fields', 'Flower Fields', 'The first farming spot, with all six encounters'],
       ['skeleton-republic', 'Skeleton Republic', 'Soulmass, and why they fear you'],
       ['desert', 'Desert Tribes', 'The Templar, geomancy and willing souls'],

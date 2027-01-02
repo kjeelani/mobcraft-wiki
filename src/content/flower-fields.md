@@ -46,7 +46,7 @@ A farming spot in the [Zombie Kingdom](#zombie-kingdom), and the first one desig
 | Passive | Who has it | Does |
 |---|---|---|
 | **Starvation I** | [kaif] Every zombie | Every physical hit it lands takes 3 stamina from the target, each hit of a multi-hit counted. Killing it with a physical blow does the same to whoever struck it |
-| **Starvation II** | [kaif] Stronger zombies, like the Brute | [bot] Presumably 6 stamina. Not confirmed |
+| **Starvation II** | [kaif] Stronger zombies, like the Brute | [kaif] 6 stamina (message 71). King Strongarm has Starvation III |
 | **Chlorophyll** | [kaif] Every plant | Heals 4 × its level every turn. Was 2 a turn (message 50) |
 | **Thorns** | [kaif] Some plants | Each physical hit it takes deals that many damage back to the attacker. Block absorbs it, like Slay the Spire |
 | **Toughness** | [kaif] Golems | 10% physical resistance per level |

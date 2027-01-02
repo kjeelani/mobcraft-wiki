@@ -35,7 +35,7 @@ From [Chat 3](#sources). The plan is on [Testing the mechanics](#test-framework)
 
 ## MVP
 
-The open tickets for a playable Act 1 are on [MVP tickets](#mvp): what Kaif designs next (King Strongarm first), five short questions, and what Claude is making.
+The open tickets for a playable Act 1 are on [MVP tickets](#mvp): what Kaif designs next (the recruits, now that [King Strongarm](#strongarm) is done), five short questions, and what Claude is making.
 
 ## Things we need to make
 

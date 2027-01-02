@@ -36,6 +36,13 @@ This chat picks up Kaif's proposal at the end of [Chat 2](#sources), message 26:
 - Started two side sessions while Kaif designs King Strongarm: a UI layout and visual-cue spec, and a technical plan and build order.
 - Logged messages 63 to 67. Wrote [MVP tickets](#mvp), and updated [Notices](#events), [Loop per run](#run-loop), [Pathing](#pathing), [Fights](#fights), [Feats and gear](#feats), [Flower Fields](#flower-fields) and [Open questions](#questions).
 
+**What Claude did, messages 68 to 71**
+
+- Pushed the wiki (message 68). Relayed the side sessions' results: the UI layout and visual-cue spec artifact, and the technical plan with its build tickets.
+- Reviewed King Strongarm and the guards: praised the cycle, the Judgement targeting and the mana schedule, and raised the Barricade and guard-wall problems and the distraction fight's difficulty. Kaif kept the burst window, gave only the king Barricade, and cut guards to 35 HP.
+- Suggested a bleed amount for the elite guard.
+- Logged messages 68 to 71. Wrote [King Strongarm](#strongarm), and updated [Notices](#events), [Flower Fields](#flower-fields), [Pathing](#pathing), [MVP tickets](#mvp) and [Open questions](#questions).
+
 ## Message 27
 
 wdym by test 1
@@ -554,3 +561,96 @@ oh lets do 3 rares then to get it to 32 instead of 2 rares.
 30) Wait we nerfed the priestess Chrolorphyll to III and ramparts to 50 remember? and we made minotaur at 90 yes i agreed with your suggesitons
 
 while i design strongarm feel free to delegate everything you can do to another session
+
+## Message 68
+
+Push it
+
+## Message 69
+
+ok for King Strongarm, heres some starting information and you can help push or clarify design
+
+350 HP, 500 soul (basically unkillable for soul attacks), 200 stamina, 100 mana. weilds two sacred weapon gear called the Strongarm Sword and Strongarm Shield (this is mostly to give you aesthetics) as well as a crown gear. He wears iron armour so he has 30% physical resistance, he has his zombie trait which on hits remove stamina, his shield gives him bulwark III (for context the bulwark move the Brawler gets is comparable to the attribute Bulwark I) which gives him 21 block a turn. His sword gives him Dominance II trait which makes every time Strongarm deals more than 15 unblocked damage, gain 5% permanent physical damage. He also has another gear (need a good in-theme name) that makes any bleed ticks that is supposed to reduce stamina actually do the opposite and gain stamina. poison and burn are still effective. He also has 4 consumables, two greater strength potion (+5 strength) and 2 greater mana potions (100 mana).
+
+Now for the zombie guards. They also have iron armour, with spears. these are the same type of enemy you fight for the distraction (3 of them). Each zombie guard has 50 HP and 30% physical resistance. Their moveset is basically the same as brawler base kit except for in the encoutner for the noticeboard the middle one is an elite spear guardian that has platinum armour (40% physical resistance, one of the highest in the game), a weapon gear that makes every attack he land deal bleed (amount we can adjust later), and the big thing is that he gets two actions instead of one. The final difference between your base kit and these guys is that they also have one extra move (enemies can have more than 4 moves, ys they are cheating its fine though) called sharpen which gives them 2 strength
+
+Ok this should give you all the context you need. King Strongarm also has 3 actions per fight.
+
+The Zombie King takes up a 2x3 area at the frotn, the backline is empty
+Turn 1
+1) Massive Sweep, 2x3 (i.e hits your A1-2,B1-2,C1-2, doesnt hit your backmost troops) range that deals 20 base damage (again help me tune just giving you some ranges). 20 stamina
+2) Defend (gain 20 block), 10 stamina
+3) Summon: summons a regular Spearman in the middle. Spearmen in the back will always sharpen for 2 strength. sharpen takes no stamina. summon takes no stamina
+
+Turn 2
+1) Summon
+2) Summon (now the backline has 3 spear guardians)
+3) Reposition (zombie king jumps behind the the three spearmen) (20 stamina)
+
+Turn 3
+1) Full Fortification (50 stamina) (gives all troops barricade which makes block last across turns and 30 block)
+2) Battle Cry (i forgot what this does for the brawler or if we even wrote anything for it, but illt ryt o keep this close) gives all troops 10% stack of dominance and + 2 strength (25 stamina)
+3) Divine Judgement. a move that locks in 3 actions (carries over to the next turn). first action (whcih is the last aciton of this turn), imbues the sword with magic and raises it in the air (this move takes 25 stamina and 66 mana). This attack targets the enemy with the most HP. in between turns this target can change. The attack deals 32 base magic damage, follwoed by 32 base physical damage on the location 1x1 grid where the highest health unit stands. Additionally leaves a permanent burning spot that applies 3B(2,2) at the end of each turn for any enemy that stands there at the start of turn 
+
+Turn 4
+1) Further imbues and charges the sword. it glows blue with a magic light
+2) Actually sends the magic projection of the sword, then the physical sword strikes as well
+-> Drinks Mana Potion if exists
+-> Drinks Strenght Potion if exists
+3) Repent -> Lose 10% dominance, gain 150 stamina
+
+the guards if still alive operate similarly to the fight when distracting the king (the noticeboard event).
+
+Turn 5
+1) [If Guards Alive] Reposition [If Not] Defend
+2) Massive Sweep
+3) Summon
+
+And the cycle continues. If the King does not have enough mana due to mana drain  from the player i.e burn but ha spotions, he will drink it early. If he has no potions, instead of this move, he switches his playstyle when in the back for those turns to simply defend all 3 turns. 
+
+any questions. is the fight interesting. are there any flaws you can see, any numbers to tweak any open questions. let discuss
+
+## Message 70
+
+I like Coagulent seal
+
+no the idea is that you can burst in the first couple of turns as a viable strategy, before barricade comes on, and that is the defensive scaling power that comes with it. if we have to tune, i would tune the zombie king's max HP
+
+Alright if you think Fortification is too strong, we can give 30 block to all troops but only the king gets barricade
+
+You are forgetting, or perhaps i have to show you, that things like going into the swashbuckler archetyhpe, (later once we design) magic enemies from the desert region that also have range, and Nacreon all have ranged abilities AND can stay clear of massive sweep. King Strongarm is VERY good at clearing a frontline, but doesnt stop backline from scaling if you look at both the guards and the king's move. so yes it seems like a lot, but it's atest of how well you can
+A) hold your frontline
+B) Not let your player die
+C) One of three strategies, burst and render some DoT in a way that can cripple the mana or stamina of the zombie king's cycle OR come with good magic and AOE to clear the guards and make way for melee attackers to damage the king
+D) The burning spot is a death clock, and i will show you gear and tactician cards that allow for repositioning. repositioning will be an important part of the game, especially in later acts, i want to ease into it in Act 1 and have each boss punish bad or static positioning ( i have ideas for other two but for now keep this)
+E) yes, i know that because the tools from the desert dont exist, the zombie king will and SHOULD feel very hard, but not absolutely impossible where out of 10 runs the boss is always at at least half HP
+F) Lets nerf the guards to 35 HP except the elite guard. this also nerfs king strongarm a bit but you seem to feel like we need it?
+
+for your questions
+1) yes and yes
+2) yes
+3) yes flat 10 points, only from battle cry which we can call Strong Together
+4) do you have information on the doc on what we decided as the "species" atrtibute for zombies like Clorphyll is for plants. usually species attributes are meant to be smaller buffs that are innate to the species
+5) current HP. Block works on any non-soul attack. 2x2 unit attacks the top-right most (or from the enemy's perspective top left most) cell for the burn. for ties it will do it by max HP, then random.
+6) yes drinking is free just like consumables that are not food are for us
+7) The crown is a relic that on every repetence strongarm gains 50 more stamina but loses 10 HP (almost a punishment). so sorry, repetneece usually wouldve given him 100 but it gives him 150, but he also loses 10 HP
+8) Concentrate only when they have no stamina left, other wise cycle between defend bash and thrust (80 stamina each) starting at a random part of the cycle
+9) yes 
+
+any other questions and if not let me know whats next to review or takcle
+
+## Message 71
+
+1) Starvation II is 6 yes. Guards have Starvation I, and Strongarm has Starvation III.
+2) yes
+3) you can come up with something and note bot
+4) yes
+5) yes
+6) yes melee reaches him
+
+i will now review the UI spec, in the meanwhile please commit and publish these changes about strongarm. once i give my opinions i can start with the recruits. for the recruits, be very clear on what is needed: what i think the feedback loop should be is
+
+1) [Me] give you base kit and abilities + general archetypes and some examples of cards from teh archetypes
+2) [You] Give DOUBLE the amount of needed cards for each tier. I can select the top 50% of those cards within the (archetype, rariy) key to stick with
+
+does that sound good

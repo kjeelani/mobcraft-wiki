@@ -35,7 +35,7 @@ What we need to settle before building a playable Act 1 in JavaScript. From [Cha
 
 | # | Ticket | Notes |
 |---|---|---|
-| 1 | **King Strongarm** | His kit and fight, plus the three Dominion debuffs. In progress |
+| 1 | **King Strongarm** | Done: [King Strongarm](#strongarm). Max HP waits for simulation |
 | 2 | **The three recruits** | Randy, Jack Sow, Nacreon: HP, bars, size, resistances, passive, 4 moves, gear slots, 2–3 archetypes with cards |
 | 3 | **The 32 hero feats** | 5 class-agnostic, then 3 common, 3 rare, 2 epic and 1 legendary per archetype. 8 exist |
 | 4 | **The Cove of Chaos** | 4 easy and 2 hard fights, including Nacreon's. The Exoskeleton cap. Which enemies flee |
@@ -44,6 +44,13 @@ What we need to settle before building a playable Act 1 in JavaScript. From [Cha
 | 7 | **Consumables** | Pool size and some designs per rarity, including food stamina |
 | 8 | **Drop rates** | For each encounter |
 | 9 | **Undefined statuses** | Frostbite, Starvation II |
+
+## How we design recruits
+
+[kaif] Agreed loop (message 71):
+
+1. [kaif] Kaif gives each recruit's base kit and abilities, its archetypes, and a few example cards per archetype.
+2. [kaif] Claude drafts **twice** the cards needed for each archetype and rarity. Kaif keeps the best half of each.
 
 ## Kaif to answer
 
@@ -59,8 +66,8 @@ What we need to settle before building a playable Act 1 in JavaScript. From [Cha
 
 | # | Ticket | Status |
 |---|---|---|
-| 15 | **UI layout and visual-cue spec**, as a wireframe for Kaif to react to | Side session running |
-| 16 | **Technical plan and build order**, including a look at Samarth's repo | Side session running |
+| 15 | **UI layout and visual-cue spec**, as a wireframe for Kaif to react to | Made. Kaif is reviewing its 13 cue choices |
+| 16 | **Technical plan and build order**, including a look at Samarth's repo | Made. Waiting on 4 decisions and 6 assumed rules |
 | 17 | Placeholders: title screen, story text, win and lose screens, all marked as not being tested | After 16 |
 | 18 | Blacksmith stock: one standard armour and one Zombie Kingdom armour, rolled each run | [bot] Suggested |
 

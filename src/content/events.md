@@ -124,6 +124,7 @@ What the board in each plaza offers, starting with the [Zombie Kingdom](#zombie-
 | **The trade deal** | [kaif] Get signatures from the Skeleton Republic's and the Desert Tribes' general merchants, travelling plaza to plaza and back to Jockey | [kaif] 300 gold |
 
 - [kaif] **Once per act only** (message 65).
+- [kaif] **Three zombie guards, with an elite spear guardian in the middle.** Full stats on [King Strongarm](#strongarm).
 - [kaif] The guards are on the hard end of easy, like one of the 4 XP fights in the Flower Fields, but give 3 XP.
 - [kaif] The trade deal's lore still needs tightening.
 - [bot] The distraction gives +9 hours once you subtract the fight's 3.
