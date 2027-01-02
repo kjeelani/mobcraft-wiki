@@ -1,36 +1,37 @@
-# Events
+# Notices
 
-What the board in each plaza offers, starting with the [Zombie Kingdom](#zombie-kingdom). From [Chat 3](#sources), messages 61 and 62.
+What the board in each plaza offers, starting with the [Zombie Kingdom](#zombie-kingdom). From [Chat 3](#sources), messages 61 to 67.
 
-[kaif] **"Events" is a working name.** Not every one is a quest. [kaif] It shouldn't be "notices": fights and notices doesn't sound cool.
+[kaif] **They're called notices** (message 65). Not every one is a quest. The working name was "events".
 
-## What events are for
+## What notices are for
 
-- [kaif] **Fights are everywhere, and they're the main source of XP.** Events are where you build your bonuses and scaling.
-- [kaif] Events give scaling gear, recruits, and help with pathing and the wider run.
+- [kaif] **Fights are everywhere, and they're the main source of XP.** Notices are where you build your bonuses and scaling.
+- [kaif] Notices give scaling gear, recruits, and help with pathing and the wider run.
 - [kaif] They help you prepare for hard fights. Some are win-mores, if you've been taking risks.
 
 ## The board
 
 - [kaif] **Each plaza has a board for each nation.** Its three slots are always, top to bottom: **slay**, **recruit** and **misc**.
 - [kaif] The kinds don't need names the player sees.
-- [kaif] **Each nation has 3 events per kind,** 9 in all.
-- [kaif] **At least one misc event in each pool helps with pathing,** usually meta help.
-- [kaif] **A finished slot says "Come back in X hours",** with X rolled from 6 to 9. Then the next event in that kind appears.
-- [kaif] Waiting for the next event should take about as long as travelling to another nation's plaza.
-- [kaif] Three slay events in one act is possible but dangerous. It gives about 6 gear outright and enough gold to buy 3 or 4 more.
-- [kaif] **5 to 8 gear per act is the normal range, not a hard cap** (message 62). Taking every slay event can go past it, as a reward for the risk.
+- [kaif] **Each nation has 3 notices per kind,** 9 in all.
+- [kaif] **Which notice comes next is random,** but each row only ever holds its own kind. Once all 3 of a row are done, that row stays empty (message 66).
+- [kaif] **At least one misc notice in each pool helps with pathing,** usually meta help.
+- [kaif] **A finished slot says "Come back in X hours",** with X rolled from 6 to 9. Then the next notice of that kind appears.
+- [kaif] Waiting for the next notice should take about as long as travelling to another nation's plaza.
+- [kaif] Three slay notices in one act is possible but dangerous. It gives about 6 gear outright and enough gold to buy 3 or 4 more.
+- [kaif] **5 to 8 gear per act is the normal range, not a hard cap** (message 62). Taking every slay notice can go past it, as a reward for the risk.
 
-## Slay events
+## Slay notices
 
-- [kaif] **Accepting one takes you straight to the fight.** No backing out, and the trip costs time.
+- [kaif] **Accepting one takes you straight to the fight.** No backing out, and the trip costs its normal travel time. Afterwards you're at the fight's location (message 65).
 - [kaif] Every fight takes the same time, however hard: 3 hours. Taking on harder fights doesn't cost extra time. Travel and rest do, which rewards skilful play.
-- [kaif] **The third slay event in every plaza points to another nation.** It's a longer trip, so it pays up front: consumables, XP or gear, depending on the event.
+- [kaif] **The third slay notice in every plaza points to another nation.** It's a longer trip, so it pays up front: consumables, XP or gear, depending on the notice.
 
 ## Each nation's theme
 
 - [kaif] **Each nation gives buffs and challenges of one damage type:** the Zombie Kingdom physical, the Skeleton Republic soul, the Desert Tribes magic.
-- [kaif] **No Zombie Kingdom event sends you to the desert, on purpose.** To get good magic attackers, you have to go out of your way.
+- [kaif] **No Zombie Kingdom notice sends you to the desert, on purpose.** To get good magic attackers, you have to go out of your way.
 
 ## Zombie Kingdom: slay
 
@@ -38,7 +39,7 @@ What the board in each plaza offers, starting with the [Zombie Kingdom](#zombie-
 
 - [kaif] **[The Flower Fields](#flower-fields):** thorns, physical resistance and swarms.
 - [kaif] **The Cove of Chaos**, around the lake: dangerous aquatic creatures, and mercenaries out to steal your gold.
-  - [kaif] The aquatic creatures have **Exoskeleton**, which lets them take up to X physical damage. Multi-hit physical attacks are one answer.
+  - [kaif] The aquatic creatures have **Exoskeleton**, which caps each physical hit at X (message 65). Multi-hit physical attacks are one answer.
   - [kaif] Magic works better here than in the Flower Fields, and **damage over time best of all.** DoT counters exoskeletons generally.
   - [kaif] Few Cove fights can be solved with soul.
 
@@ -46,7 +47,7 @@ What the board in each plaza offers, starting with the [Zombie Kingdom](#zombie-
 
 **Captain Cyanrot.** [kaif] Two waves of enemies, then the captain: a very easy fight, an easy fight and a hard fight back to back. Together that makes a special-tier fight.
 
-**The sorcerer in the Skeleton Republic** (the cross-nation event). [kaif] Go to the Skeleton Republic and slay a sorcerer who has been hypnotising and controlling innocent zombie civilians. Up front you get two common trinkets:
+**The sorcerer in the Skeleton Republic** (the cross-nation notice). [kaif] Go to the Skeleton Republic and slay a sorcerer who has been hypnotising and controlling innocent zombie civilians. Up front you get two common trinkets:
 
 | Trinket | Effect |
 |---|---|
@@ -62,7 +63,7 @@ What the board in each plaza offers, starting with the [Zombie Kingdom](#zombie-
 
 ### Scourer Randy
 
-[kaif] A mercenary. He joins at once, with no time cost, which is rare: most recruit events take in-game time.
+[kaif] A mercenary. He joins at once, with no time cost, which is rare: most recruit notices take in-game time.
 
 - [kaif] **Costs 100 gold up front, and takes 20% of all gold earned from fights.** Very strong early, expensive later.
 - [kaif] Worth taking to power through early and special fights for gear, then discharging near the end of Act 1.
@@ -99,6 +100,7 @@ What the board in each plaza offers, starting with the [Zombie Kingdom](#zombie-
 
 - [kaif] Every hit deals at least his exoskeleton value. It starts at 8, and he starts with 30 max HP, so Nacreon always takes at least 8.
 - [kaif] **It affects his whole party,** and all damage, not just attacks (message 62). Multi-hit attacks are very scary while it lasts.
+- [kaif] **The floor applies before block** (message 65). With 11 block against a 3 × 3 attack, it hits 8 × 3 and breaks the block.
 - [bot] So every DoT tick on any of your troops is at least 8 too.
 
 **Getting him.**
@@ -111,23 +113,23 @@ What the board in each plaza offers, starting with the [Zombie Kingdom](#zombie-
 3. [kaif] Then go to the Skeleton Republic's plaza. An NPC there removes the curse for 50 gold plus that gear.
 4. [kaif] **Or keep the curse.** In Act 2 the witches' plaza removes it for free, without the gear, because they're more advanced.
 
-- [bot] This route and the sorcerer event both end in the Skeleton Republic, so one trip can do both.
+- [bot] This route and the sorcerer notice both end in the Skeleton Republic, so one trip can do both.
 
 ## Zombie Kingdom: misc
 
 | Event | What you do | Reward |
 |---|---|---|
-| **Zombie Horse Horn** | [kaif] Buy it, 200 gold | [kaif] Wearable gear. If anyone wears it, travel to and from plazas costs 50% less time. Great for later acts and certain events |
+| **Zombie Horse Horn** | [kaif] Buy it, 200 gold | [kaif] Wearable gear. If anyone wears it, travel to and from plazas costs 50% less time. Great for later acts and certain notices |
 | **Distract the king** | [kaif] Fight the Zombie Guards at a construction site near the palace. 3 hours, like any fight | [kaif] **12 extra hours before Dominion** (raised from 9 in message 62) and 3 XP. No drops |
-| **The trade deal** | [kaif] Get signatures from the other two merchants, travelling plaza to plaza and back to Jockey | [kaif] 300 gold |
+| **The trade deal** | [kaif] Get signatures from the Skeleton Republic's and the Desert Tribes' general merchants, travelling plaza to plaza and back to Jockey | [kaif] 300 gold |
 
+- [kaif] **Once per act only** (message 65).
 - [kaif] The guards are on the hard end of easy, like one of the 4 XP fights in the Flower Fields, but give 3 XP.
 - [kaif] The trade deal's lore still needs tightening.
 - [bot] The distraction gives +9 hours once you subtract the fight's 3.
+- [bot] **Clash:** the trade deal sends you to the desert's merchant, but no Zombie Kingdom notice is meant to send you to the desert. Keep it as the exception, or change who signs?
 
 ## [bot] Still open
 
-- [bot] A name for events.
-- [bot] The Bovemist's and Captain Cyanrot's kits. The Cove of Chaos encounters, and what Exoskeleton's X is.
-- [bot] Can the distraction be done more than once an act?
+- [bot] The Bovemist's and Captain Cyanrot's kits. The Cove of Chaos encounters, the value of Exoskeleton's cap, and which Cove enemies flee.
 - [bot] The other nations' boards.

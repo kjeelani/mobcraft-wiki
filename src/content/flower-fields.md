@@ -153,7 +153,7 @@ A farming spot in the [Zombie Kingdom](#zombie-kingdom), and the first one desig
 
 | | Cow (×3) | Minotaur |
 |---|---|---|
-| HP | [kaif] 40. [bot] Balance still open | [kaif] 50 |
+| HP | [kaif] 40 | [kaif] 90 (message 67). Was 50 |
 | Passives | [kaif] Serenity III, Leathery Toughness, Feast II | [kaif] Serenity I, Bovine Rage |
 | Gear | | [kaif] Chainmail, 20% physical resistance |
 
@@ -213,8 +213,8 @@ A farming spot in the [Zombie Kingdom](#zombie-kingdom), and the first one desig
 
 | | Rosy Rampart | Sunflower Sorcerer | Allium Aegis | Peony Priestess |
 |---|---|---|---|---|
-| HP | [kaif] 60 | [kaif] 25 | [kaif] 40 | [kaif] 15 |
-| Chlorophyll | [kaif] III | [kaif] I | [kaif] I | [kaif] V |
+| HP | [kaif] 50 (message 67). Was 60 | [kaif] 25 | [kaif] 40 | [kaif] 15 |
+| Chlorophyll | [kaif] III | [kaif] I | [kaif] I | [kaif] III (message 67). Was V |
 | Resource | [kaif] 40 stamina | [kaif] 50 mana | | |
 | Other | [kaif] Thorns 2. No resistances | | [kaif] 25% magic resistance | [kaif] Random cycle start |
 
@@ -249,9 +249,7 @@ A farming spot in the [Zombie Kingdom](#zombie-kingdom), and the first one desig
 ## [bot] Still open
 
 - [kaif] One plant enemy stays without armour and gets +20% HP instead (message 42). [bot] Which one? Probably the Flesheater.
-- [bot] Cow HP. Should the Minotaur be 90? In testing, 50 dies too fast to matter.
 - [bot] Does Sunlight Beam's +25% magic stay in?
-- [bot] Armada numbers: Rampart HP and the Priestess's Chlorophyll.
 - [bot] Who do Tackle and Leech aim at? Straight ahead?
 - [bot] Are the vines' 25 stamina each part of the shared pool, or separate?
 - [bot] Who does Feed hit?

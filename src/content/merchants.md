@@ -9,7 +9,7 @@ Who sells what, starting with Gravemarket in the [Zombie Kingdom](#zombie-kingdo
 - [kaif] **What's on offer is fixed for the whole run.**
 - [kaif] Bought consumables restock after 6 hours. Gear never restocks.
 - [kaif] **One piece of gear and one consumable are always 33% off,** rounded down.
-- [kaif] A merchant also sells anything an event needs you to buy.
+- [kaif] A merchant also sells anything a notice needs you to buy.
 
 | | Common | Rare | Epic |
 |---|---|---|---|
@@ -18,8 +18,8 @@ Who sells what, starting with Gravemarket in the [Zombie Kingdom](#zombie-kingdo
 
 ## Gold across an act
 
-- [kaif] **5 to 8 pieces of gear per act:** 2–4 from [events](#events), 3–4 bought. Plus at least a couple of consumables.
-- [kaif] 8 is the normal top, not a hard cap. Taking every slay event can go past it (message 62).
+- [kaif] **5 to 8 pieces of gear per act:** 2–4 from [notices](#events), 3–4 bought. Plus at least a couple of consumables.
+- [kaif] 8 is the normal top, not a hard cap. Taking every slay notice can go past it (message 62).
 - [kaif] A good run visits at least two plazas, to widen the choice.
 - [kaif] Blacksmith armour counts as one more gear shop.
 - [kaif] Earlier figure: 450–600 gold per run from fights and quests, without gold boosts (message 56).
@@ -64,9 +64,9 @@ Who sells what, starting with Gravemarket in the [Zombie Kingdom](#zombie-kingdo
 
 - [bot] Serenity II heals 15 on any turn you deal no damage. That's a lot for a Tactician who never attacks.
 
-## Events at the plaza
+## Notices at the plaza
 
-- [kaif] **Zombie Horse Horn:** a misc event. 200 gold for gear that halves travel time to and from plazas. [Events](#events)
+- [kaif] **Zombie Horse Horn:** a misc notice. 200 gold for gear that halves travel time to and from plazas. [Notices](#events)
 - [kaif] **The trade deal:** get the other two merchants to sign, then come back to Jockey for 300 gold.
 
 ## [bot] Still open

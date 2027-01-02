@@ -29,26 +29,13 @@ From [Chat 3](#sources). The plan is on [Testing the mechanics](#test-framework)
 - [bot] Are the vines' 25 stamina each part of the Flesheater's shared pool?
 - [bot] Which encounters always drop gear, and which piece? Does each special fight have its own unique epic?
 - [bot] The Alchemist's bars, moves and passive.
-- [bot] Is Dominion III from 85 hours?
 - [bot] Does the damage-over-time merge rule apply any time, or only to stacks landing on the same turn?
 - [bot] Which plant enemy got +20% HP instead of armour (message 42)?
-- [bot] Armada numbers: Rampart HP and the Priestess's Chlorophyll. Cow HP, and whether the Minotaur should be 90.
-- [bot] What do weapons do? What slots does each recruit have?
+- [bot] What slots does each recruit have?
 
-## Events and recruits
+## MVP
 
-From [Chat 3](#sources), messages 61 and 62. [Events](#events)
-
-- [bot] A name for events. Not "quests", not "notices".
-- [bot] Exoskeleton: is X a cap on each physical hit? Does it scale with level for enemies too?
-- [bot] Nacreon's curse: does block absorb a hit before the floor of 8 applies, or does a fully blocked hit still deal 8?
-- [bot] Where do you end up after a slay event: at the fight's place, or back at a plaza? And does the trip to a nearby spot cost its usual travel time?
-- [bot] How many recruits can be in your party at once?
-- [bot] What level does a recruit join at? Does every recruit have two archetypes, like Randy?
-- [bot] Can the Zombie Guards distraction be done more than once an act?
-- [bot] Which two merchants sign the trade deal?
-- [bot] The Bovemist, Captain Cyanrot and the Cove of Chaos encounters.
-- [bot] How do you hold more than 4 consumables?
+The open tickets for a playable Act 1 are on [MVP tickets](#mvp): what Kaif designs next (King Strongarm first), five short questions, and what Claude is making.
 
 ## Things we need to make
 
@@ -56,7 +43,7 @@ From [Chat 3](#sources), messages 61 and 62. [Events](#events)
 - **Prices, later.** Everything numeric waits in the [balancing scratchpad](#balancing).
 - **Encounters** for each farming spot, with habits and move patterns. The [Flower Fields](#flower-fields) has all 6. Next: the quest's special encounter.
 - **Feats** for the Swashbuckler and the Tactician, and the rest of the Berserker. [Feats and gear](#feats)
-- **Recruits.** The Zombie Kingdom's three rare recruits are on [Events](#events). Still needed: their moves, each region's epic recruit, and the other nations' recruits.
+- **Recruits.** The Zombie Kingdom's three rare recruits are on [Notices](#events). Still needed: their moves, each region's epic recruit, and the other nations' recruits.
 - **About 10 pieces of Act 1 gear**, covering each kind: one unit, matching units, whole party, outside combat.
 
 ## Answered
@@ -70,7 +57,16 @@ From [Chat 3](#sources), messages 61 and 62. [Events](#events)
 | How do drops work? | Gold always, times 1, 1.5 or 2 by difficulty. Consumable 50%, +10% per miss, resets on a drop. Specials drop a unique epic plus a roll. [Loop per run](#run-loop) |
 | How many consumables can you hold? | 4 at the start |
 | Is 8 gear an act a hard cap? | No, it's the normal top. Risky players can go past it |
-| What are quests called now? | Events, for now. A board per nation in each plaza: slay, recruit, misc |
+| What are quests called now? | Notices. A board per nation in each plaza: slay, recruit, misc. Random order, one kind per row |
+| What does Dominion do? | Debuffs you and your troops until the act ends, never buffs the boss. III runs 85–108, then you're forced to fight |
+| What does rest do? | All stamina, 33% HP, +10 max mana for good. Not soul. 8-hour cooldown |
+| What are mana and soul? | Mana is magic's stamina and refills every fight. Soul is a grey bar under HP: unblockable, not healed by rest, carries over |
+| How big is a party? | As many as fit on the 3×3 grid, up to 9 |
+| What level do recruits join at? | 1, with some exceptions. Each has 2–3 archetypes |
+| How does Exoskeleton work? | It caps each physical hit. Under Nacreon's curse it's a floor instead, applied before block |
+| What does a weapon do? | It's another slot for stronger gear, like armour |
+| Can you skip or reroll a feat draw? | No. Some gear adds choice |
+| Gold per fight? | 30–40 in the Flower Fields, 40–55 in the Cove, before the difficulty multiplier |
 | Does each nation have a damage type? | Yes. Zombies physical, skeletons soul, desert magic. No Zombie Kingdom event sends you to the desert |
 | How long is a fight? | Always 3 hours, however hard |
 | How long should each kind of fight last? | Easy 3–4 turns, hard 4–6, special 5–10, boss 8–15 |

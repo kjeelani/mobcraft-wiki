@@ -59,6 +59,10 @@ How troops level up, and what they can carry. From [Chat 3](#sources), messages 
 
 - [kaif] About half a troop's pool by max level, counting class-agnostic cards. Recruits 28–36 cards, hero classes 56–72.
 - [kaif] **The Brawler:** 10 class-agnostic cards (4 common, 3 rare, 2 epic, 1 legendary), and 19 per archetype (7 common, 6 rare, 5 epic, 1 legendary). 67 in all (message 57).
+- [kaif] **For the MVP, half that:** 5 class-agnostic cards, and 3 common, 3 rare, 2 epic and 1 legendary per archetype. 32 in all (messages 66 and 67).
+- [kaif] The full pools work with the full draw table because recruits stop at level 6 with about half a hero's pool. [bot] With the MVP's halved pools, a recruit would get nearly every card by level 6, so the MVP needs fewer recruit draws. Suggestion: one draw per level, as a placeholder.
+- [kaif] **Every recruit joins at level 1,** with some exceptions, and has 2–3 archetypes.
+- [kaif] **No skipping and no rerolling** a draw. Some gear can add more choice.
 - [kaif] **Commons are generic** and mix well across archetypes. Higher rarities tie more tightly to what their archetype wants. Class-agnostic epics and legendaries are alternative powerhouses that still let you mix archetypes.
 
 ## Brawler cards so far
@@ -111,11 +115,12 @@ How troops level up, and what they can carry. From [Chat 3](#sources), messages 
 - [kaif] Slots, not weight.
 - [kaif] Gear can be moved between troops. Enemies wear gear too.
 - [kaif] A summon counts as a recruit, so it breaks solo (message 57).
-- [kaif] Sources: merchants (the general merchant and the class merchant), quests, and some hard fights. Fight gear is weaker. [Merchants](#merchants)
+- [kaif] **The weapon slot** is another slot for stronger gear, like armour (message 66).
+- [kaif] Some gear and feats raise the 4-consumable limit.
+- [kaif] Sources: merchants (the general merchant and the class merchant), notices, and some hard fights. Fight gear is weaker. [Merchants](#merchants)
 - [kaif] **5 to 8 pieces of gear per act:** 2–4 from quests and 3–4 bought.
 - [bot] Some gear works for the whole party (Golden Egg). It still sits in one troop's slot.
 
 ## [bot] Still open
 
-- [bot] What do weapons do?
 - [bot] Recruit slot layouts.

@@ -68,6 +68,15 @@ Fights have [their own page](#fights): turns, damage types, position and the Act
 - [kaif] **Quests are the bigger bet.** They're where recruits and strong gear come from.
 - [kaif] Example costs: 2 hours from the plaza to the Flower Fields, 3 per encounter, 3 for a rest. [Balancing scratchpad](#balancing)
 
+**Updated in chat 3, messages 66 and 67:**
+
+- [kaif] **Rest** restores all stamina and 33% of every troop's HP, and permanently adds 10 max mana to every unit with a mana bar. It doesn't restore soul.
+- [kaif] You can rest at any nation's plaza, with an 8-hour cooldown, to be tuned. [bot] Suggested: one cooldown across all plazas, because with the Horse Horn a per-plaza cooldown lets you rest twice as often by hopping between plazas.
+- [kaif] **Proposed travel:** farming spots further from their plaza, 4 hours for the Flower Fields and 4 for the Cove, with 3 between the two spots. Plaza to plaza maybe 10.
+- [kaif] **Proposed randomness:** each run rolls travel times in a narrow range, 8–10 between plazas and 3–5 between a farming spot and its plaza. The run's randomness is the map; after that, everything depends on skill.
+- [kaif] Fight and rest times never vary. Notices stay about the same, though places like Nacreon's or a slay event's may move slightly.
+- [kaif] Every fight takes 3 hours. After a slay event you're left at the fight's location, and getting there costs the normal travel time.
+
 ### [bot] Kaif's example, worked through
 
 One trip and four encounters costs 5 + 28 = **33 time**, or about 41% of the act. That leaves 47 for the trip to another region and back, a quest and a rest. Farming once is affordable. Farming twice nearly fills the act. That's a good squeeze.
@@ -88,7 +97,7 @@ The quester has 13 left: enough for one more quest, or one more fight.
 
 ## Quests, elites and bosses
 
-[kaif] **Updated in chat 3, messages 61 and 62:** quests are now called events, for now, and each board has a slay, a recruit and a misc slot. [Events](#events)
+[kaif] **Updated in chat 3, messages 61 and 62:** quests are now called notices, and each board has a slay, a recruit and a misc slot. [Events](#events)
 
 - [kaif] One of three bosses per act, known from the first move. Lose to it and the run is over.
 - [kaif] Elites are slaying quests: go and kill a big creature.
@@ -107,6 +116,7 @@ The quester has 13 left: enough for one more quest, or one more fight.
 - [kaif] **Some encounters always drop gear.** It's either a set piece, or a roll from the general gear pool by tier, depending on the encounter.
 - [kaif] **Special fights always drop a unique epic piece,** plus a gear roll like the consumable roll, 45/35/20.
 - [kaif] How gold splits between fights and events will come from experimenting (message 62).
+- [kaif] **Gold per fight, before the multiplier:** 30–40 in the Flower Fields, 40–55 in the Cove of Chaos (approved, message 67). The Flower Fields has more unique drops instead.
 - [bot] For scale: a middling act of 4 easy, 2 hard and 2 special fights is worth 11 easy fights. If fights gave about 500 of the 800, an easy fight would pay about 45.
 
 **The earlier version:**
